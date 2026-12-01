@@ -5,7 +5,7 @@
   "NHL": "baseline-0.1",
   "MLB": "baseline-0.1"
  },
- "data_cutoff": "2026-11-29",
+ "data_cutoff": "2026-11-30",
  "calibration_status": {
   "NFL": "baseline-0.2 (NFL fit 2012-2021): coefficients fit on replay seasons < 2022 (research/fit_nfl.py); holdout result in model_scorecard.json",
   "NHL": "baseline-0.1: never fit to outcomes (uncalibrated)",
@@ -6119,46 +6119,46 @@
     "groups": [
      {
       "group": "all extreme disagreements",
-      "n": 432,
-      "boolin_brier": 0.2494,
-      "market_brier": 0.2106,
+      "n": 434,
+      "boolin_brier": 0.2497,
+      "market_brier": 0.2117,
       "brier_paired": {
-       "n": 432,
-       "mean_diff": 0.03879,
-       "se": 0.00767,
-       "t": 5.06,
-       "verdict": "market Brier better (t=5.1)",
+       "n": 434,
+       "mean_diff": 0.03796,
+       "se": 0.00766,
+       "t": 4.96,
+       "verdict": "market Brier better (t=5.0)",
        "note": "mean of Boolin minus market per-game Brier; negative favours Boolin"
       },
-      "boolin_side_actual_rate": 0.3426,
-      "boolin_side_market_implied": 0.3572,
-      "boolin_side_boolin_implied": 0.523,
-      "boolin_side_z_vs_market": -0.66,
-      "boolin_beat_market_rate": 0.3426,
-      "boolin_pick_win_rate": 0.5231,
-      "market_favorite_win_rate": 0.6806,
+      "boolin_side_actual_rate": 0.3456,
+      "boolin_side_market_implied": 0.3571,
+      "boolin_side_boolin_implied": 0.5226,
+      "boolin_side_z_vs_market": -0.52,
+      "boolin_beat_market_rate": 0.3456,
+      "boolin_pick_win_rate": 0.5207,
+      "market_favorite_win_rate": 0.6774,
       "interpretable": true
      },
      {
       "group": "high confidence",
-      "n": 243,
-      "boolin_brier": 0.2383,
-      "market_brier": 0.2014,
+      "n": 245,
+      "boolin_brier": 0.2388,
+      "market_brier": 0.2034,
       "brier_paired": {
-       "n": 243,
-       "mean_diff": 0.03691,
-       "se": 0.00967,
-       "t": 3.82,
-       "verdict": "market Brier better (t=3.8)",
+       "n": 245,
+       "mean_diff": 0.03547,
+       "se": 0.00964,
+       "t": 3.68,
+       "verdict": "market Brier better (t=3.7)",
        "note": "mean of Boolin minus market per-game Brier; negative favours Boolin"
       },
-      "boolin_side_actual_rate": 0.3436,
-      "boolin_side_market_implied": 0.3613,
-      "boolin_side_boolin_implied": 0.5214,
-      "boolin_side_z_vs_market": -0.61,
-      "boolin_beat_market_rate": 0.3416,
-      "boolin_pick_win_rate": 0.5782,
-      "market_favorite_win_rate": 0.6811,
+      "boolin_side_actual_rate": 0.349,
+      "boolin_side_market_implied": 0.3611,
+      "boolin_side_boolin_implied": 0.5208,
+      "boolin_side_z_vs_market": -0.42,
+      "boolin_beat_market_rate": 0.3469,
+      "boolin_pick_win_rate": 0.5735,
+      "market_favorite_win_rate": 0.6755,
       "interpretable": true
      },
      {
@@ -6229,24 +6229,24 @@
      },
      {
       "group": "normal samples",
-      "n": 354,
-      "boolin_brier": 0.2454,
-      "market_brier": 0.205,
+      "n": 356,
+      "boolin_brier": 0.2457,
+      "market_brier": 0.2063,
       "brier_paired": {
-       "n": 354,
-       "mean_diff": 0.04043,
-       "se": 0.00803,
-       "t": 5.04,
-       "verdict": "market Brier better (t=5.0)",
+       "n": 356,
+       "mean_diff": 0.03941,
+       "se": 0.00802,
+       "t": 4.92,
+       "verdict": "market Brier better (t=4.9)",
        "note": "mean of Boolin minus market per-game Brier; negative favours Boolin"
       },
-      "boolin_side_actual_rate": 0.3362,
-      "boolin_side_market_implied": 0.3634,
-      "boolin_side_boolin_implied": 0.5236,
-      "boolin_side_z_vs_market": -1.12,
-      "boolin_beat_market_rate": 0.3362,
-      "boolin_pick_win_rate": 0.5452,
-      "market_favorite_win_rate": 0.6893,
+      "boolin_side_actual_rate": 0.3399,
+      "boolin_side_market_implied": 0.3632,
+      "boolin_side_boolin_implied": 0.5231,
+      "boolin_side_z_vs_market": -0.96,
+      "boolin_beat_market_rate": 0.3399,
+      "boolin_pick_win_rate": 0.5421,
+      "market_favorite_win_rate": 0.6854,
       "interpretable": true
      },
      {
@@ -6273,24 +6273,24 @@
      },
      {
       "group": "clean data",
-      "n": 322,
-      "boolin_brier": 0.2467,
-      "market_brier": 0.2147,
+      "n": 324,
+      "boolin_brier": 0.2471,
+      "market_brier": 0.2162,
       "brier_paired": {
-       "n": 322,
-       "mean_diff": 0.03201,
-       "se": 0.00874,
-       "t": 3.66,
-       "verdict": "market Brier better (t=3.7)",
+       "n": 324,
+       "mean_diff": 0.03095,
+       "se": 0.00872,
+       "t": 3.55,
+       "verdict": "market Brier better (t=3.6)",
        "note": "mean of Boolin minus market per-game Brier; negative favours Boolin"
       },
-      "boolin_side_actual_rate": 0.354,
-      "boolin_side_market_implied": 0.3577,
-      "boolin_side_boolin_implied": 0.5185,
-      "boolin_side_z_vs_market": -0.14,
-      "boolin_beat_market_rate": 0.354,
-      "boolin_pick_win_rate": 0.5217,
-      "market_favorite_win_rate": 0.6832,
+      "boolin_side_actual_rate": 0.358,
+      "boolin_side_market_implied": 0.3576,
+      "boolin_side_boolin_implied": 0.518,
+      "boolin_side_z_vs_market": 0.02,
+      "boolin_beat_market_rate": 0.358,
+      "boolin_pick_win_rate": 0.5185,
+      "market_favorite_win_rate": 0.679,
       "interpretable": true
      },
      {
@@ -6317,67 +6317,28 @@
      },
      {
       "group": "later season",
-      "n": 312,
-      "boolin_brier": 0.247,
-      "market_brier": 0.2096,
+      "n": 314,
+      "boolin_brier": 0.2474,
+      "market_brier": 0.2111,
       "brier_paired": {
-       "n": 312,
-       "mean_diff": 0.03741,
-       "se": 0.00863,
-       "t": 4.34,
-       "verdict": "market Brier better (t=4.3)",
+       "n": 314,
+       "mean_diff": 0.03628,
+       "se": 0.00861,
+       "t": 4.21,
+       "verdict": "market Brier better (t=4.2)",
        "note": "mean of Boolin minus market per-game Brier; negative favours Boolin"
       },
-      "boolin_side_actual_rate": 0.3446,
-      "boolin_side_market_implied": 0.3643,
-      "boolin_side_boolin_implied": 0.5242,
-      "boolin_side_z_vs_market": -0.76,
-      "boolin_beat_market_rate": 0.3429,
-      "boolin_pick_win_rate": 0.5465,
-      "market_favorite_win_rate": 0.6811,
+      "boolin_side_actual_rate": 0.3487,
+      "boolin_side_market_implied": 0.3641,
+      "boolin_side_boolin_implied": 0.5237,
+      "boolin_side_z_vs_market": -0.6,
+      "boolin_beat_market_rate": 0.3471,
+      "boolin_pick_win_rate": 0.543,
+      "market_favorite_win_rate": 0.6768,
       "interpretable": true
      }
     ],
     "games": [
-     {
-      "key": "2023-11-05-NFL-LA-GB",
-      "date": "2023-11-05",
-      "reasons": [
-       "win probability -13.1 pp"
-      ],
-      "boolin_win_p": 0.5023,
-      "market_win_p": 0.6334,
-      "boolin_pick_won": true,
-      "market_favorite_won": true,
-      "boolin_beat_market": false,
-      "model_confidence": "high",
-      "sample": 7,
-      "unresolved_injuries": null,
-      "qb_change": true,
-      "starter_unconfirmed": null,
-      "data_health": "clean",
-      "model_version": "baseline-0.2"
-     },
-     {
-      "key": "2023-11-05-NFL-MIN-ATL",
-      "date": "2023-11-05",
-      "reasons": [
-       "win probability -20.3 pp",
-       "spread +6.0 pts"
-      ],
-      "boolin_win_p": 0.4278,
-      "market_win_p": 0.6309,
-      "boolin_pick_won": true,
-      "market_favorite_won": false,
-      "boolin_beat_market": true,
-      "model_confidence": "high",
-      "sample": 8,
-      "unresolved_injuries": null,
-      "qb_change": true,
-      "starter_unconfirmed": null,
-      "data_health": "clean",
-      "model_version": "baseline-0.2"
-     },
      {
       "key": "2023-11-05-NFL-WAS-NE",
       "date": "2023-11-05",
@@ -12184,18 +12145,56 @@
       "starter_unconfirmed": null,
       "data_health": "clean",
       "model_version": "baseline-0.2"
+     },
+     {
+      "key": "2026-11-29-NFL-LV-CLE",
+      "date": "2026-11-29",
+      "reasons": [
+       "win probability -12.7 pp"
+      ],
+      "boolin_win_p": 0.5802,
+      "market_win_p": 0.7071,
+      "boolin_pick_won": false,
+      "market_favorite_won": false,
+      "boolin_beat_market": true,
+      "model_confidence": "high",
+      "sample": 10,
+      "unresolved_injuries": null,
+      "qb_change": false,
+      "starter_unconfirmed": null,
+      "data_health": "clean",
+      "model_version": "baseline-0.2"
+     },
+     {
+      "key": "2026-11-30-NFL-CAR-TB",
+      "date": "2026-11-30",
+      "reasons": [
+       "win probability -10.1 pp"
+      ],
+      "boolin_win_p": 0.5278,
+      "market_win_p": 0.6292,
+      "boolin_pick_won": false,
+      "market_favorite_won": false,
+      "boolin_beat_market": true,
+      "model_confidence": "high",
+      "sample": 10,
+      "unresolved_injuries": null,
+      "qb_change": false,
+      "starter_unconfirmed": null,
+      "data_health": "clean",
+      "model_version": "baseline-0.2"
      }
     ],
     "hypotheses": [
      {
       "hypothesis": "useful contrarian signal",
       "verdict": "contradicted",
-      "evidence": "n=432; Boolin side won 0.3426 vs market-implied 0.3572 (Boolin said 0.523); market Brier better (t=5.1)"
+      "evidence": "n=434; Boolin side won 0.3456 vs market-implied 0.3571 (Boolin said 0.5226); market Brier better (t=5.0)"
      },
      {
       "hypothesis": "early-season / small-sample instability",
       "verdict": "supported",
-      "evidence": "120 of 432 extremes (28%) vs 19% of all games; extreme rate 50% in this context vs 31% outside (x1.6)"
+      "evidence": "120 of 434 extremes (28%) vs 19% of all games; extreme rate 50% in this context vs 31% outside (x1.6)"
      },
      {
       "hypothesis": "stale or incomplete data",
@@ -12205,12 +12204,12 @@
      {
       "hypothesis": "missing player-level information",
       "verdict": "not supported",
-      "evidence": "110 of 432 extremes (25%) vs 21% of all games; extreme rate 42% in this context vs 33% outside (x1.3)"
+      "evidence": "110 of 434 extremes (25%) vs 21% of all games; extreme rate 42% in this context vs 33% outside (x1.2)"
      },
      {
       "hypothesis": "systematic model bias",
       "verdict": "supported",
-      "evidence": "Boolin's side is the market underdog in 88% of extremes and the home team in 56%; overall home calibration-in-the-large 0.006 (mean predicted minus actual home win)"
+      "evidence": "Boolin's side is the market underdog in 88% of extremes and the home team in 56%; overall home calibration-in-the-large 0.007 (mean predicted minus actual home win)"
      }
     ]
    },
@@ -12226,46 +12225,46 @@
     "groups": [
      {
       "group": "all extreme disagreements",
-      "n": 1278,
-      "boolin_brier": 0.2406,
-      "market_brier": 0.2055,
+      "n": 1280,
+      "boolin_brier": 0.2407,
+      "market_brier": 0.2059,
       "brier_paired": {
-       "n": 1278,
-       "mean_diff": 0.03512,
+       "n": 1280,
+       "mean_diff": 0.03485,
        "se": 0.00429,
-       "t": 8.18,
-       "verdict": "market Brier better (t=8.2)",
+       "t": 8.13,
+       "verdict": "market Brier better (t=8.1)",
        "note": "mean of Boolin minus market per-game Brier; negative favours Boolin"
       },
-      "boolin_side_actual_rate": 0.3275,
+      "boolin_side_actual_rate": 0.3285,
       "boolin_side_market_implied": 0.3378,
-      "boolin_side_boolin_implied": 0.4992,
-      "boolin_side_z_vs_market": -0.81,
-      "boolin_beat_market_rate": 0.3279,
-      "boolin_pick_win_rate": 0.5771,
-      "market_favorite_win_rate": 0.6866,
+      "boolin_side_boolin_implied": 0.4991,
+      "boolin_side_z_vs_market": -0.73,
+      "boolin_beat_market_rate": 0.3289,
+      "boolin_pick_win_rate": 0.5762,
+      "market_favorite_win_rate": 0.6855,
       "interpretable": true
      },
      {
       "group": "high confidence",
-      "n": 732,
-      "boolin_brier": 0.2324,
-      "market_brier": 0.1966,
+      "n": 734,
+      "boolin_brier": 0.2326,
+      "market_brier": 0.1973,
       "brier_paired": {
-       "n": 732,
-       "mean_diff": 0.03575,
+       "n": 734,
+       "mean_diff": 0.03527,
        "se": 0.00544,
-       "t": 6.57,
-       "verdict": "market Brier better (t=6.6)",
+       "t": 6.48,
+       "verdict": "market Brier better (t=6.5)",
        "note": "mean of Boolin minus market per-game Brier; negative favours Boolin"
       },
-      "boolin_side_actual_rate": 0.3149,
+      "boolin_side_actual_rate": 0.3168,
       "boolin_side_market_implied": 0.3367,
-      "boolin_side_boolin_implied": 0.4937,
-      "boolin_side_z_vs_market": -1.3,
-      "boolin_beat_market_rate": 0.3142,
-      "boolin_pick_win_rate": 0.5963,
-      "market_favorite_win_rate": 0.7111,
+      "boolin_side_boolin_implied": 0.4936,
+      "boolin_side_z_vs_market": -1.19,
+      "boolin_beat_market_rate": 0.3161,
+      "boolin_pick_win_rate": 0.5947,
+      "market_favorite_win_rate": 0.7091,
       "interpretable": true
      },
      {
@@ -12336,24 +12335,24 @@
      },
      {
       "group": "normal samples",
-      "n": 1036,
-      "boolin_brier": 0.2394,
-      "market_brier": 0.2028,
+      "n": 1038,
+      "boolin_brier": 0.2395,
+      "market_brier": 0.2033,
       "brier_paired": {
-       "n": 1036,
-       "mean_diff": 0.03653,
+       "n": 1038,
+       "mean_diff": 0.03619,
        "se": 0.00461,
-       "t": 7.93,
+       "t": 7.86,
        "verdict": "market Brier better (t=7.9)",
        "note": "mean of Boolin minus market per-game Brier; negative favours Boolin"
       },
-      "boolin_side_actual_rate": 0.3166,
+      "boolin_side_actual_rate": 0.3179,
       "boolin_side_market_implied": 0.3409,
-      "boolin_side_boolin_implied": 0.498,
-      "boolin_side_z_vs_market": -1.72,
-      "boolin_beat_market_rate": 0.3166,
-      "boolin_pick_win_rate": 0.583,
-      "market_favorite_win_rate": 0.6959,
+      "boolin_side_boolin_implied": 0.4979,
+      "boolin_side_z_vs_market": -1.63,
+      "boolin_beat_market_rate": 0.3179,
+      "boolin_pick_win_rate": 0.5819,
+      "market_favorite_win_rate": 0.6946,
       "interpretable": true
      },
      {
@@ -12380,24 +12379,24 @@
      },
      {
       "group": "clean data",
-      "n": 993,
-      "boolin_brier": 0.2376,
-      "market_brier": 0.2087,
+      "n": 995,
+      "boolin_brier": 0.2378,
+      "market_brier": 0.2092,
       "brier_paired": {
-       "n": 993,
-       "mean_diff": 0.0289,
-       "se": 0.0047,
-       "t": 6.15,
-       "verdict": "market Brier better (t=6.2)",
+       "n": 995,
+       "mean_diff": 0.02856,
+       "se": 0.00469,
+       "t": 6.08,
+       "verdict": "market Brier better (t=6.1)",
        "note": "mean of Boolin minus market per-game Brier; negative favours Boolin"
       },
-      "boolin_side_actual_rate": 0.3379,
+      "boolin_side_actual_rate": 0.3392,
       "boolin_side_market_implied": 0.3406,
-      "boolin_side_boolin_implied": 0.4966,
-      "boolin_side_z_vs_market": -0.19,
-      "boolin_beat_market_rate": 0.3384,
-      "boolin_pick_win_rate": 0.5836,
-      "market_favorite_win_rate": 0.6793,
+      "boolin_side_boolin_implied": 0.4965,
+      "boolin_side_z_vs_market": -0.1,
+      "boolin_beat_market_rate": 0.3397,
+      "boolin_pick_win_rate": 0.5824,
+      "market_favorite_win_rate": 0.6779,
       "interpretable": true
      },
      {
@@ -12424,67 +12423,28 @@
      },
      {
       "group": "later season",
-      "n": 923,
-      "boolin_brier": 0.238,
-      "market_brier": 0.203,
+      "n": 925,
+      "boolin_brier": 0.2382,
+      "market_brier": 0.2035,
       "brier_paired": {
-       "n": 923,
-       "mean_diff": 0.03506,
-       "se": 0.00487,
-       "t": 7.2,
-       "verdict": "market Brier better (t=7.2)",
+       "n": 925,
+       "mean_diff": 0.03468,
+       "se": 0.00486,
+       "t": 7.13,
+       "verdict": "market Brier better (t=7.1)",
        "note": "mean of Boolin minus market per-game Brier; negative favours Boolin"
       },
-      "boolin_side_actual_rate": 0.3191,
+      "boolin_side_actual_rate": 0.3205,
       "boolin_side_market_implied": 0.3406,
-      "boolin_side_boolin_implied": 0.4968,
-      "boolin_side_z_vs_market": -1.44,
-      "boolin_beat_market_rate": 0.3185,
-      "boolin_pick_win_rate": 0.5834,
-      "market_favorite_win_rate": 0.6993,
+      "boolin_side_boolin_implied": 0.4967,
+      "boolin_side_z_vs_market": -1.34,
+      "boolin_beat_market_rate": 0.32,
+      "boolin_pick_win_rate": 0.5822,
+      "market_favorite_win_rate": 0.6978,
       "interpretable": true
      }
     ],
     "games": [
-     {
-      "key": "2023-11-05-NFL-LA-GB",
-      "date": "2023-11-05",
-      "reasons": [
-       "win probability -13.1 pp"
-      ],
-      "boolin_win_p": 0.5023,
-      "market_win_p": 0.6334,
-      "boolin_pick_won": true,
-      "market_favorite_won": true,
-      "boolin_beat_market": false,
-      "model_confidence": "high",
-      "sample": 7,
-      "unresolved_injuries": null,
-      "qb_change": true,
-      "starter_unconfirmed": null,
-      "data_health": "clean",
-      "model_version": "baseline-0.2"
-     },
-     {
-      "key": "2023-11-05-NFL-MIN-ATL",
-      "date": "2023-11-05",
-      "reasons": [
-       "win probability -20.3 pp",
-       "spread +6.0 pts"
-      ],
-      "boolin_win_p": 0.4278,
-      "market_win_p": 0.6309,
-      "boolin_pick_won": true,
-      "market_favorite_won": false,
-      "boolin_beat_market": true,
-      "model_confidence": "high",
-      "sample": 8,
-      "unresolved_injuries": null,
-      "qb_change": true,
-      "starter_unconfirmed": null,
-      "data_health": "clean",
-      "model_version": "baseline-0.2"
-     },
      {
       "key": "2023-11-05-NFL-WAS-NE",
       "date": "2023-11-05",
@@ -18291,18 +18251,56 @@
       "starter_unconfirmed": null,
       "data_health": "clean",
       "model_version": "baseline-0.2"
+     },
+     {
+      "key": "2026-11-29-NFL-LV-CLE",
+      "date": "2026-11-29",
+      "reasons": [
+       "win probability -12.7 pp"
+      ],
+      "boolin_win_p": 0.5802,
+      "market_win_p": 0.7071,
+      "boolin_pick_won": false,
+      "market_favorite_won": false,
+      "boolin_beat_market": true,
+      "model_confidence": "high",
+      "sample": 10,
+      "unresolved_injuries": null,
+      "qb_change": false,
+      "starter_unconfirmed": null,
+      "data_health": "clean",
+      "model_version": "baseline-0.2"
+     },
+     {
+      "key": "2026-11-30-NFL-CAR-TB",
+      "date": "2026-11-30",
+      "reasons": [
+       "win probability -10.1 pp"
+      ],
+      "boolin_win_p": 0.5278,
+      "market_win_p": 0.6292,
+      "boolin_pick_won": false,
+      "market_favorite_won": false,
+      "boolin_beat_market": true,
+      "model_confidence": "high",
+      "sample": 10,
+      "unresolved_injuries": null,
+      "qb_change": false,
+      "starter_unconfirmed": null,
+      "data_health": "clean",
+      "model_version": "baseline-0.2"
      }
     ],
     "hypotheses": [
      {
       "hypothesis": "useful contrarian signal",
       "verdict": "contradicted",
-      "evidence": "n=1278; Boolin side won 0.3275 vs market-implied 0.3378 (Boolin said 0.4992); market Brier better (t=8.2)"
+      "evidence": "n=1280; Boolin side won 0.3285 vs market-implied 0.3378 (Boolin said 0.4991); market Brier better (t=8.1)"
      },
      {
       "hypothesis": "early-season / small-sample instability",
       "verdict": "supported",
-      "evidence": "355 of 1278 extremes (28%) vs 19% of all games; extreme rate 49% in this context vs 30% outside (x1.6)"
+      "evidence": "355 of 1280 extremes (28%) vs 19% of all games; extreme rate 49% in this context vs 30% outside (x1.6)"
      },
      {
       "hypothesis": "stale or incomplete data",
@@ -18312,12 +18310,12 @@
      {
       "hypothesis": "missing player-level information",
       "verdict": "not supported",
-      "evidence": "285 of 1278 extremes (22%) vs 19% of all games; extreme rate 41% in this context vs 32% outside (x1.3)"
+      "evidence": "285 of 1280 extremes (22%) vs 19% of all games; extreme rate 41% in this context vs 32% outside (x1.3)"
      },
      {
       "hypothesis": "systematic model bias",
       "verdict": "supported",
-      "evidence": "Boolin's side is the market underdog in 91% of extremes and the home team in 48%; overall home calibration-in-the-large -0.0 (mean predicted minus actual home win)"
+      "evidence": "Boolin's side is the market underdog in 91% of extremes and the home team in 48%; overall home calibration-in-the-large 0.0 (mean predicted minus actual home win)"
      }
     ]
    }

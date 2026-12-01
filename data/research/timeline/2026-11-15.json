@@ -2060,6 +2060,69 @@
      "CAR injury list: not covered \u2192 5 player(s) listed"
     ]
    }
+  },
+  {
+   "t": "2026-12-01T00:59-05:00",
+   "game_key": "2026-11-15-NFL-CAR-NO",
+   "type": "model",
+   "field": "Boolin NO win probability",
+   "old": 0.4772,
+   "new": 0.4478,
+   "source": "Boolin model",
+   "cause": "Boolin moved from 47.7% to 44.8% (home margin -0.78 \u2192 -1.79). Model components that moved: 1. Offense (EPA/play, regressed) -1.01 (home -0.022 vs away +0.037 EPA/play x 58.15). No other tracked field changed in the same pull, so the input change behind it is not identified.",
+   "detail": {
+    "text": "Boolin moved from 47.7% to 44.8% (home margin -0.78 \u2192 -1.79). Model components that moved: 1. Offense (EPA/play, regressed) -1.01 (home -0.022 vs away +0.037 EPA/play x 58.15). No other tracked field changed in the same pull, so the input change behind it is not identified.",
+    "components": [
+     {
+      "component": "Offense (EPA/play, regressed)",
+      "margin_change": -1.01,
+      "now": "home -0.022 vs away +0.037 EPA/play x 58.15"
+     }
+    ],
+    "same_pull_updates": []
+   }
+  },
+  {
+   "t": "2026-12-01T00:59-05:00",
+   "game_key": "2026-11-15-NFL-CAR-NO",
+   "type": "model",
+   "field": "Boolin projected spread",
+   "old": "NO +0.8",
+   "new": "NO +1.8",
+   "source": "Boolin model",
+   "cause": "Boolin moved from 47.7% to 44.8% (home margin -0.78 \u2192 -1.79). Model components that moved: 1. Offense (EPA/play, regressed) -1.01 (home -0.022 vs away +0.037 EPA/play x 58.15). No other tracked field changed in the same pull, so the input change behind it is not identified.",
+   "detail": {
+    "text": "Boolin moved from 47.7% to 44.8% (home margin -0.78 \u2192 -1.79). Model components that moved: 1. Offense (EPA/play, regressed) -1.01 (home -0.022 vs away +0.037 EPA/play x 58.15). No other tracked field changed in the same pull, so the input change behind it is not identified.",
+    "components": [
+     {
+      "component": "Offense (EPA/play, regressed)",
+      "margin_change": -1.01,
+      "now": "home -0.022 vs away +0.037 EPA/play x 58.15"
+     }
+    ],
+    "same_pull_updates": []
+   }
+  },
+  {
+   "t": "2026-12-01T00:59-05:00",
+   "game_key": "2026-11-15-NFL-CAR-NO",
+   "type": "model",
+   "field": "Boolin projected total",
+   "old": 46.8,
+   "new": 47.2,
+   "source": "Boolin model",
+   "cause": "Boolin moved from 47.7% to 44.8% (home margin -0.78 \u2192 -1.79). Model components that moved: 1. Offense (EPA/play, regressed) -1.01 (home -0.022 vs away +0.037 EPA/play x 58.15). No other tracked field changed in the same pull, so the input change behind it is not identified.",
+   "detail": {
+    "text": "Boolin moved from 47.7% to 44.8% (home margin -0.78 \u2192 -1.79). Model components that moved: 1. Offense (EPA/play, regressed) -1.01 (home -0.022 vs away +0.037 EPA/play x 58.15). No other tracked field changed in the same pull, so the input change behind it is not identified.",
+    "components": [
+     {
+      "component": "Offense (EPA/play, regressed)",
+      "margin_change": -1.01,
+      "now": "home -0.022 vs away +0.037 EPA/play x 58.15"
+     }
+    ],
+    "same_pull_updates": []
+   }
   }
  ],
  "2026-11-15-NFL-HOU-CLE": [
@@ -2610,6 +2673,58 @@
     "same_pull_updates": [
      "Raheim Sanders (CLE): Questionable \u2192 not listed"
     ]
+   }
+  },
+  {
+   "t": "2026-12-01T00:59-05:00",
+   "game_key": "2026-11-15-NFL-HOU-CLE",
+   "type": "model",
+   "field": "Boolin CLE win probability",
+   "old": 0.4475,
+   "new": 0.4568,
+   "source": "Boolin model",
+   "cause": "Boolin moved from 44.8% to 45.7% (home margin -1.80 \u2192 -1.48). Model components that moved: 1. Offense (EPA/play, regressed) +0.17 (home -0.023 vs away +0.044 EPA/play x 58.15); 2. Defense (EPA/play allowed, regressed) +0.15 (home allows -0.010 vs away allows +0.004 x 32.45). No other tracked field changed in the same pull, so the input change behind it is not identified.",
+   "detail": {
+    "text": "Boolin moved from 44.8% to 45.7% (home margin -1.80 \u2192 -1.48). Model components that moved: 1. Offense (EPA/play, regressed) +0.17 (home -0.023 vs away +0.044 EPA/play x 58.15); 2. Defense (EPA/play allowed, regressed) +0.15 (home allows -0.010 vs away allows +0.004 x 32.45). No other tracked field changed in the same pull, so the input change behind it is not identified.",
+    "components": [
+     {
+      "component": "Offense (EPA/play, regressed)",
+      "margin_change": 0.17,
+      "now": "home -0.023 vs away +0.044 EPA/play x 58.15"
+     },
+     {
+      "component": "Defense (EPA/play allowed, regressed)",
+      "margin_change": 0.15,
+      "now": "home allows -0.010 vs away allows +0.004 x 32.45"
+     }
+    ],
+    "same_pull_updates": []
+   }
+  },
+  {
+   "t": "2026-12-01T00:59-05:00",
+   "game_key": "2026-11-15-NFL-HOU-CLE",
+   "type": "model",
+   "field": "Boolin projected spread",
+   "old": "CLE +1.8",
+   "new": "CLE +1.5",
+   "source": "Boolin model",
+   "cause": "Boolin moved from 44.8% to 45.7% (home margin -1.80 \u2192 -1.48). Model components that moved: 1. Offense (EPA/play, regressed) +0.17 (home -0.023 vs away +0.044 EPA/play x 58.15); 2. Defense (EPA/play allowed, regressed) +0.15 (home allows -0.010 vs away allows +0.004 x 32.45). No other tracked field changed in the same pull, so the input change behind it is not identified.",
+   "detail": {
+    "text": "Boolin moved from 44.8% to 45.7% (home margin -1.80 \u2192 -1.48). Model components that moved: 1. Offense (EPA/play, regressed) +0.17 (home -0.023 vs away +0.044 EPA/play x 58.15); 2. Defense (EPA/play allowed, regressed) +0.15 (home allows -0.010 vs away allows +0.004 x 32.45). No other tracked field changed in the same pull, so the input change behind it is not identified.",
+    "components": [
+     {
+      "component": "Offense (EPA/play, regressed)",
+      "margin_change": 0.17,
+      "now": "home -0.023 vs away +0.044 EPA/play x 58.15"
+     },
+     {
+      "component": "Defense (EPA/play allowed, regressed)",
+      "margin_change": 0.15,
+      "now": "home allows -0.010 vs away allows +0.004 x 32.45"
+     }
+    ],
+    "same_pull_updates": []
    }
   }
  ],
@@ -5620,6 +5735,84 @@
       "component": "Offense (EPA/play, regressed)",
       "margin_change": 0.36,
       "now": "home +0.006 vs away -0.012 EPA/play x 58.15"
+     }
+    ],
+    "same_pull_updates": []
+   }
+  },
+  {
+   "t": "2026-12-01T00:59-05:00",
+   "game_key": "2026-11-15-NFL-SEA-LV",
+   "type": "model",
+   "field": "Boolin LV win probability",
+   "old": 0.4851,
+   "new": 0.4786,
+   "source": "Boolin model",
+   "cause": "Boolin moved from 48.5% to 47.9% (home margin -0.51 \u2192 -0.73). Model components that moved: 1. Offense (EPA/play, regressed) -0.30 (home +0.001 vs away -0.012 EPA/play x 58.15); 2. Defense (EPA/play allowed, regressed) +0.08 (home allows +0.059 vs away allows -0.046 x 32.45). No other tracked field changed in the same pull, so the input change behind it is not identified.",
+   "detail": {
+    "text": "Boolin moved from 48.5% to 47.9% (home margin -0.51 \u2192 -0.73). Model components that moved: 1. Offense (EPA/play, regressed) -0.30 (home +0.001 vs away -0.012 EPA/play x 58.15); 2. Defense (EPA/play allowed, regressed) +0.08 (home allows +0.059 vs away allows -0.046 x 32.45). No other tracked field changed in the same pull, so the input change behind it is not identified.",
+    "components": [
+     {
+      "component": "Offense (EPA/play, regressed)",
+      "margin_change": -0.3,
+      "now": "home +0.001 vs away -0.012 EPA/play x 58.15"
+     },
+     {
+      "component": "Defense (EPA/play allowed, regressed)",
+      "margin_change": 0.08,
+      "now": "home allows +0.059 vs away allows -0.046 x 32.45"
+     }
+    ],
+    "same_pull_updates": []
+   }
+  },
+  {
+   "t": "2026-12-01T00:59-05:00",
+   "game_key": "2026-11-15-NFL-SEA-LV",
+   "type": "model",
+   "field": "Boolin projected spread",
+   "old": "LV +0.5",
+   "new": "LV +0.7",
+   "source": "Boolin model",
+   "cause": "Boolin moved from 48.5% to 47.9% (home margin -0.51 \u2192 -0.73). Model components that moved: 1. Offense (EPA/play, regressed) -0.30 (home +0.001 vs away -0.012 EPA/play x 58.15); 2. Defense (EPA/play allowed, regressed) +0.08 (home allows +0.059 vs away allows -0.046 x 32.45). No other tracked field changed in the same pull, so the input change behind it is not identified.",
+   "detail": {
+    "text": "Boolin moved from 48.5% to 47.9% (home margin -0.51 \u2192 -0.73). Model components that moved: 1. Offense (EPA/play, regressed) -0.30 (home +0.001 vs away -0.012 EPA/play x 58.15); 2. Defense (EPA/play allowed, regressed) +0.08 (home allows +0.059 vs away allows -0.046 x 32.45). No other tracked field changed in the same pull, so the input change behind it is not identified.",
+    "components": [
+     {
+      "component": "Offense (EPA/play, regressed)",
+      "margin_change": -0.3,
+      "now": "home +0.001 vs away -0.012 EPA/play x 58.15"
+     },
+     {
+      "component": "Defense (EPA/play allowed, regressed)",
+      "margin_change": 0.08,
+      "now": "home allows +0.059 vs away allows -0.046 x 32.45"
+     }
+    ],
+    "same_pull_updates": []
+   }
+  },
+  {
+   "t": "2026-12-01T00:59-05:00",
+   "game_key": "2026-11-15-NFL-SEA-LV",
+   "type": "model",
+   "field": "Boolin projected total",
+   "old": 45.7,
+   "new": 45.6,
+   "source": "Boolin model",
+   "cause": "Boolin moved from 48.5% to 47.9% (home margin -0.51 \u2192 -0.73). Model components that moved: 1. Offense (EPA/play, regressed) -0.30 (home +0.001 vs away -0.012 EPA/play x 58.15); 2. Defense (EPA/play allowed, regressed) +0.08 (home allows +0.059 vs away allows -0.046 x 32.45). No other tracked field changed in the same pull, so the input change behind it is not identified.",
+   "detail": {
+    "text": "Boolin moved from 48.5% to 47.9% (home margin -0.51 \u2192 -0.73). Model components that moved: 1. Offense (EPA/play, regressed) -0.30 (home +0.001 vs away -0.012 EPA/play x 58.15); 2. Defense (EPA/play allowed, regressed) +0.08 (home allows +0.059 vs away allows -0.046 x 32.45). No other tracked field changed in the same pull, so the input change behind it is not identified.",
+    "components": [
+     {
+      "component": "Offense (EPA/play, regressed)",
+      "margin_change": -0.3,
+      "now": "home +0.001 vs away -0.012 EPA/play x 58.15"
+     },
+     {
+      "component": "Defense (EPA/play allowed, regressed)",
+      "margin_change": 0.08,
+      "now": "home allows +0.059 vs away allows -0.046 x 32.45"
      }
     ],
     "same_pull_updates": []

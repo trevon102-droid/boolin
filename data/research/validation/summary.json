@@ -9,8 +9,8 @@
   "baseline-0.1",
   "baseline-0.2"
  ],
- "built_at": "2026-11-29T21:51-05:00",
- "data_cutoff": "2026-11-29",
+ "built_at": "2026-12-01T00:59-05:00",
+ "data_cutoff": "2026-11-30",
  "filters": {
   "league": null,
   "since": null,
@@ -26,18 +26,18 @@
   "nfl_replay": "development = seasons < 2022; holdout = 2022+"
  },
  "warning": "rows span model versions ['baseline-0.1', 'baseline-0.2']: each table is per league and per source, and rows from an older version sit in their own '<source> @<version>' slice",
- "rows": 4307,
- "excluded": 455,
+ "rows": 4312,
+ "excluded": 452,
  "by_source": {
   "NFL nfl_replay": {
-   "rows": 3765,
+   "rows": 3767,
    "development": 2529,
-   "holdout": 1236,
+   "holdout": 1238,
    "model_versions": [
     "baseline-0.2"
    ],
    "first": "2012-09-13",
-   "last": "2026-11-29"
+   "last": "2026-11-30"
   },
   "NFL live_archive @baseline-0.1": {
    "rows": 15,
@@ -50,14 +50,14 @@
    "last": "2026-10-04"
   },
   "NFL live_archive": {
-   "rows": 102,
+   "rows": 105,
    "development": 1,
-   "holdout": 101,
+   "holdout": 104,
    "model_versions": [
     "baseline-0.2"
    ],
    "first": "2026-10-05",
-   "last": "2026-11-26"
+   "last": "2026-11-29"
   },
   "NHL live_archive": {
    "rows": 393,
@@ -83,11 +83,11 @@
  "excluded_by_reason": {
   "nfl_replay: no current-season plays before this week for a team (the live model has no projection either)": 241,
   "live_archive: no Boolin model for this league": 203,
-  "live_archive: no confirmed final score on file": 11
+  "live_archive: no confirmed final score on file": 8
  },
  "replay": {
   "version": "nfl-replay-1",
-  "built_at_et": "2026-11-29T21:51-05:00",
+  "built_at_et": "2026-12-01T00:59-05:00",
   "status": {
    "2012": "kept",
    "2013": "kept",
@@ -103,26 +103,26 @@
    "2023": "kept",
    "2024": "kept",
    "2025": "kept",
-   "2026": "built 177 games"
+   "2026": "built 179 games"
   },
   "present": true
  },
  "replay_fidelity": {
-  "n_overlap": 117,
-  "identical": 5,
-  "mean_abs_prob_diff": 0.0165,
+  "n_overlap": 120,
+  "identical": 8,
+  "mean_abs_prob_diff": 0.0161,
   "max_abs_prob_diff": 0.0713,
   "note": "Live card vs replay for the same game, same model version. Gaps mean the live pull saw different inputs than the replay (cause not confirmed per game)."
  },
  "headline": {
   "NFL": {
-   "sample_size": 1236,
-   "brier": 0.2261,
-   "market_brier": 0.2087,
-   "log_loss": 0.6437,
-   "calibration_error": 0.0294,
-   "market_comparison": "market Brier better (t=5.9)",
-   "spread_mae": 10.112,
+   "sample_size": 1238,
+   "brier": 0.2262,
+   "market_brier": 0.209,
+   "log_loss": 0.6439,
+   "calibration_error": 0.0303,
+   "market_comparison": "market Brier better (t=5.8)",
+   "spread_mae": 10.116,
    "confidence_validated": false,
    "calibration_status": "needs_calibration",
    "validation_status": "validated: calibration off",
