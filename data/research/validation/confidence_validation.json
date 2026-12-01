@@ -297,13 +297,13 @@
     "levels": [
      {
       "confidence": "high",
-      "n": 69,
-      "brier": 0.2053,
-      "log_loss": 0.6004,
-      "accuracy": 0.7246,
-      "calibration_error": 0.1173,
-      "favorite_overconfidence": -0.097,
-      "avg_margin_error": 9.907,
+      "n": 70,
+      "brier": 0.2071,
+      "log_loss": 0.6042,
+      "accuracy": 0.7143,
+      "calibration_error": 0.116,
+      "favorite_overconfidence": -0.0873,
+      "avg_margin_error": 9.847,
       "market_brier_same_games": 0.1611,
       "vs_market": "market Brier better (t=3.1)",
       "interpretable": true
@@ -336,20 +336,20 @@
      }
     ],
     "validated": false,
-    "verdict": "Labels do NOT line up with realized performance: high Brier 0.2053 (market 0.1611), medium Brier 0.2576 (market 0.2165). Higher confidence is not reliably better.",
+    "verdict": "Labels do NOT line up with realized performance: high Brier 0.2071 (market 0.1611), medium Brier 0.2576 (market 0.2165). Higher confidence is not reliably better.",
     "note": "Thresholds unchanged (high >= 0.6 regression weight, medium >= 0.35). Not redefined here."
    },
    "all": {
     "levels": [
      {
       "confidence": "high",
-      "n": 69,
-      "brier": 0.2053,
-      "log_loss": 0.6004,
-      "accuracy": 0.7246,
-      "calibration_error": 0.1173,
-      "favorite_overconfidence": -0.097,
-      "avg_margin_error": 9.907,
+      "n": 70,
+      "brier": 0.2071,
+      "log_loss": 0.6042,
+      "accuracy": 0.7143,
+      "calibration_error": 0.116,
+      "favorite_overconfidence": -0.0873,
+      "avg_margin_error": 9.847,
       "market_brier_same_games": 0.1611,
       "vs_market": "market Brier better (t=3.1)",
       "interpretable": true
@@ -382,7 +382,7 @@
      }
     ],
     "validated": false,
-    "verdict": "Labels do NOT line up with realized performance: high Brier 0.2053 (market 0.1611), medium Brier 0.2615 (market 0.2201). Higher confidence is not reliably better.",
+    "verdict": "Labels do NOT line up with realized performance: high Brier 0.2071 (market 0.1611), medium Brier 0.2615 (market 0.2201). Higher confidence is not reliably better.",
     "note": "Thresholds unchanged (high >= 0.6 regression weight, medium >= 0.35). Not redefined here."
    }
   }
