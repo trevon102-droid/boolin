@@ -5,7 +5,7 @@
   "NHL": "baseline-0.1",
   "MLB": "baseline-0.1"
  },
- "data_cutoff": "2026-12-01",
+ "data_cutoff": "2026-12-02",
  "calibration_status": {
   "NFL": "baseline-0.2 (NFL fit 2012-2021): coefficients fit on replay seasons < 2022 (research/fit_nfl.py); holdout result in model_scorecard.json",
   "NHL": "baseline-0.1: never fit to outcomes (uncalibrated)",
@@ -999,14 +999,14 @@
      },
      {
       "group": "21-40 GP",
-      "n": 68,
-      "brier": 0.2459,
-      "log_loss": 0.6878,
-      "favorite_overconfidence": -0.0165,
+      "n": 71,
+      "brier": 0.2436,
+      "log_loss": 0.6827,
+      "favorite_overconfidence": -0.0188,
       "market_brier_same_games": null,
       "boolin_minus_market_brier": null,
       "vs_market": null,
-      "margin_mae": 2.03,
+      "margin_mae": 1.967,
       "share_extreme": null,
       "interpretable": true
      },
@@ -1083,14 +1083,14 @@
      },
      {
       "group": "21-40 GP",
-      "n": 68,
-      "brier": 0.2459,
-      "log_loss": 0.6878,
-      "favorite_overconfidence": -0.0165,
+      "n": 71,
+      "brier": 0.2436,
+      "log_loss": 0.6827,
+      "favorite_overconfidence": -0.0188,
       "market_brier_same_games": null,
       "boolin_minus_market_brier": null,
       "vs_market": null,
-      "margin_mae": 2.03,
+      "margin_mae": 1.967,
       "share_extreme": null,
       "interpretable": true
      },
