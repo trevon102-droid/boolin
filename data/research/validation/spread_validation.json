@@ -5,7 +5,7 @@
   "NHL": "baseline-0.1",
   "MLB": "baseline-0.1"
  },
- "data_cutoff": "2026-12-02",
+ "data_cutoff": "2026-12-03",
  "calibration_status": {
   "NFL": "baseline-0.2 (NFL fit 2012-2021): coefficients fit on replay seasons < 2022 (research/fit_nfl.py); holdout result in model_scorecard.json",
   "NHL": "baseline-0.1: never fit to outcomes (uncalibrated)",
@@ -84,35 +84,35 @@
    },
    "holdout": {
     "boolin_margin": {
-     "n": 1238,
-     "mae": 10.116,
-     "rmse": 12.96,
-     "mean_error": 0.112,
-     "median_error": -0.565,
-     "directional_accuracy": 0.611
+     "n": 1239,
+     "mae": 10.114,
+     "rmse": 12.956,
+     "mean_error": 0.106,
+     "median_error": -0.57,
+     "directional_accuracy": 0.6105
     },
     "same_games": {
-     "n": 1238,
+     "n": 1239,
      "boolin": {
-      "n": 1238,
-      "mae": 10.116,
-      "rmse": 12.96,
-      "mean_error": 0.112,
-      "median_error": -0.565
+      "n": 1239,
+      "mae": 10.114,
+      "rmse": 12.956,
+      "mean_error": 0.106,
+      "median_error": -0.57
      },
      "market_implied": {
-      "n": 1238,
-      "mae": 9.518,
-      "rmse": 12.357,
-      "mean_error": 0.494,
+      "n": 1239,
+      "mae": 9.517,
+      "rmse": 12.355,
+      "mean_error": 0.486,
       "median_error": 0.0,
-      "directional_accuracy": 0.6745
+      "directional_accuracy": 0.6739
      },
      "abs_error_paired": {
-      "n": 1238,
-      "mean_diff": 0.59824,
-      "se": 0.0984,
-      "t": 6.08,
+      "n": 1239,
+      "mean_diff": 0.59679,
+      "se": 0.09833,
+      "t": 6.07,
       "verdict": "market margin abs error better (t=6.1)",
       "note": "mean of Boolin minus market per-game margin abs error; negative favours Boolin"
      }
@@ -121,9 +121,9 @@
      "rows": [
       {
        "gap": "1-2.5 pts",
-       "n": 363,
+       "n": 364,
        "pushes": 10,
-       "boolin_side_cover_rate": 0.4788,
+       "boolin_side_cover_rate": 0.4802,
        "interpretable": true
       },
       {
@@ -142,9 +142,9 @@
       },
       {
        "gap": "1+ pts",
-       "n": 962,
+       "n": 963,
        "pushes": 25,
-       "boolin_side_cover_rate": 0.4931,
+       "boolin_side_cover_rate": 0.4936,
        "interpretable": true
       }
      ],
@@ -153,35 +153,35 @@
    },
    "all": {
     "boolin_margin": {
-     "n": 3767,
-     "mae": 10.437,
-     "rmse": 13.411,
-     "mean_error": 0.037,
+     "n": 3768,
+     "mae": 10.436,
+     "rmse": 13.41,
+     "mean_error": 0.035,
      "median_error": -0.35,
-     "directional_accuracy": 0.6221
+     "directional_accuracy": 0.6219
     },
     "same_games": {
-     "n": 3767,
+     "n": 3768,
      "boolin": {
-      "n": 3767,
-      "mae": 10.437,
-      "rmse": 13.411,
-      "mean_error": 0.037,
+      "n": 3768,
+      "mae": 10.436,
+      "rmse": 13.41,
+      "mean_error": 0.035,
       "median_error": -0.35
      },
      "market_implied": {
-      "n": 3767,
+      "n": 3768,
       "mae": 9.947,
-      "rmse": 12.869,
-      "mean_error": 0.092,
+      "rmse": 12.868,
+      "mean_error": 0.09,
       "median_error": 0.0,
-      "directional_accuracy": 0.6665
+      "directional_accuracy": 0.6663
      },
      "abs_error_paired": {
-      "n": 3767,
-      "mean_diff": 0.49028,
-      "se": 0.05461,
-      "t": 8.98,
+      "n": 3768,
+      "mean_diff": 0.48983,
+      "se": 0.0546,
+      "t": 8.97,
       "verdict": "market margin abs error better (t=9.0)",
       "note": "mean of Boolin minus market per-game margin abs error; negative favours Boolin"
      }
@@ -190,9 +190,9 @@
      "rows": [
       {
        "gap": "1-2.5 pts",
-       "n": 1147,
+       "n": 1148,
        "pushes": 31,
-       "boolin_side_cover_rate": 0.5045,
+       "boolin_side_cover_rate": 0.5049,
        "interpretable": true
       },
       {
@@ -211,9 +211,9 @@
       },
       {
        "gap": "1+ pts",
-       "n": 2857,
+       "n": 2858,
        "pushes": 74,
-       "boolin_side_cover_rate": 0.4959,
+       "boolin_side_cover_rate": 0.496,
        "interpretable": true
       }
      ],
