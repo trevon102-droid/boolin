@@ -9,7 +9,7 @@
   "baseline-0.1",
   "baseline-0.2"
  ],
- "built_at": "2026-12-04T05:45-05:00",
+ "built_at": "2026-12-04T17:41-05:00",
  "data_cutoff": "2026-12-03",
  "filters": {
   "league": null,
@@ -26,8 +26,8 @@
   "nfl_replay": "development = seasons < 2022; holdout = 2022+"
  },
  "warning": "rows span model versions ['baseline-0.1', 'baseline-0.2']: each table is per league and per source, and rows from an older version sit in their own '<source> @<version>' slice",
- "rows": 4326,
- "excluded": 464,
+ "rows": 4339,
+ "excluded": 455,
  "by_source": {
   "NFL nfl_replay": {
    "rows": 3768,
@@ -50,24 +50,24 @@
    "last": "2026-10-04"
   },
   "NFL live_archive": {
-   "rows": 106,
+   "rows": 107,
    "development": 1,
-   "holdout": 105,
+   "holdout": 106,
    "model_versions": [
     "baseline-0.2"
    ],
    "first": "2026-10-05",
-   "last": "2026-11-29"
+   "last": "2026-12-03"
   },
   "NHL live_archive": {
-   "rows": 405,
+   "rows": 417,
    "development": 35,
-   "holdout": 370,
+   "holdout": 382,
    "model_versions": [
     "baseline-0.1"
    ],
    "first": "2026-10-01",
-   "last": "2026-12-02"
+   "last": "2026-12-03"
   },
   "MLB live_archive": {
    "rows": 32,
@@ -83,11 +83,11 @@
  "excluded_by_reason": {
   "nfl_replay: no current-season plays before this week for a team (the live model has no projection either)": 241,
   "live_archive: no Boolin model for this league": 203,
-  "live_archive: no confirmed final score on file": 20
+  "live_archive: no confirmed final score on file": 11
  },
  "replay": {
   "version": "nfl-replay-1",
-  "built_at_et": "2026-12-04T05:45-05:00",
+  "built_at_et": "2026-12-04T17:41-05:00",
   "status": {
    "2012": "kept",
    "2013": "kept",
@@ -108,9 +108,9 @@
   "present": true
  },
  "replay_fidelity": {
-  "n_overlap": 121,
-  "identical": 9,
-  "mean_abs_prob_diff": 0.0159,
+  "n_overlap": 122,
+  "identical": 10,
+  "mean_abs_prob_diff": 0.0158,
   "max_abs_prob_diff": 0.0713,
   "note": "Live card vs replay for the same game, same model version. Gaps mean the live pull saw different inputs than the replay (cause not confirmed per game)."
  },
@@ -129,13 +129,13 @@
    "recommendation": "CALIBRATION NEEDED"
   },
   "NHL": {
-   "sample_size": 370,
-   "brier": 0.2337,
+   "sample_size": 382,
+   "brier": 0.2342,
    "market_brier": 0.2274,
-   "log_loss": 0.6597,
-   "calibration_error": 0.036,
+   "log_loss": 0.6608,
+   "calibration_error": 0.0376,
    "market_comparison": "no detectable difference in Brier (t=0.1)",
-   "spread_mae": 2.023,
+   "spread_mae": 2.057,
    "confidence_validated": null,
    "calibration_status": "needs_calibration",
    "validation_status": "validated: calibration off",

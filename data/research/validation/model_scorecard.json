@@ -39,7 +39,7 @@
   "lean_allowed": false,
   "live_archive": {
    "n": 58,
-   "holdout": 105,
+   "holdout": 106,
    "older_version_rows": 15,
    "boolin": {
     "brier": 0.2023,
@@ -65,9 +65,9 @@
    }
   },
   "replay_fidelity": {
-   "n_overlap": 121,
-   "identical": 9,
-   "mean_abs_prob_diff": 0.0159,
+   "n_overlap": 122,
+   "identical": 10,
+   "mean_abs_prob_diff": 0.0158,
    "max_abs_prob_diff": 0.0713,
    "note": "Live card vs replay for the same game, same model version. Gaps mean the live pull saw different inputs than the replay (cause not confirmed per game)."
   }
@@ -75,32 +75,32 @@
  "NHL": {
   "model_version": "baseline-0.1",
   "validation_version": "validation-1.0",
-  "data_cutoff": "2026-12-02",
+  "data_cutoff": "2026-12-03",
   "primary_evidence": "live_archive holdout (games after 2026-10-05)",
-  "sample_size": 370,
+  "sample_size": 382,
   "development_size": 35,
-  "brier": 0.2337,
+  "brier": 0.2342,
   "market_brier": 0.2274,
-  "log_loss": 0.6597,
+  "log_loss": 0.6608,
   "market_log_loss": 0.6456,
-  "accuracy": 0.6216,
-  "calibration_error": 0.036,
-  "favorite_overconfidence": -0.0232,
+  "accuracy": 0.6204,
+  "calibration_error": 0.0376,
+  "favorite_overconfidence": -0.022,
   "market_comparison": "no detectable difference in Brier (t=0.1)",
-  "spread_mae": 2.023,
+  "spread_mae": 2.057,
   "market_spread_mae": null,
   "confidence_validated": null,
   "calibration_status": "needs_calibration",
   "validation_status": "validated: calibration off",
   "recommendation": "PROMISING BUT UNCALIBRATED",
   "reasons": [
-   "holdout calibration error 0.036, favourite overconfidence -0.0232 (needs <= 0.025 / +-0.02 with n >= 300)",
+   "holdout calibration error 0.0376, favourite overconfidence -0.022 (needs <= 0.025 / +-0.02 with n >= 300)",
    "holdout vs market: no detectable difference in Brier (t=0.1)"
   ],
   "lean_allowed": false,
   "live_archive": {
    "n": 103,
-   "holdout": 370,
+   "holdout": 382,
    "older_version_rows": 0,
    "boolin": {
     "brier": 0.2266,

@@ -297,13 +297,13 @@
     "levels": [
      {
       "confidence": "high",
-      "n": 70,
-      "brier": 0.2071,
-      "log_loss": 0.6042,
-      "accuracy": 0.7143,
-      "calibration_error": 0.116,
-      "favorite_overconfidence": -0.0873,
-      "avg_margin_error": 9.847,
+      "n": 71,
+      "brier": 0.2079,
+      "log_loss": 0.6057,
+      "accuracy": 0.7042,
+      "calibration_error": 0.1072,
+      "favorite_overconfidence": -0.0789,
+      "avg_margin_error": 9.812,
       "market_brier_same_games": 0.1611,
       "vs_market": "market Brier better (t=3.1)",
       "interpretable": true
@@ -336,20 +336,20 @@
      }
     ],
     "validated": false,
-    "verdict": "Labels do NOT line up with realized performance: high Brier 0.2071 (market 0.1611), medium Brier 0.2576 (market 0.2165). Higher confidence is not reliably better.",
+    "verdict": "Labels do NOT line up with realized performance: high Brier 0.2079 (market 0.1611), medium Brier 0.2576 (market 0.2165). Higher confidence is not reliably better.",
     "note": "Thresholds unchanged (high >= 0.6 regression weight, medium >= 0.35). Not redefined here."
    },
    "all": {
     "levels": [
      {
       "confidence": "high",
-      "n": 70,
-      "brier": 0.2071,
-      "log_loss": 0.6042,
-      "accuracy": 0.7143,
-      "calibration_error": 0.116,
-      "favorite_overconfidence": -0.0873,
-      "avg_margin_error": 9.847,
+      "n": 71,
+      "brier": 0.2079,
+      "log_loss": 0.6057,
+      "accuracy": 0.7042,
+      "calibration_error": 0.1072,
+      "favorite_overconfidence": -0.0789,
+      "avg_margin_error": 9.812,
       "market_brier_same_games": 0.1611,
       "vs_market": "market Brier better (t=3.1)",
       "interpretable": true
@@ -382,7 +382,7 @@
      }
     ],
     "validated": false,
-    "verdict": "Labels do NOT line up with realized performance: high Brier 0.2071 (market 0.1611), medium Brier 0.2615 (market 0.2201). Higher confidence is not reliably better.",
+    "verdict": "Labels do NOT line up with realized performance: high Brier 0.2079 (market 0.1611), medium Brier 0.2615 (market 0.2201). Higher confidence is not reliably better.",
     "note": "Thresholds unchanged (high >= 0.6 regression weight, medium >= 0.35). Not redefined here."
    }
   }
@@ -452,13 +452,13 @@
      },
      {
       "confidence": "medium",
-      "n": 370,
-      "brier": 0.2337,
-      "log_loss": 0.6597,
-      "accuracy": 0.6216,
-      "calibration_error": 0.036,
-      "favorite_overconfidence": -0.0232,
-      "avg_margin_error": 2.023,
+      "n": 382,
+      "brier": 0.2342,
+      "log_loss": 0.6608,
+      "accuracy": 0.6204,
+      "calibration_error": 0.0376,
+      "favorite_overconfidence": -0.022,
+      "avg_margin_error": 2.057,
       "market_brier_same_games": 0.2274,
       "vs_market": "no detectable difference in Brier (t=0.1)",
       "interpretable": true
@@ -498,13 +498,13 @@
      },
      {
       "confidence": "medium",
-      "n": 405,
-      "brier": 0.2328,
-      "log_loss": 0.6577,
-      "accuracy": 0.6222,
-      "calibration_error": 0.0373,
-      "favorite_overconfidence": -0.0242,
-      "avg_margin_error": 2.046,
+      "n": 417,
+      "brier": 0.2333,
+      "log_loss": 0.6587,
+      "accuracy": 0.6211,
+      "calibration_error": 0.0387,
+      "favorite_overconfidence": -0.0231,
+      "avg_margin_error": 2.076,
       "market_brier_same_games": 0.2279,
       "vs_market": "no detectable difference in Brier (t=-0.2)",
       "interpretable": true
