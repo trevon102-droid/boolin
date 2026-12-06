@@ -5,7 +5,7 @@
   "NHL": "baseline-0.1",
   "MLB": "baseline-0.1"
  },
- "data_cutoff": "2026-12-03",
+ "data_cutoff": "2026-12-04",
  "calibration_status": {
   "NFL": "baseline-0.2 (NFL fit 2012-2021): coefficients fit on replay seasons < 2022 (research/fit_nfl.py); holdout result in model_scorecard.json",
   "NHL": "baseline-0.1: never fit to outcomes (uncalibrated)",
@@ -586,23 +586,23 @@
    },
    "holdout": {
     "boolin_margin": {
-     "n": 382,
-     "mae": 2.057,
-     "rmse": 2.469,
-     "mean_error": -0.107,
+     "n": 386,
+     "mae": 2.053,
+     "rmse": 2.462,
+     "mean_error": -0.103,
      "median_error": -0.269,
-     "directional_accuracy": 0.6204
+     "directional_accuracy": 0.6218
     },
     "market": "not applicable: puck/run lines are fixed at +/-1.5, so the market's margin estimate isn't stored; Boolin's margin is checked against results only"
    },
    "all": {
     "boolin_margin": {
-     "n": 417,
-     "mae": 2.076,
-     "rmse": 2.496,
-     "mean_error": -0.051,
+     "n": 421,
+     "mae": 2.072,
+     "rmse": 2.49,
+     "mean_error": -0.048,
      "median_error": -0.167,
-     "directional_accuracy": 0.6211
+     "directional_accuracy": 0.6223
     },
     "market": "not applicable: puck/run lines are fixed at +/-1.5, so the market's margin estimate isn't stored; Boolin's margin is checked against results only"
    }
