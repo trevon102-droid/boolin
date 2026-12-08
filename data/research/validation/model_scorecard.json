@@ -5,7 +5,7 @@
   "NHL": "baseline-0.1",
   "MLB": "baseline-0.1"
  },
- "data_cutoff": "2026-12-06",
+ "data_cutoff": "2026-12-07",
  "calibration_status": {
   "NFL": "baseline-0.2 (NFL fit 2012-2021): coefficients fit on replay seasons < 2022 (research/fit_nfl.py); holdout result in model_scorecard.json",
   "NHL": "baseline-0.1: never fit to outcomes (uncalibrated)",
@@ -14,20 +14,20 @@
  "NFL": {
   "model_version": "baseline-0.2",
   "validation_version": "validation-1.0",
-  "data_cutoff": "2026-12-06",
+  "data_cutoff": "2026-12-07",
   "primary_evidence": "nfl_replay holdout (2022+), closing-line benchmark",
-  "sample_size": 1250,
+  "sample_size": 1252,
   "development_size": 2529,
   "brier": 0.2262,
   "market_brier": 0.2093,
-  "log_loss": 0.6439,
+  "log_loss": 0.644,
   "market_log_loss": 0.6069,
-  "accuracy": 0.61,
+  "accuracy": 0.6098,
   "calibration_error": 0.0303,
   "favorite_overconfidence": 0.0158,
   "market_comparison": "market Brier better (t=5.7)",
-  "spread_mae": 10.114,
-  "market_spread_mae": 9.512,
+  "spread_mae": 10.121,
+  "market_spread_mae": 9.518,
   "confidence_validated": false,
   "calibration_status": "needs_calibration",
   "validation_status": "validated: calibration off",
@@ -39,7 +39,7 @@
   "lean_allowed": false,
   "live_archive": {
    "n": 58,
-   "holdout": 106,
+   "holdout": 110,
    "older_version_rows": 15,
    "boolin": {
     "brier": 0.2023,
@@ -65,9 +65,9 @@
    }
   },
   "replay_fidelity": {
-   "n_overlap": 122,
-   "identical": 10,
-   "mean_abs_prob_diff": 0.0158,
+   "n_overlap": 126,
+   "identical": 14,
+   "mean_abs_prob_diff": 0.0153,
    "max_abs_prob_diff": 0.0713,
    "note": "Live card vs replay for the same game, same model version. Gaps mean the live pull saw different inputs than the replay (cause not confirmed per game)."
   }

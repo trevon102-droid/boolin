@@ -8446,6 +8446,32 @@
      "Gennings Dunker (PIT): Questionable \u2192 not listed"
     ]
    }
+  },
+  {
+   "t": "2026-12-07T23:33-05:00",
+   "game_key": "2026-11-15-NFL-PIT-CIN",
+   "type": "model",
+   "field": "Boolin projected total",
+   "old": 46.6,
+   "new": 46.8,
+   "source": "Boolin model",
+   "cause": "Boolin moved from 67.0% to 67.0% (home margin +6.00 \u2192 +5.98). Model components that moved: 1. Offense (EPA/play, regressed) -0.21 (home +0.086 vs away -0.007 EPA/play x 58.15); 2. Defense (EPA/play allowed, regressed) +0.19 (home allows +0.011 vs away allows -0.032 x 32.45). No other tracked field changed in the same pull, so the input change behind it is not identified.",
+   "detail": {
+    "text": "Boolin moved from 67.0% to 67.0% (home margin +6.00 \u2192 +5.98). Model components that moved: 1. Offense (EPA/play, regressed) -0.21 (home +0.086 vs away -0.007 EPA/play x 58.15); 2. Defense (EPA/play allowed, regressed) +0.19 (home allows +0.011 vs away allows -0.032 x 32.45). No other tracked field changed in the same pull, so the input change behind it is not identified.",
+    "components": [
+     {
+      "component": "Offense (EPA/play, regressed)",
+      "margin_change": -0.21,
+      "now": "home +0.086 vs away -0.007 EPA/play x 58.15"
+     },
+     {
+      "component": "Defense (EPA/play allowed, regressed)",
+      "margin_change": 0.19,
+      "now": "home allows +0.011 vs away allows -0.032 x 32.45"
+     }
+    ],
+    "same_pull_updates": []
+   }
   }
  ],
  "2026-11-15-NFL-JAX-TEN": [
