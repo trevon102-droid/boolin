@@ -88,5 +88,50 @@
    "graded_components": 1
   },
   "note": "Grades the research process. A sound read can lose and a weak one can win; look at many games."
+ },
+ "2026-12-09-NHL-SJS-LAK": {
+  "key": "2026-12-09-NHL-SJS-LAK",
+  "league": "NHL",
+  "result": {
+   "home_score": 6.0,
+   "away_score": 3.0,
+   "home_margin": 3.0,
+   "total": 9.0,
+   "source": "ESPN scoreboard",
+   "kind": "confirmed"
+  },
+  "components": {
+   "model": {
+    "gradable": true,
+    "score": 3.3,
+    "grade": "B+",
+    "brier": 0.1212,
+    "pregame_home_win_p": 0.6519,
+    "margin_error": 2.06,
+    "total_error": 2.39
+   },
+   "market_read": {
+    "gradable": false,
+    "reason": "no thesis recorded"
+   },
+   "thesis": {
+    "gradable": false,
+    "reason": "no thesis recorded"
+   },
+   "weather": {
+    "gradable": false,
+    "reason": "weather not a factor (indoor or not NFL)"
+   },
+   "availability": {
+    "gradable": false,
+    "reason": "actual starters / inactives aren't stored yet, so availability calls can't be checked against what happened"
+   }
+  },
+  "overall": {
+   "score": 3.3,
+   "grade": "B+",
+   "graded_components": 1
+  },
+  "note": "Grades the research process. A sound read can lose and a weak one can win; look at many games."
  }
 }
