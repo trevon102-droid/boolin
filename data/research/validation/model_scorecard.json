@@ -39,7 +39,7 @@
   "lean_allowed": false,
   "live_archive": {
    "n": 58,
-   "holdout": 111,
+   "holdout": 112,
    "older_version_rows": 15,
    "boolin": {
     "brier": 0.2023,
@@ -65,9 +65,9 @@
    }
   },
   "replay_fidelity": {
-   "n_overlap": 127,
-   "identical": 15,
-   "mean_abs_prob_diff": 0.0152,
+   "n_overlap": 128,
+   "identical": 16,
+   "mean_abs_prob_diff": 0.0151,
    "max_abs_prob_diff": 0.0713,
    "note": "Live card vs replay for the same game, same model version. Gaps mean the live pull saw different inputs than the replay (cause not confirmed per game)."
   }
@@ -75,32 +75,32 @@
  "NHL": {
   "model_version": "baseline-0.1",
   "validation_version": "validation-1.0",
-  "data_cutoff": "2026-12-09",
+  "data_cutoff": "2026-12-10",
   "primary_evidence": "live_archive holdout (games after 2026-10-05)",
-  "sample_size": 410,
+  "sample_size": 421,
   "development_size": 35,
-  "brier": 0.2317,
+  "brier": 0.232,
   "market_brier": 0.2274,
-  "log_loss": 0.6553,
+  "log_loss": 0.6561,
   "market_log_loss": 0.6456,
-  "accuracy": 0.6244,
+  "accuracy": 0.6223,
   "calibration_error": 0.0319,
-  "favorite_overconfidence": -0.0245,
+  "favorite_overconfidence": -0.0223,
   "market_comparison": "no detectable difference in Brier (t=0.1)",
-  "spread_mae": 2.061,
+  "spread_mae": 2.07,
   "market_spread_mae": null,
   "confidence_validated": null,
   "calibration_status": "needs_calibration",
   "validation_status": "validated: calibration off",
   "recommendation": "PROMISING BUT UNCALIBRATED",
   "reasons": [
-   "holdout calibration error 0.0319, favourite overconfidence -0.0245 (needs <= 0.025 / +-0.02 with n >= 300)",
+   "holdout calibration error 0.0319, favourite overconfidence -0.0223 (needs <= 0.025 / +-0.02 with n >= 300)",
    "holdout vs market: no detectable difference in Brier (t=0.1)"
   ],
   "lean_allowed": false,
   "live_archive": {
    "n": 103,
-   "holdout": 410,
+   "holdout": 421,
    "older_version_rows": 0,
    "boolin": {
     "brier": 0.2266,
