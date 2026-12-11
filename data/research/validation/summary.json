@@ -9,8 +9,8 @@
   "baseline-0.1",
   "baseline-0.2"
  ],
- "built_at": "2026-12-10T04:52-05:00",
- "data_cutoff": "2026-12-09",
+ "built_at": "2026-12-11T02:44-05:00",
+ "data_cutoff": "2026-12-10",
  "filters": {
   "league": null,
   "since": null,
@@ -26,18 +26,18 @@
   "nfl_replay": "development = seasons < 2022; holdout = 2022+"
  },
  "warning": "rows span model versions ['baseline-0.1', 'baseline-0.2']: each table is per league and per source, and rows from an older version sit in their own '<source> @<version>' slice",
- "rows": 4384,
- "excluded": 464,
+ "rows": 4386,
+ "excluded": 463,
  "by_source": {
   "NFL nfl_replay": {
-   "rows": 3781,
+   "rows": 3782,
    "development": 2529,
-   "holdout": 1252,
+   "holdout": 1253,
    "model_versions": [
     "baseline-0.2"
    ],
    "first": "2012-09-13",
-   "last": "2026-12-07"
+   "last": "2026-12-10"
   },
   "NFL live_archive @baseline-0.1": {
    "rows": 15,
@@ -60,9 +60,9 @@
    "last": "2026-12-06"
   },
   "NHL live_archive": {
-   "rows": 444,
+   "rows": 445,
    "development": 35,
-   "holdout": 409,
+   "holdout": 410,
    "model_versions": [
     "baseline-0.1"
    ],
@@ -83,11 +83,11 @@
  "excluded_by_reason": {
   "nfl_replay: no current-season plays before this week for a team (the live model has no projection either)": 241,
   "live_archive: no Boolin model for this league": 203,
-  "live_archive: no confirmed final score on file": 20
+  "live_archive: no confirmed final score on file": 19
  },
  "replay": {
   "version": "nfl-replay-1",
-  "built_at_et": "2026-12-10T04:52-05:00",
+  "built_at_et": "2026-12-11T02:44-05:00",
   "status": {
    "2012": "kept",
    "2013": "kept",
@@ -103,7 +103,7 @@
    "2023": "kept",
    "2024": "kept",
    "2025": "kept",
-   "2026": "built 193 games"
+   "2026": "built 194 games"
   },
   "present": true
  },
@@ -116,24 +116,24 @@
  },
  "headline": {
   "NFL": {
-   "sample_size": 1252,
-   "brier": 0.2262,
-   "market_brier": 0.2093,
-   "log_loss": 0.644,
-   "calibration_error": 0.0303,
-   "market_comparison": "market Brier better (t=5.7)",
-   "spread_mae": 10.121,
+   "sample_size": 1253,
+   "brier": 0.2263,
+   "market_brier": 0.2092,
+   "log_loss": 0.6442,
+   "calibration_error": 0.0298,
+   "market_comparison": "market Brier better (t=5.8)",
+   "spread_mae": 10.117,
    "confidence_validated": false,
    "calibration_status": "needs_calibration",
    "validation_status": "validated: calibration off",
    "recommendation": "CALIBRATION NEEDED"
   },
   "NHL": {
-   "sample_size": 409,
-   "brier": 0.2319,
+   "sample_size": 410,
+   "brier": 0.2317,
    "market_brier": 0.2274,
-   "log_loss": 0.6559,
-   "calibration_error": 0.0312,
+   "log_loss": 0.6553,
+   "calibration_error": 0.0319,
    "market_comparison": "no detectable difference in Brier (t=0.1)",
    "spread_mae": 2.061,
    "confidence_validated": null,

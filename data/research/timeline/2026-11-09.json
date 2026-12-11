@@ -946,6 +946,32 @@
    "new": "4 player(s) listed",
    "source": "NFL injury report week 14",
    "cause": "Change detected; cause not confirmed."
+  },
+  {
+   "t": "2026-12-11T02:44-05:00",
+   "game_key": "2026-11-09-NFL-BUF-MIN",
+   "type": "model",
+   "field": "Boolin projected total",
+   "old": 45.2,
+   "new": 44.8,
+   "source": "Boolin model",
+   "cause": "Boolin moved from 42.2% to 42.1% (home margin -2.68 \u2192 -2.71). Model components that moved: 1. Offense (EPA/play, regressed) -0.36 (home -0.041 vs away +0.076 EPA/play x 58.15); 2. Defense (EPA/play allowed, regressed) +0.33 (home allows -0.067 vs away allows +0.000 x 32.45). No other tracked field changed in the same pull, so the input change behind it is not identified.",
+   "detail": {
+    "text": "Boolin moved from 42.2% to 42.1% (home margin -2.68 \u2192 -2.71). Model components that moved: 1. Offense (EPA/play, regressed) -0.36 (home -0.041 vs away +0.076 EPA/play x 58.15); 2. Defense (EPA/play allowed, regressed) +0.33 (home allows -0.067 vs away allows +0.000 x 32.45). No other tracked field changed in the same pull, so the input change behind it is not identified.",
+    "components": [
+     {
+      "component": "Offense (EPA/play, regressed)",
+      "margin_change": -0.36,
+      "now": "home -0.041 vs away +0.076 EPA/play x 58.15"
+     },
+     {
+      "component": "Defense (EPA/play allowed, regressed)",
+      "margin_change": 0.33,
+      "now": "home allows -0.067 vs away allows +0.000 x 32.45"
+     }
+    ],
+    "same_pull_updates": []
+   }
   }
  ],
  "2026-11-09-NHL-NYR-EDM": [
