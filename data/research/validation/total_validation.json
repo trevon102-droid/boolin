@@ -5,7 +5,7 @@
   "NHL": "baseline-0.1",
   "MLB": "baseline-0.1"
  },
- "data_cutoff": "2026-12-10",
+ "data_cutoff": "2026-12-11",
  "calibration_status": {
   "NFL": "baseline-0.2 (NFL fit 2012-2021): coefficients fit on replay seasons < 2022 (research/fit_nfl.py); holdout result in model_scorecard.json",
   "NHL": "baseline-0.1: never fit to outcomes (uncalibrated)",
@@ -383,10 +383,10 @@
    },
    "holdout": {
     "boolin_total": {
-     "n": 421,
-     "mae": 1.87,
-     "rmse": 2.316,
-     "mean_error": -0.261,
+     "n": 425,
+     "mae": 1.871,
+     "rmse": 2.315,
+     "mean_error": -0.264,
      "median_error": -0.31
     },
     "same_games": {
@@ -423,10 +423,10 @@
    },
    "all": {
     "boolin_total": {
-     "n": 456,
-     "mae": 1.857,
-     "rmse": 2.317,
-     "mean_error": -0.288,
+     "n": 460,
+     "mae": 1.858,
+     "rmse": 2.316,
+     "mean_error": -0.29,
      "median_error": -0.365
     },
     "same_games": {
