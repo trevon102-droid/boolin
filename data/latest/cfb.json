@@ -1,10 +1,73 @@
 {
- "pulled_at_et": "2026-12-11T06:00-05:00",
- "date": "2026-12-11",
+ "pulled_at_et": "2026-12-12T02:47-05:00",
+ "date": "2026-12-12",
  "season": 2026,
- "games": [],
+ "games": [
+  {
+   "espn_id": "401862844",
+   "name": "NAVY VS ARMY",
+   "start_et": "3:00 PM ET",
+   "status": "Scheduled",
+   "completed": false,
+   "away_score": 0.0,
+   "home_score": 0.0,
+   "note": null,
+   "away": {
+    "id": "2426",
+    "abbr": "NAVY",
+    "name": "Navy Midshipmen",
+    "score": "0",
+    "record": "5-6",
+    "rank": null,
+    "conference_id": "151"
+   },
+   "home": {
+    "id": "349",
+    "abbr": "ARMY",
+    "name": "Army Black Knights",
+    "score": "0",
+    "record": "6-5",
+    "rank": null,
+    "conference_id": "151"
+   },
+   "neutral_site": true,
+   "conference_game": true,
+   "venue": "MetLife Stadium",
+   "indoor": false,
+   "tv": "CBS",
+   "espn_line": {
+    "details": "NAVY -3",
+    "total": 36.5,
+    "provider": "Draft Kings"
+   },
+   "fpi_projection": {
+    "home_win_pct": "54.4",
+    "away_win_pct": "45.6"
+   },
+   "injuries": null,
+   "weather": {
+    "temperature": 50,
+    "highTemperature": 50,
+    "lowTemperature": 50,
+    "conditionId": "2",
+    "gust": 9,
+    "precipitation": 0,
+    "link": {
+     "language": "en-US",
+     "rel": [
+      "07073"
+     ],
+     "href": "http://www.accuweather.com/en/us/metlife-stadium-nj/07073/hourly-weather-forecast/52866_poi?day=1&hbhhour=15&lang=en-us",
+     "text": "Weather",
+     "shortText": "Weather",
+     "isExternal": true,
+     "isPremium": false
+    }
+   }
+  }
+ ],
  "games_ranked": 0,
- "games_unranked": 0,
+ "games_unranked": 1,
  "ap_top25": [
   {
    "rank": 1,
@@ -184,14 +247,26 @@
  ],
  "next_3_days": [
   {
-   "date": "2026-12-12",
-   "name": "NAVY VS ARMY",
-   "start_et": "3:00 PM ET",
+   "date": "2026-12-15",
+   "name": "KENN VS TLSA",
+   "start_et": "5:30 PM ET",
    "away_rank": null,
    "home_rank": null,
    "espn_line": {
-    "details": "NAVY -3",
-    "total": 36.5,
+    "details": "TLSA -6.5",
+    "total": 53.5,
+    "provider": "Draft Kings"
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "name": "BUFF VS UNT",
+   "start_et": "9:00 PM ET",
+   "away_rank": null,
+   "home_rank": null,
+   "espn_line": {
+    "details": "UNT -11.5",
+    "total": 57.5,
     "provider": "Draft Kings"
    }
   }
@@ -202,6 +277,7 @@
  },
  "components": {
   "scoreboard": "ok",
+  "summaries": "ok",
   "next_3_days": "ok",
   "ap_poll": "ok",
   "cfbd": "skipped"
