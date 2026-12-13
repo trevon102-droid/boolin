@@ -493,5 +493,95 @@
    "graded_components": 1
   },
   "note": "Grades the research process. A sound read can lose and a weak one can win; look at many games."
+ },
+ "2026-12-12-NHL-NSH-SEA": {
+  "key": "2026-12-12-NHL-NSH-SEA",
+  "league": "NHL",
+  "result": {
+   "home_score": 2.0,
+   "away_score": 3.0,
+   "home_margin": -1.0,
+   "total": 5.0,
+   "source": "ESPN scoreboard",
+   "kind": "confirmed"
+  },
+  "components": {
+   "model": {
+    "gradable": true,
+    "score": 2.7,
+    "grade": "B-",
+    "brier": 0.1632,
+    "pregame_home_win_p": 0.404,
+    "margin_error": -0.42,
+    "total_error": -2.2
+   },
+   "market_read": {
+    "gradable": false,
+    "reason": "no thesis recorded"
+   },
+   "thesis": {
+    "gradable": false,
+    "reason": "no thesis recorded"
+   },
+   "weather": {
+    "gradable": false,
+    "reason": "weather not a factor (indoor or not NFL)"
+   },
+   "availability": {
+    "gradable": false,
+    "reason": "actual starters / inactives aren't stored yet, so availability calls can't be checked against what happened"
+   }
+  },
+  "overall": {
+   "score": 2.7,
+   "grade": "B-",
+   "graded_components": 1
+  },
+  "note": "Grades the research process. A sound read can lose and a weak one can win; look at many games."
+ },
+ "2026-12-12-NHL-VAN-LAK": {
+  "key": "2026-12-12-NHL-VAN-LAK",
+  "league": "NHL",
+  "result": {
+   "home_score": 2.0,
+   "away_score": 3.0,
+   "home_margin": -1.0,
+   "total": 5.0,
+   "source": "ESPN scoreboard",
+   "kind": "confirmed"
+  },
+  "components": {
+   "model": {
+    "gradable": true,
+    "score": 0.0,
+    "grade": "F",
+    "brier": 0.4702,
+    "pregame_home_win_p": 0.6857,
+    "margin_error": -2.16,
+    "total_error": -1.55
+   },
+   "market_read": {
+    "gradable": false,
+    "reason": "no thesis recorded"
+   },
+   "thesis": {
+    "gradable": false,
+    "reason": "no thesis recorded"
+   },
+   "weather": {
+    "gradable": false,
+    "reason": "weather not a factor (indoor or not NFL)"
+   },
+   "availability": {
+    "gradable": false,
+    "reason": "actual starters / inactives aren't stored yet, so availability calls can't be checked against what happened"
+   }
+  },
+  "overall": {
+   "score": 0.0,
+   "grade": "F",
+   "graded_components": 1
+  },
+  "note": "Grades the research process. A sound read can lose and a weak one can win; look at many games."
  }
 }

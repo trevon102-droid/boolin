@@ -5,7 +5,7 @@
   "NHL": "baseline-0.1",
   "MLB": "baseline-0.1"
  },
- "data_cutoff": "2026-12-11",
+ "data_cutoff": "2026-12-12",
  "calibration_status": {
   "NFL": "baseline-0.2 (NFL fit 2012-2021): coefficients fit on replay seasons < 2022 (research/fit_nfl.py); holdout result in model_scorecard.json",
   "NHL": "baseline-0.1: never fit to outcomes (uncalibrated)",
@@ -1251,54 +1251,54 @@
    },
    "holdout": {
     "boolin": {
-     "n": 425,
-     "brier": 0.2318,
-     "log_loss": 0.6556,
-     "accuracy": 0.6212,
-     "mean_predicted_home": 0.5243,
-     "actual_home_win_rate": 0.5224,
-     "calibration_error": 0.0295,
-     "favorite_overconfidence": -0.021,
+     "n": 436,
+     "brier": 0.2324,
+     "log_loss": 0.6568,
+     "accuracy": 0.6216,
+     "mean_predicted_home": 0.5244,
+     "actual_home_win_rate": 0.5183,
+     "calibration_error": 0.0342,
+     "favorite_overconfidence": -0.0215,
      "buckets": [
       {
        "bucket": "50-55%",
-       "n": 144,
-       "avg_predicted": 0.5244,
-       "actual_win_rate": 0.5278,
-       "abs_calibration_error": 0.0033,
-       "brier": 0.2518
+       "n": 148,
+       "avg_predicted": 0.5245,
+       "actual_win_rate": 0.5405,
+       "abs_calibration_error": 0.0161,
+       "brier": 0.2511
       },
       {
        "bucket": "55-60%",
-       "n": 90,
-       "avg_predicted": 0.5746,
-       "actual_win_rate": 0.6556,
-       "abs_calibration_error": 0.0809,
-       "brier": 0.2312
+       "n": 92,
+       "avg_predicted": 0.5748,
+       "actual_win_rate": 0.6522,
+       "abs_calibration_error": 0.0774,
+       "brier": 0.2316
       },
       {
        "bucket": "60-65%",
-       "n": 88,
+       "n": 90,
        "avg_predicted": 0.6225,
-       "actual_win_rate": 0.6136,
-       "abs_calibration_error": 0.0088,
-       "brier": 0.2379
+       "actual_win_rate": 0.6,
+       "abs_calibration_error": 0.0225,
+       "brier": 0.2412
       },
       {
        "bucket": "65-70%",
-       "n": 51,
+       "n": 53,
        "avg_predicted": 0.6716,
-       "actual_win_rate": 0.7255,
-       "abs_calibration_error": 0.0538,
-       "brier": 0.2041
+       "actual_win_rate": 0.717,
+       "abs_calibration_error": 0.0454,
+       "brier": 0.2069
       },
       {
        "bucket": "70-75%",
-       "n": 32,
-       "avg_predicted": 0.7196,
-       "actual_win_rate": 0.6875,
-       "abs_calibration_error": 0.0321,
-       "brier": 0.2185
+       "n": 33,
+       "avg_predicted": 0.7195,
+       "actual_win_rate": 0.697,
+       "abs_calibration_error": 0.0226,
+       "brier": 0.2143
       },
       {
        "bucket": "75-80%",
@@ -1395,54 +1395,54 @@
    },
    "all": {
     "boolin": {
-     "n": 460,
-     "brier": 0.2312,
-     "log_loss": 0.6541,
-     "accuracy": 0.6217,
-     "mean_predicted_home": 0.5244,
-     "actual_home_win_rate": 0.5261,
-     "calibration_error": 0.0311,
-     "favorite_overconfidence": -0.0221,
+     "n": 471,
+     "brier": 0.2317,
+     "log_loss": 0.6552,
+     "accuracy": 0.6221,
+     "mean_predicted_home": 0.5245,
+     "actual_home_win_rate": 0.5223,
+     "calibration_error": 0.0357,
+     "favorite_overconfidence": -0.0225,
      "buckets": [
       {
        "bucket": "50-55%",
-       "n": 154,
+       "n": 158,
        "avg_predicted": 0.5242,
-       "actual_win_rate": 0.5325,
-       "abs_calibration_error": 0.0083,
-       "brier": 0.2518
+       "actual_win_rate": 0.5443,
+       "abs_calibration_error": 0.0201,
+       "brier": 0.2511
       },
       {
        "bucket": "55-60%",
-       "n": 102,
-       "avg_predicted": 0.5746,
-       "actual_win_rate": 0.6373,
-       "abs_calibration_error": 0.0627,
-       "brier": 0.2347
+       "n": 104,
+       "avg_predicted": 0.5747,
+       "actual_win_rate": 0.6346,
+       "abs_calibration_error": 0.0599,
+       "brier": 0.235
       },
       {
        "bucket": "60-65%",
-       "n": 93,
+       "n": 95,
        "avg_predicted": 0.6222,
-       "actual_win_rate": 0.6022,
-       "abs_calibration_error": 0.02,
-       "brier": 0.2404
+       "actual_win_rate": 0.5895,
+       "abs_calibration_error": 0.0327,
+       "brier": 0.2435
       },
       {
        "bucket": "65-70%",
-       "n": 56,
-       "avg_predicted": 0.6724,
-       "actual_win_rate": 0.75,
-       "abs_calibration_error": 0.0776,
-       "brier": 0.195
+       "n": 58,
+       "avg_predicted": 0.6723,
+       "actual_win_rate": 0.7414,
+       "abs_calibration_error": 0.0691,
+       "brier": 0.1979
       },
       {
        "bucket": "70-75%",
-       "n": 35,
-       "avg_predicted": 0.7204,
-       "actual_win_rate": 0.7143,
-       "abs_calibration_error": 0.0061,
-       "brier": 0.2061
+       "n": 36,
+       "avg_predicted": 0.7202,
+       "actual_win_rate": 0.7222,
+       "abs_calibration_error": 0.002,
+       "brier": 0.2026
       },
       {
        "bucket": "75-80%",

@@ -5,7 +5,7 @@
   "NHL": "baseline-0.1",
   "MLB": "baseline-0.1"
  },
- "data_cutoff": "2026-12-11",
+ "data_cutoff": "2026-12-12",
  "calibration_status": {
   "NFL": "baseline-0.2 (NFL fit 2012-2021): coefficients fit on replay seasons < 2022 (research/fit_nfl.py); holdout result in model_scorecard.json",
   "NHL": "baseline-0.1: never fit to outcomes (uncalibrated)",
@@ -439,26 +439,26 @@
     "levels": [
      {
       "confidence": "high",
-      "n": 23,
-      "brier": 0.2162,
-      "log_loss": 0.6225,
-      "accuracy": 0.6522,
-      "calibration_error": 0.0732,
-      "favorite_overconfidence": -0.0531,
-      "avg_margin_error": 1.854,
+      "n": 32,
+      "brier": 0.2254,
+      "log_loss": 0.6416,
+      "accuracy": 0.6562,
+      "calibration_error": 0.1317,
+      "favorite_overconfidence": -0.0544,
+      "avg_margin_error": 1.895,
       "market_brier_same_games": null,
       "vs_market": null,
-      "interpretable": false
+      "interpretable": true
      },
      {
       "confidence": "medium",
-      "n": 402,
-      "brier": 0.2327,
-      "log_loss": 0.6575,
-      "accuracy": 0.6194,
-      "calibration_error": 0.0308,
-      "favorite_overconfidence": -0.0192,
-      "avg_margin_error": 2.084,
+      "n": 404,
+      "brier": 0.233,
+      "log_loss": 0.658,
+      "accuracy": 0.6188,
+      "calibration_error": 0.0304,
+      "favorite_overconfidence": -0.0189,
+      "avg_margin_error": 2.087,
       "market_brier_same_games": 0.2274,
       "vs_market": "no detectable difference in Brier (t=0.1)",
       "interpretable": true
@@ -477,34 +477,34 @@
       "interpretable": false
      }
     ],
-    "validated": null,
-    "verdict": "Not enough games in at least two confidence levels to test the labels.",
+    "validated": true,
+    "verdict": "Labels behave as intended: Brier and the gap to the market both improve in the order high < medium.",
     "note": "Thresholds unchanged (high >= 0.6 regression weight, medium >= 0.35). Not redefined here."
    },
    "all": {
     "levels": [
      {
       "confidence": "high",
-      "n": 23,
-      "brier": 0.2162,
-      "log_loss": 0.6225,
-      "accuracy": 0.6522,
-      "calibration_error": 0.0732,
-      "favorite_overconfidence": -0.0531,
-      "avg_margin_error": 1.854,
+      "n": 32,
+      "brier": 0.2254,
+      "log_loss": 0.6416,
+      "accuracy": 0.6562,
+      "calibration_error": 0.1317,
+      "favorite_overconfidence": -0.0544,
+      "avg_margin_error": 1.895,
       "market_brier_same_games": null,
       "vs_market": null,
-      "interpretable": false
+      "interpretable": true
      },
      {
       "confidence": "medium",
-      "n": 437,
-      "brier": 0.2319,
-      "log_loss": 0.6557,
-      "accuracy": 0.6201,
-      "calibration_error": 0.0324,
-      "favorite_overconfidence": -0.0205,
-      "avg_margin_error": 2.1,
+      "n": 439,
+      "brier": 0.2322,
+      "log_loss": 0.6562,
+      "accuracy": 0.6196,
+      "calibration_error": 0.032,
+      "favorite_overconfidence": -0.0202,
+      "avg_margin_error": 2.103,
       "market_brier_same_games": 0.2279,
       "vs_market": "no detectable difference in Brier (t=-0.2)",
       "interpretable": true
@@ -523,8 +523,8 @@
       "interpretable": false
      }
     ],
-    "validated": null,
-    "verdict": "Not enough games in at least two confidence levels to test the labels.",
+    "validated": true,
+    "verdict": "Labels behave as intended: Brier and the gap to the market both improve in the order high < medium.",
     "note": "Thresholds unchanged (high >= 0.6 regression weight, medium >= 0.35). Not redefined here."
    }
   }
