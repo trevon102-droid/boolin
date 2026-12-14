@@ -669,16 +669,16 @@
      },
      {
       "group": "9-12 games",
-      "n": 28,
-      "brier": 0.2103,
-      "log_loss": 0.6097,
-      "favorite_overconfidence": -0.0205,
+      "n": 41,
+      "brier": 0.2133,
+      "log_loss": 0.616,
+      "favorite_overconfidence": 0.0096,
       "market_brier_same_games": 0.1036,
       "boolin_minus_market_brier": 0.09452,
       "vs_market": "too few games to tell (n=2)",
-      "margin_mae": 8.46,
+      "margin_mae": 9.152,
       "share_extreme": 1.0,
-      "interpretable": false
+      "interpretable": true
      },
      {
       "group": "13+ games",
@@ -694,7 +694,7 @@
       "interpretable": false
      }
     ],
-    "verdict": "No material small-sample penalty relative to the market (4-5 games +0.0072 vs 6-8 games +0.0246)."
+    "verdict": "No material small-sample penalty relative to the market (4-5 games +0.0072 vs 9-12 games +0.0945)."
    },
    "all": {
     "metric": "fewer team games this season (home/away)",
@@ -766,16 +766,16 @@
      },
      {
       "group": "9-12 games",
-      "n": 28,
-      "brier": 0.2103,
-      "log_loss": 0.6097,
-      "favorite_overconfidence": -0.0205,
+      "n": 41,
+      "brier": 0.2133,
+      "log_loss": 0.616,
+      "favorite_overconfidence": 0.0096,
       "market_brier_same_games": 0.1036,
       "boolin_minus_market_brier": 0.09452,
       "vs_market": "too few games to tell (n=2)",
-      "margin_mae": 8.46,
+      "margin_mae": 9.152,
       "share_extreme": 1.0,
-      "interpretable": false
+      "interpretable": true
      },
      {
       "group": "13+ games",
@@ -791,7 +791,7 @@
       "interpretable": false
      }
     ],
-    "verdict": "No material small-sample penalty relative to the market (4-5 games +0.0072 vs 6-8 games +0.0246)."
+    "verdict": "No material small-sample penalty relative to the market (4-5 games +0.0072 vs 9-12 games +0.0945)."
    }
   },
   "k_games_diagnostic": {
@@ -999,14 +999,14 @@
      },
      {
       "group": "21-40 GP",
-      "n": 139,
-      "brier": 0.2358,
-      "log_loss": 0.6648,
-      "favorite_overconfidence": -0.0133,
+      "n": 143,
+      "brier": 0.2339,
+      "log_loss": 0.6607,
+      "favorite_overconfidence": -0.0241,
       "market_brier_same_games": null,
       "boolin_minus_market_brier": null,
       "vs_market": null,
-      "margin_mae": 2.141,
+      "margin_mae": 2.133,
       "share_extreme": null,
       "interpretable": true
      },
@@ -1083,14 +1083,14 @@
      },
      {
       "group": "21-40 GP",
-      "n": 139,
-      "brier": 0.2358,
-      "log_loss": 0.6648,
-      "favorite_overconfidence": -0.0133,
+      "n": 143,
+      "brier": 0.2339,
+      "log_loss": 0.6607,
+      "favorite_overconfidence": -0.0241,
       "market_brier_same_games": null,
       "boolin_minus_market_brier": null,
       "vs_market": null,
-      "margin_mae": 2.141,
+      "margin_mae": 2.133,
       "share_extreme": null,
       "interpretable": true
      },
