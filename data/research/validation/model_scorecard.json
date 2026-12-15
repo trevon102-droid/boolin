@@ -39,7 +39,7 @@
   "lean_allowed": false,
   "live_archive": {
    "n": 58,
-   "holdout": 125,
+   "holdout": 126,
    "older_version_rows": 15,
    "boolin": {
     "brier": 0.2023,
@@ -65,9 +65,9 @@
    }
   },
   "replay_fidelity": {
-   "n_overlap": 141,
-   "identical": 29,
-   "mean_abs_prob_diff": 0.0137,
+   "n_overlap": 142,
+   "identical": 30,
+   "mean_abs_prob_diff": 0.0136,
    "max_abs_prob_diff": 0.0713,
    "note": "Live card vs replay for the same game, same model version. Gaps mean the live pull saw different inputs than the replay (cause not confirmed per game)."
   }
@@ -75,32 +75,32 @@
  "NHL": {
   "model_version": "baseline-0.1",
   "validation_version": "validation-1.0",
-  "data_cutoff": "2026-12-13",
+  "data_cutoff": "2026-12-14",
   "primary_evidence": "live_archive holdout (games after 2026-10-05)",
-  "sample_size": 442,
+  "sample_size": 447,
   "development_size": 35,
-  "brier": 0.2322,
+  "brier": 0.2325,
   "market_brier": 0.2274,
-  "log_loss": 0.6564,
+  "log_loss": 0.6571,
   "market_log_loss": 0.6456,
-  "accuracy": 0.6244,
-  "calibration_error": 0.0338,
-  "favorite_overconfidence": -0.0242,
+  "accuracy": 0.6219,
+  "calibration_error": 0.0323,
+  "favorite_overconfidence": -0.0219,
   "market_comparison": "no detectable difference in Brier (t=0.1)",
-  "spread_mae": 2.068,
+  "spread_mae": 2.065,
   "market_spread_mae": null,
   "confidence_validated": true,
   "calibration_status": "needs_calibration",
   "validation_status": "validated: calibration off",
   "recommendation": "PROMISING BUT UNCALIBRATED",
   "reasons": [
-   "holdout calibration error 0.0338, favourite overconfidence -0.0242 (needs <= 0.025 / +-0.02 with n >= 300)",
+   "holdout calibration error 0.0323, favourite overconfidence -0.0219 (needs <= 0.025 / +-0.02 with n >= 300)",
    "holdout vs market: no detectable difference in Brier (t=0.1)"
   ],
   "lean_allowed": false,
   "live_archive": {
    "n": 103,
-   "holdout": 442,
+   "holdout": 447,
    "older_version_rows": 0,
    "boolin": {
     "brier": 0.2266,
