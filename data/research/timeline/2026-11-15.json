@@ -1980,6 +1980,16 @@
    "new": "week 15",
    "source": "NFL injury report (nflverse)",
    "cause": "Change detected; cause not confirmed."
+  },
+  {
+   "t": "2026-12-18T19:48-05:00",
+   "game_key": "2026-11-15-NFL-BUF-NYJ",
+   "type": "injury_report",
+   "field": "BUF injury list",
+   "old": "not covered",
+   "new": "2 player(s) listed",
+   "source": "NFL injury report week 15",
+   "cause": "Change detected; cause not confirmed."
   }
  ],
  "2026-11-15-NFL-CAR-NO": [
@@ -8110,6 +8120,16 @@
    "new": "week 15",
    "source": "NFL injury report (nflverse)",
    "cause": "Change detected; cause not confirmed."
+  },
+  {
+   "t": "2026-12-18T19:48-05:00",
+   "game_key": "2026-11-15-NFL-SEA-LV",
+   "type": "injury_report",
+   "field": "SEA injury list",
+   "old": "not covered",
+   "new": "5 player(s) listed",
+   "source": "NFL injury report week 15",
+   "cause": "Change detected; cause not confirmed."
   }
  ],
  "2026-11-15-NFL-SF-DAL": [
@@ -8963,6 +8983,32 @@
    "new": "5 player(s) listed",
    "source": "NFL injury report week 15",
    "cause": "Change detected; cause not confirmed."
+  },
+  {
+   "t": "2026-12-18T19:48-05:00",
+   "game_key": "2026-11-15-NFL-SF-DAL",
+   "type": "model",
+   "field": "Boolin projected total",
+   "old": 52.7,
+   "new": 52.5,
+   "source": "Boolin model",
+   "cause": "Boolin moved from 36.3% to 36.1% (home margin -4.79 \u2192 -4.86). Model components that moved: 1. Defense (EPA/play allowed, regressed) -0.24 (home allows +0.103 vs away allows -0.022 x 32.45); 2. Offense (EPA/play, regressed) +0.17 (home +0.095 vs away +0.142 EPA/play x 58.15). No other tracked field changed in the same pull, so the input change behind it is not identified.",
+   "detail": {
+    "text": "Boolin moved from 36.3% to 36.1% (home margin -4.79 \u2192 -4.86). Model components that moved: 1. Defense (EPA/play allowed, regressed) -0.24 (home allows +0.103 vs away allows -0.022 x 32.45); 2. Offense (EPA/play, regressed) +0.17 (home +0.095 vs away +0.142 EPA/play x 58.15). No other tracked field changed in the same pull, so the input change behind it is not identified.",
+    "components": [
+     {
+      "component": "Defense (EPA/play allowed, regressed)",
+      "margin_change": -0.24,
+      "now": "home allows +0.103 vs away allows -0.022 x 32.45"
+     },
+     {
+      "component": "Offense (EPA/play, regressed)",
+      "margin_change": 0.17,
+      "now": "home +0.095 vs away +0.142 EPA/play x 58.15"
+     }
+    ],
+    "same_pull_updates": []
+   }
   }
  ],
  "2026-11-15-NFL-PIT-CIN": [

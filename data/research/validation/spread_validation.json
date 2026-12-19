@@ -5,7 +5,7 @@
   "NHL": "baseline-0.1",
   "MLB": "baseline-0.1"
  },
- "data_cutoff": "2026-12-16",
+ "data_cutoff": "2026-12-17",
  "calibration_status": {
   "NFL": "baseline-0.2 (NFL fit 2012-2021): coefficients fit on replay seasons < 2022 (research/fit_nfl.py); holdout result in model_scorecard.json",
   "NHL": "baseline-0.1: never fit to outcomes (uncalibrated)",
@@ -84,35 +84,35 @@
    },
    "holdout": {
     "boolin_margin": {
-     "n": 1267,
-     "mae": 10.124,
-     "rmse": 12.984,
-     "mean_error": 0.189,
-     "median_error": -0.51,
-     "directional_accuracy": 0.6089
+     "n": 1268,
+     "mae": 10.117,
+     "rmse": 12.98,
+     "mean_error": 0.191,
+     "median_error": -0.505,
+     "directional_accuracy": 0.6092
     },
     "same_games": {
-     "n": 1267,
+     "n": 1268,
      "boolin": {
-      "n": 1267,
-      "mae": 10.124,
-      "rmse": 12.984,
-      "mean_error": 0.189,
-      "median_error": -0.51
+      "n": 1268,
+      "mae": 10.117,
+      "rmse": 12.98,
+      "mean_error": 0.191,
+      "median_error": -0.505
      },
      "market_implied": {
-      "n": 1267,
-      "mae": 9.53,
-      "rmse": 12.363,
-      "mean_error": 0.583,
+      "n": 1268,
+      "mae": 9.523,
+      "rmse": 12.359,
+      "mean_error": 0.582,
       "median_error": 0.0,
-      "directional_accuracy": 0.6733
+      "directional_accuracy": 0.6735
      },
      "abs_error_paired": {
-      "n": 1267,
-      "mean_diff": 0.59327,
-      "se": 0.09774,
-      "t": 6.07,
+      "n": 1268,
+      "mean_diff": 0.59424,
+      "se": 0.09767,
+      "t": 6.08,
       "verdict": "market margin abs error better (t=6.1)",
       "note": "mean of Boolin minus market per-game margin abs error; negative favours Boolin"
      }
@@ -128,9 +128,9 @@
       },
       {
        "gap": "2.5-5 pts",
-       "n": 383,
+       "n": 384,
        "pushes": 10,
-       "boolin_side_cover_rate": 0.4879,
+       "boolin_side_cover_rate": 0.4893,
        "interpretable": true
       },
       {
@@ -142,9 +142,9 @@
       },
       {
        "gap": "1+ pts",
-       "n": 985,
+       "n": 986,
        "pushes": 25,
-       "boolin_side_cover_rate": 0.4958,
+       "boolin_side_cover_rate": 0.4964,
        "interpretable": true
       }
      ],
@@ -153,35 +153,35 @@
    },
    "all": {
     "boolin_margin": {
-     "n": 3796,
-     "mae": 10.437,
-     "rmse": 13.416,
-     "mean_error": 0.063,
-     "median_error": -0.32,
-     "directional_accuracy": 0.6213
+     "n": 3797,
+     "mae": 10.435,
+     "rmse": 13.414,
+     "mean_error": 0.064,
+     "median_error": -0.31,
+     "directional_accuracy": 0.6214
     },
     "same_games": {
-     "n": 3796,
+     "n": 3797,
      "boolin": {
-      "n": 3796,
-      "mae": 10.437,
-      "rmse": 13.416,
-      "mean_error": 0.063,
-      "median_error": -0.32
+      "n": 3797,
+      "mae": 10.435,
+      "rmse": 13.414,
+      "mean_error": 0.064,
+      "median_error": -0.31
      },
      "market_implied": {
-      "n": 3796,
-      "mae": 9.948,
-      "rmse": 12.867,
+      "n": 3797,
+      "mae": 9.945,
+      "rmse": 12.866,
       "mean_error": 0.125,
       "median_error": 0.0,
-      "directional_accuracy": 0.6661
+      "directional_accuracy": 0.6662
      },
      "abs_error_paired": {
-      "n": 3796,
-      "mean_diff": 0.48945,
-      "se": 0.05451,
-      "t": 8.98,
+      "n": 3797,
+      "mean_diff": 0.4898,
+      "se": 0.0545,
+      "t": 8.99,
       "verdict": "market margin abs error better (t=9.0)",
       "note": "mean of Boolin minus market per-game margin abs error; negative favours Boolin"
      }
@@ -197,9 +197,9 @@
       },
       {
        "gap": "2.5-5 pts",
-       "n": 1129,
+       "n": 1130,
        "pushes": 31,
-       "boolin_side_cover_rate": 0.4836,
+       "boolin_side_cover_rate": 0.4841,
        "interpretable": true
       },
       {
@@ -211,9 +211,9 @@
       },
       {
        "gap": "1+ pts",
-       "n": 2880,
+       "n": 2881,
        "pushes": 74,
-       "boolin_side_cover_rate": 0.4968,
+       "boolin_side_cover_rate": 0.497,
        "interpretable": true
       }
      ],
