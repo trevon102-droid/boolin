@@ -5,7 +5,7 @@
   "NHL": "baseline-0.1",
   "MLB": "baseline-0.1"
  },
- "data_cutoff": "2026-12-18",
+ "data_cutoff": "2026-12-19",
  "calibration_status": {
   "NFL": "baseline-0.2 (NFL fit 2012-2021): coefficients fit on replay seasons < 2022 (research/fit_nfl.py); holdout result in model_scorecard.json",
   "NHL": "baseline-0.1: never fit to outcomes (uncalibrated)",
@@ -55,79 +55,79 @@
    },
    "holdout": {
     "boolin_total": {
-     "n": 1268,
-     "mae": 10.701,
-     "rmse": 13.546,
-     "mean_error": -0.506,
+     "n": 1270,
+     "mae": 10.697,
+     "rmse": 13.542,
+     "mean_error": -0.496,
      "median_error": -1.3
     },
     "same_games": {
-     "n": 1268,
+     "n": 1270,
      "boolin": {
-      "n": 1268,
-      "mae": 10.701,
-      "rmse": 13.546,
-      "mean_error": -0.506,
+      "n": 1270,
+      "mae": 10.697,
+      "rmse": 13.542,
+      "mean_error": -0.496,
       "median_error": -1.3
      },
      "market_line": {
-      "n": 1268,
-      "mae": 10.212,
-      "rmse": 13.079,
-      "mean_error": 1.013,
+      "n": 1270,
+      "mae": 10.202,
+      "rmse": 13.07,
+      "mean_error": 1.017,
       "median_error": 0.5
      },
      "abs_error_paired": {
-      "n": 1268,
-      "mean_diff": 0.48849,
-      "se": 0.09607,
-      "t": 5.08,
-      "verdict": "market total abs error better (t=5.1)",
+      "n": 1270,
+      "mean_diff": 0.49528,
+      "se": 0.09613,
+      "t": 5.15,
+      "verdict": "market total abs error better (t=5.2)",
       "note": "mean of Boolin minus market per-game total abs error; negative favours Boolin"
      }
     },
     "directional_accuracy_vs_line": {
-     "n": 1138,
-     "rate": 0.4903,
+     "n": 1140,
+     "rate": 0.4904,
      "note": "games where Boolin's total was >= 0.5 off the line, pushes left out"
     },
     "status": "Totals are not validated as an edge; they stay out of the overall model-vs-market label."
    },
    "all": {
     "boolin_total": {
-     "n": 3797,
-     "mae": 10.869,
-     "rmse": 13.717,
-     "mean_error": -0.174,
+     "n": 3799,
+     "mae": 10.868,
+     "rmse": 13.715,
+     "mean_error": -0.171,
      "median_error": -0.9
     },
     "same_games": {
-     "n": 3797,
+     "n": 3799,
      "boolin": {
-      "n": 3797,
-      "mae": 10.869,
-      "rmse": 13.717,
-      "mean_error": -0.174,
+      "n": 3799,
+      "mae": 10.868,
+      "rmse": 13.715,
+      "mean_error": -0.171,
       "median_error": -0.9
      },
      "market_line": {
-      "n": 3797,
-      "mae": 10.515,
-      "rmse": 13.298,
-      "mean_error": 0.51,
+      "n": 3799,
+      "mae": 10.512,
+      "rmse": 13.295,
+      "mean_error": 0.512,
       "median_error": -0.5
      },
      "abs_error_paired": {
-      "n": 3797,
-      "mean_diff": 0.35362,
-      "se": 0.05045,
-      "t": 7.01,
-      "verdict": "market total abs error better (t=7.0)",
+      "n": 3799,
+      "mean_diff": 0.35596,
+      "se": 0.05047,
+      "t": 7.05,
+      "verdict": "market total abs error better (t=7.1)",
       "note": "mean of Boolin minus market per-game total abs error; negative favours Boolin"
      }
     },
     "directional_accuracy_vs_line": {
-     "n": 3339,
+     "n": 3341,
      "rate": 0.4924,
      "note": "games where Boolin's total was >= 0.5 off the line, pushes left out"
     },
