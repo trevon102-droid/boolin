@@ -1,10 +1,103 @@
 {
- "pulled_at_et": "2026-12-20T19:34-05:00",
- "date": "2026-12-20",
+ "pulled_at_et": "2026-12-21T17:41-05:00",
+ "date": "2026-12-21",
  "season": 2026,
- "games": [],
+ "games": [
+  {
+   "espn_id": "401874408",
+   "name": "WMU VS TXST",
+   "start_et": "2:30 PM ET",
+   "status": "In Progress",
+   "completed": false,
+   "away_score": 17.0,
+   "home_score": 51.0,
+   "note": "Famous Idaho Potato Bowl",
+   "away": {
+    "id": "2711",
+    "abbr": "WMU",
+    "name": "Western Michigan Broncos",
+    "score": "17",
+    "record": "8-4",
+    "rank": null,
+    "conference_id": "15"
+   },
+   "home": {
+    "id": "326",
+    "abbr": "TXST",
+    "name": "Texas State Bobcats",
+    "score": "51",
+    "record": "7-5",
+    "rank": null,
+    "conference_id": "9"
+   },
+   "neutral_site": true,
+   "conference_game": false,
+   "venue": "Albertsons Stadium",
+   "indoor": false,
+   "tv": "ESPN",
+   "espn_line": null,
+   "fpi_projection": null,
+   "injuries": null,
+   "weather": {
+    "temperature": 40,
+    "highTemperature": 40,
+    "lowTemperature": 40,
+    "conditionId": "Cloudy",
+    "gust": 11,
+    "precipitation": 12,
+    "link": {
+     "language": "en-US",
+     "rel": [
+      "83706"
+     ],
+     "href": "http://www.accuweather.com/en/us/albertsons-stadium-id/83702/current-weather/53566_poi?lang=en-us",
+     "text": "Weather",
+     "shortText": "Weather",
+     "isExternal": true,
+     "isPremium": false
+    }
+   }
+  },
+  {
+   "espn_id": "401874407",
+   "name": "APP VS MTSU",
+   "start_et": "11:00 AM ET",
+   "status": "Final",
+   "completed": true,
+   "away_score": 45.0,
+   "home_score": 10.0,
+   "note": "Myrtle Beach Bowl",
+   "away": {
+    "id": "2026",
+    "abbr": "APP",
+    "name": "App State Mountaineers",
+    "score": "45",
+    "record": "8-5",
+    "rank": null,
+    "conference_id": "37"
+   },
+   "home": {
+    "id": "2393",
+    "abbr": "MTSU",
+    "name": "Middle Tennessee Blue Raiders",
+    "score": "10",
+    "record": "7-6",
+    "rank": null,
+    "conference_id": "12"
+   },
+   "neutral_site": true,
+   "conference_game": false,
+   "venue": "Brooks Stadium (SC)",
+   "indoor": false,
+   "tv": "ESPN",
+   "espn_line": null,
+   "fpi_projection": null,
+   "injuries": null,
+   "weather": null
+  }
+ ],
  "games_ranked": 0,
- "games_unranked": 0,
+ "games_unranked": 2,
  "ap_top25": [
   {
    "rank": 1,
@@ -184,30 +277,6 @@
  ],
  "next_3_days": [
   {
-   "date": "2026-12-21",
-   "name": "APP VS MTSU",
-   "start_et": "11:00 AM ET",
-   "away_rank": null,
-   "home_rank": null,
-   "espn_line": {
-    "details": "APP -7",
-    "total": 51.5,
-    "provider": "DraftKings"
-   }
-  },
-  {
-   "date": "2026-12-21",
-   "name": "WMU VS TXST",
-   "start_et": "2:30 PM ET",
-   "away_rank": null,
-   "home_rank": null,
-   "espn_line": {
-    "details": "TXST -13.5",
-    "total": 56.5,
-    "provider": "DraftKings"
-   }
-  },
-  {
    "date": "2026-12-22",
    "name": "DEL VS M-OH",
    "start_et": "1:30 PM ET",
@@ -227,7 +296,7 @@
    "home_rank": null,
    "espn_line": {
     "details": "GASO -10.5",
-    "total": 53.5,
+    "total": 52.5,
     "provider": "DraftKings"
    }
   },
@@ -251,7 +320,7 @@
    "home_rank": null,
    "espn_line": {
     "details": "UL -3",
-    "total": 48.5,
+    "total": 49.5,
     "provider": "DraftKings"
    }
   },
@@ -286,8 +355,32 @@
    "away_rank": null,
    "home_rank": null,
    "espn_line": {
-    "details": "LIB -3",
-    "total": 44.5,
+    "details": "LIB -3.5",
+    "total": 43.5,
+    "provider": "DraftKings"
+   }
+  },
+  {
+   "date": "2026-12-24",
+   "name": "WYO VS TULN",
+   "start_et": "2:30 PM ET",
+   "away_rank": null,
+   "home_rank": null,
+   "espn_line": {
+    "details": "WYO -1.5",
+    "total": 46.5,
+    "provider": "DraftKings"
+   }
+  },
+  {
+   "date": "2026-12-24",
+   "name": "SDSU VS UNLV",
+   "start_et": "7:00 PM ET",
+   "away_rank": null,
+   "home_rank": null,
+   "espn_line": {
+    "details": "UNLV -2.5",
+    "total": 51.5,
     "provider": "DraftKings"
    }
   }
@@ -298,6 +391,7 @@
  },
  "components": {
   "scoreboard": "ok",
+  "summaries": "ok",
   "next_3_days": "ok",
   "ap_poll": "ok",
   "cfbd": "skipped"
