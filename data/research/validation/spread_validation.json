@@ -5,7 +5,7 @@
   "NHL": "baseline-0.1",
   "MLB": "baseline-0.1"
  },
- "data_cutoff": "2026-12-19",
+ "data_cutoff": "2026-12-20",
  "calibration_status": {
   "NFL": "baseline-0.2 (NFL fit 2012-2021): coefficients fit on replay seasons < 2022 (research/fit_nfl.py); holdout result in model_scorecard.json",
   "NHL": "baseline-0.1: never fit to outcomes (uncalibrated)",
@@ -84,35 +84,35 @@
    },
    "holdout": {
     "boolin_margin": {
-     "n": 1270,
-     "mae": 10.105,
-     "rmse": 12.97,
-     "mean_error": 0.191,
+     "n": 1280,
+     "mae": 10.106,
+     "rmse": 12.969,
+     "mean_error": 0.19,
      "median_error": -0.505,
-     "directional_accuracy": 0.6098
+     "directional_accuracy": 0.6102
     },
     "same_games": {
-     "n": 1270,
+     "n": 1280,
      "boolin": {
-      "n": 1270,
-      "mae": 10.105,
-      "rmse": 12.97,
-      "mean_error": 0.191,
+      "n": 1280,
+      "mae": 10.106,
+      "rmse": 12.969,
+      "mean_error": 0.19,
       "median_error": -0.505
      },
      "market_implied": {
-      "n": 1270,
-      "mae": 9.513,
-      "rmse": 12.35,
-      "mean_error": 0.587,
+      "n": 1280,
+      "mae": 9.519,
+      "rmse": 12.354,
+      "mean_error": 0.578,
       "median_error": 0.0,
-      "directional_accuracy": 0.674
+      "directional_accuracy": 0.6732
      },
      "abs_error_paired": {
-      "n": 1270,
-      "mean_diff": 0.59165,
-      "se": 0.09753,
-      "t": 6.07,
+      "n": 1280,
+      "mean_diff": 0.58751,
+      "se": 0.09701,
+      "t": 6.06,
       "verdict": "market margin abs error better (t=6.1)",
       "note": "mean of Boolin minus market per-game margin abs error; negative favours Boolin"
      }
@@ -121,30 +121,30 @@
      "rows": [
       {
        "gap": "1-2.5 pts",
-       "n": 373,
+       "n": 376,
        "pushes": 10,
-       "boolin_side_cover_rate": 0.4876,
+       "boolin_side_cover_rate": 0.4891,
        "interpretable": true
       },
       {
        "gap": "2.5-5 pts",
-       "n": 384,
+       "n": 387,
        "pushes": 10,
-       "boolin_side_cover_rate": 0.4893,
+       "boolin_side_cover_rate": 0.4907,
        "interpretable": true
       },
       {
        "gap": "5+ pts",
-       "n": 230,
+       "n": 231,
        "pushes": 5,
-       "boolin_side_cover_rate": 0.5244,
+       "boolin_side_cover_rate": 0.5221,
        "interpretable": true
       },
       {
        "gap": "1+ pts",
-       "n": 987,
+       "n": 994,
        "pushes": 25,
-       "boolin_side_cover_rate": 0.4969,
+       "boolin_side_cover_rate": 0.4974,
        "interpretable": true
       }
      ],
@@ -153,35 +153,35 @@
    },
    "all": {
     "boolin_margin": {
-     "n": 3799,
-     "mae": 10.431,
-     "rmse": 13.411,
+     "n": 3809,
+     "mae": 10.43,
+     "rmse": 13.409,
      "mean_error": 0.064,
      "median_error": -0.31,
-     "directional_accuracy": 0.6216
+     "directional_accuracy": 0.6217
     },
     "same_games": {
-     "n": 3799,
+     "n": 3809,
      "boolin": {
-      "n": 3799,
-      "mae": 10.431,
-      "rmse": 13.411,
+      "n": 3809,
+      "mae": 10.43,
+      "rmse": 13.409,
       "mean_error": 0.064,
       "median_error": -0.31
      },
      "market_implied": {
-      "n": 3799,
-      "mae": 9.942,
-      "rmse": 12.862,
-      "mean_error": 0.127,
+      "n": 3809,
+      "mae": 9.943,
+      "rmse": 12.863,
+      "mean_error": 0.125,
       "median_error": 0.0,
-      "directional_accuracy": 0.6664
+      "directional_accuracy": 0.6661
      },
      "abs_error_paired": {
-      "n": 3799,
-      "mean_diff": 0.48899,
-      "se": 0.05447,
-      "t": 8.98,
+      "n": 3809,
+      "mean_diff": 0.48787,
+      "se": 0.05438,
+      "t": 8.97,
       "verdict": "market margin abs error better (t=9.0)",
       "note": "mean of Boolin minus market per-game margin abs error; negative favours Boolin"
      }
@@ -190,30 +190,30 @@
      "rows": [
       {
        "gap": "1-2.5 pts",
-       "n": 1157,
+       "n": 1160,
        "pushes": 31,
-       "boolin_side_cover_rate": 0.5071,
+       "boolin_side_cover_rate": 0.5075,
        "interpretable": true
       },
       {
        "gap": "2.5-5 pts",
-       "n": 1130,
+       "n": 1133,
        "pushes": 31,
-       "boolin_side_cover_rate": 0.4841,
+       "boolin_side_cover_rate": 0.4846,
        "interpretable": true
       },
       {
        "gap": "5+ pts",
-       "n": 595,
+       "n": 596,
        "pushes": 12,
-       "boolin_side_cover_rate": 0.5026,
+       "boolin_side_cover_rate": 0.5017,
        "interpretable": true
       },
       {
        "gap": "1+ pts",
-       "n": 2882,
+       "n": 2889,
        "pushes": 74,
-       "boolin_side_cover_rate": 0.4972,
+       "boolin_side_cover_rate": 0.4973,
        "interpretable": true
       }
      ],
@@ -433,12 +433,12 @@
    },
    "holdout": {
     "boolin_margin": {
-     "n": 127,
-     "mae": 9.914,
-     "rmse": 12.75,
-     "mean_error": -1.19,
+     "n": 129,
+     "mae": 9.794,
+     "rmse": 12.654,
+     "mean_error": -1.169,
      "median_error": -1.73,
-     "directional_accuracy": 0.6349
+     "directional_accuracy": 0.6406
     },
     "same_games": {
      "n": 57,
@@ -502,12 +502,12 @@
    },
    "all": {
     "boolin_margin": {
-     "n": 128,
-     "mae": 10.036,
-     "rmse": 12.899,
-     "mean_error": -1.38,
+     "n": 130,
+     "mae": 9.916,
+     "rmse": 12.803,
+     "mean_error": -1.357,
      "median_error": -1.755,
-     "directional_accuracy": 0.6299
+     "directional_accuracy": 0.6357
     },
     "same_games": {
      "n": 58,
@@ -586,23 +586,23 @@
    },
    "holdout": {
     "boolin_margin": {
-     "n": 473,
-     "mae": 2.056,
-     "rmse": 2.473,
-     "mean_error": -0.076,
-     "median_error": -0.225,
-     "directional_accuracy": 0.6152
+     "n": 480,
+     "mae": 2.054,
+     "rmse": 2.469,
+     "mean_error": -0.083,
+     "median_error": -0.238,
+     "directional_accuracy": 0.6125
     },
     "market": "not applicable: puck/run lines are fixed at +/-1.5, so the market's margin estimate isn't stored; Boolin's margin is checked against results only"
    },
    "all": {
     "boolin_margin": {
-     "n": 508,
-     "mae": 2.071,
-     "rmse": 2.495,
-     "mean_error": -0.032,
-     "median_error": -0.15,
-     "directional_accuracy": 0.6161
+     "n": 515,
+     "mae": 2.069,
+     "rmse": 2.491,
+     "mean_error": -0.04,
+     "median_error": -0.167,
+     "directional_accuracy": 0.6136
     },
     "market": "not applicable: puck/run lines are fixed at +/-1.5, so the market's margin estimate isn't stored; Boolin's margin is checked against results only"
    }

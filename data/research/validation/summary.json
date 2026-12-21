@@ -9,8 +9,8 @@
   "baseline-0.1",
   "baseline-0.2"
  ],
- "built_at": "2026-12-20T14:28-05:00",
- "data_cutoff": "2026-12-19",
+ "built_at": "2026-12-20T19:34-05:00",
+ "data_cutoff": "2026-12-20",
  "filters": {
   "league": null,
   "since": null,
@@ -26,18 +26,18 @@
   "nfl_replay": "development = seasons < 2022; holdout = 2022+"
  },
  "warning": "rows span model versions ['baseline-0.1', 'baseline-0.2']: each table is per league and per source, and rows from an older version sit in their own '<source> @<version>' slice",
- "rows": 4482,
- "excluded": 460,
+ "rows": 4501,
+ "excluded": 470,
  "by_source": {
   "NFL nfl_replay": {
-   "rows": 3799,
+   "rows": 3809,
    "development": 2529,
-   "holdout": 1270,
+   "holdout": 1280,
    "model_versions": [
     "baseline-0.2"
    ],
    "first": "2012-09-13",
-   "last": "2026-12-19"
+   "last": "2026-12-20"
   },
   "NFL live_archive @baseline-0.1": {
    "rows": 15,
@@ -50,24 +50,24 @@
    "last": "2026-10-04"
   },
   "NFL live_archive": {
-   "rows": 128,
+   "rows": 130,
    "development": 1,
-   "holdout": 127,
+   "holdout": 129,
    "model_versions": [
     "baseline-0.2"
    ],
    "first": "2026-10-05",
-   "last": "2026-12-17"
+   "last": "2026-12-19"
   },
   "NHL live_archive": {
-   "rows": 508,
+   "rows": 515,
    "development": 35,
-   "holdout": 473,
+   "holdout": 480,
    "model_versions": [
     "baseline-0.1"
    ],
    "first": "2026-10-01",
-   "last": "2026-12-18"
+   "last": "2026-12-19"
   },
   "MLB live_archive": {
    "rows": 32,
@@ -83,11 +83,11 @@
  "excluded_by_reason": {
   "nfl_replay: no current-season plays before this week for a team (the live model has no projection either)": 241,
   "live_archive: no Boolin model for this league": 203,
-  "live_archive: no confirmed final score on file": 16
+  "live_archive: no confirmed final score on file": 26
  },
  "replay": {
   "version": "nfl-replay-1",
-  "built_at_et": "2026-12-20T14:28-05:00",
+  "built_at_et": "2026-12-20T19:34-05:00",
   "status": {
    "2012": "kept",
    "2013": "kept",
@@ -103,40 +103,40 @@
    "2023": "kept",
    "2024": "kept",
    "2025": "kept",
-   "2026": "built 211 games"
+   "2026": "built 221 games"
   },
   "present": true
  },
  "replay_fidelity": {
-  "n_overlap": 143,
-  "identical": 31,
-  "mean_abs_prob_diff": 0.0135,
+  "n_overlap": 145,
+  "identical": 33,
+  "mean_abs_prob_diff": 0.0133,
   "max_abs_prob_diff": 0.0713,
   "note": "Live card vs replay for the same game, same model version. Gaps mean the live pull saw different inputs than the replay (cause not confirmed per game)."
  },
  "headline": {
   "NFL": {
-   "sample_size": 1270,
-   "brier": 0.2259,
-   "market_brier": 0.2085,
-   "log_loss": 0.6432,
-   "calibration_error": 0.029,
-   "market_comparison": "market Brier better (t=5.9)",
-   "spread_mae": 10.105,
+   "sample_size": 1280,
+   "brier": 0.2258,
+   "market_brier": 0.2089,
+   "log_loss": 0.6435,
+   "calibration_error": 0.0276,
+   "market_comparison": "market Brier better (t=5.8)",
+   "spread_mae": 10.106,
    "confidence_validated": false,
    "calibration_status": "needs_calibration",
    "validation_status": "validated: calibration off",
    "recommendation": "CALIBRATION NEEDED"
   },
   "NHL": {
-   "sample_size": 473,
-   "brier": 0.2331,
+   "sample_size": 480,
+   "brier": 0.2336,
    "market_brier": 0.2274,
-   "log_loss": 0.658,
-   "calibration_error": 0.033,
+   "log_loss": 0.6591,
+   "calibration_error": 0.0328,
    "market_comparison": "no detectable difference in Brier (t=0.1)",
-   "spread_mae": 2.056,
-   "confidence_validated": true,
+   "spread_mae": 2.054,
+   "confidence_validated": false,
    "calibration_status": "needs_calibration",
    "validation_status": "validated: calibration off",
    "recommendation": "PROMISING BUT UNCALIBRATED"

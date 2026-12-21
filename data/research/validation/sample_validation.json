@@ -5,7 +5,7 @@
   "NHL": "baseline-0.1",
   "MLB": "baseline-0.1"
  },
- "data_cutoff": "2026-12-19",
+ "data_cutoff": "2026-12-20",
  "calibration_status": {
   "NFL": "baseline-0.2 (NFL fit 2012-2021): coefficients fit on replay seasons < 2022 (research/fit_nfl.py); holdout result in model_scorecard.json",
   "NHL": "baseline-0.1: never fit to outcomes (uncalibrated)",
@@ -193,19 +193,19 @@
      },
      {
       "group": "13+ games",
-      "n": 310,
-      "brier": 0.2154,
-      "log_loss": 0.6191,
-      "favorite_overconfidence": 0.0085,
-      "market_brier_same_games": 0.1939,
-      "boolin_minus_market_brier": 0.02149,
-      "vs_market": "market Brier better (t=3.7)",
-      "margin_mae": 10.35,
-      "share_extreme": 0.2903,
+      "n": 320,
+      "brier": 0.2155,
+      "log_loss": 0.621,
+      "favorite_overconfidence": 0.0063,
+      "market_brier_same_games": 0.1957,
+      "boolin_minus_market_brier": 0.01981,
+      "vs_market": "market Brier better (t=3.5)",
+      "margin_mae": 10.347,
+      "share_extreme": 0.2938,
       "interpretable": true
      }
     ],
-    "verdict": "No material small-sample penalty relative to the market (1 game +0.0197 vs 13+ games +0.0215)."
+    "verdict": "No material small-sample penalty relative to the market (1 game +0.0197 vs 13+ games +0.0198)."
    },
    "all": {
     "metric": "fewer team games this season (home/away)",
@@ -290,19 +290,19 @@
      },
      {
       "group": "13+ games",
-      "n": 920,
+      "n": 930,
       "brier": 0.2169,
-      "log_loss": 0.6231,
-      "favorite_overconfidence": -0.0071,
-      "market_brier_same_games": 0.1986,
-      "boolin_minus_market_brier": 0.01824,
-      "vs_market": "market Brier better (t=5.5)",
-      "margin_mae": 10.454,
-      "share_extreme": 0.3174,
+      "log_loss": 0.6237,
+      "favorite_overconfidence": -0.0077,
+      "market_brier_same_games": 0.1992,
+      "boolin_minus_market_brier": 0.01769,
+      "vs_market": "market Brier better (t=5.3)",
+      "margin_mae": 10.452,
+      "share_extreme": 0.3183,
       "interpretable": true
      }
     ],
-    "verdict": "No material small-sample penalty relative to the market (1 game +0.0249 vs 13+ games +0.0182)."
+    "verdict": "No material small-sample penalty relative to the market (1 game +0.0249 vs 13+ games +0.0177)."
    }
   },
   "live_archive @baseline-0.1": {
@@ -682,14 +682,14 @@
      },
      {
       "group": "13+ games",
-      "n": 1,
-      "brier": 0.0335,
-      "log_loss": 0.2021,
-      "favorite_overconfidence": -0.183,
+      "n": 3,
+      "brier": 0.0996,
+      "log_loss": 0.3687,
+      "favorite_overconfidence": -0.3029,
       "market_brier_same_games": null,
       "boolin_minus_market_brier": null,
       "vs_market": null,
-      "margin_mae": 2.32,
+      "margin_mae": 2.24,
       "share_extreme": null,
       "interpretable": false
      }
@@ -779,14 +779,14 @@
      },
      {
       "group": "13+ games",
-      "n": 1,
-      "brier": 0.0335,
-      "log_loss": 0.2021,
-      "favorite_overconfidence": -0.183,
+      "n": 3,
+      "brier": 0.0996,
+      "log_loss": 0.3687,
+      "favorite_overconfidence": -0.3029,
       "market_brier_same_games": null,
       "boolin_minus_market_brier": null,
       "vs_market": null,
-      "margin_mae": 2.32,
+      "margin_mae": 2.24,
       "share_extreme": null,
       "interpretable": false
      }
@@ -999,14 +999,14 @@
      },
      {
       "group": "21-40 GP",
-      "n": 174,
-      "brier": 0.2359,
-      "log_loss": 0.6645,
-      "favorite_overconfidence": 0.0024,
+      "n": 181,
+      "brier": 0.2373,
+      "log_loss": 0.6671,
+      "favorite_overconfidence": 0.0084,
       "market_brier_same_games": null,
       "boolin_minus_market_brier": null,
       "vs_market": null,
-      "margin_mae": 2.088,
+      "margin_mae": 2.082,
       "share_extreme": null,
       "interpretable": true
      },
@@ -1083,14 +1083,14 @@
      },
      {
       "group": "21-40 GP",
-      "n": 174,
-      "brier": 0.2359,
-      "log_loss": 0.6645,
-      "favorite_overconfidence": 0.0024,
+      "n": 181,
+      "brier": 0.2373,
+      "log_loss": 0.6671,
+      "favorite_overconfidence": 0.0084,
       "market_brier_same_games": null,
       "boolin_minus_market_brier": null,
       "vs_market": null,
-      "margin_mae": 2.088,
+      "margin_mae": 2.082,
       "share_extreme": null,
       "interpretable": true
      },
