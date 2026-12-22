@@ -39,7 +39,7 @@
   "lean_allowed": false,
   "live_archive": {
    "n": 58,
-   "holdout": 137,
+   "holdout": 141,
    "older_version_rows": 15,
    "boolin": {
     "brier": 0.2023,
@@ -65,9 +65,9 @@
    }
   },
   "replay_fidelity": {
-   "n_overlap": 153,
-   "identical": 41,
-   "mean_abs_prob_diff": 0.0126,
+   "n_overlap": 157,
+   "identical": 45,
+   "mean_abs_prob_diff": 0.0123,
    "max_abs_prob_diff": 0.0713,
    "note": "Live card vs replay for the same game, same model version. Gaps mean the live pull saw different inputs than the replay (cause not confirmed per game)."
   }
@@ -75,32 +75,32 @@
  "NHL": {
   "model_version": "baseline-0.1",
   "validation_version": "validation-1.0",
-  "data_cutoff": "2026-12-19",
+  "data_cutoff": "2026-12-20",
   "primary_evidence": "live_archive holdout (games after 2026-10-05)",
-  "sample_size": 480,
+  "sample_size": 487,
   "development_size": 35,
-  "brier": 0.2336,
+  "brier": 0.2335,
   "market_brier": 0.2274,
-  "log_loss": 0.6591,
+  "log_loss": 0.6589,
   "market_log_loss": 0.6456,
-  "accuracy": 0.6125,
-  "calibration_error": 0.0328,
-  "favorite_overconfidence": -0.0119,
+  "accuracy": 0.614,
+  "calibration_error": 0.039,
+  "favorite_overconfidence": -0.0133,
   "market_comparison": "no detectable difference in Brier (t=0.1)",
-  "spread_mae": 2.054,
+  "spread_mae": 2.049,
   "market_spread_mae": null,
-  "confidence_validated": false,
+  "confidence_validated": true,
   "calibration_status": "needs_calibration",
   "validation_status": "validated: calibration off",
   "recommendation": "PROMISING BUT UNCALIBRATED",
   "reasons": [
-   "holdout calibration error 0.0328, favourite overconfidence -0.0119 (needs <= 0.025 / +-0.02 with n >= 300)",
+   "holdout calibration error 0.039, favourite overconfidence -0.0133 (needs <= 0.025 / +-0.02 with n >= 300)",
    "holdout vs market: no detectable difference in Brier (t=0.1)"
   ],
   "lean_allowed": false,
   "live_archive": {
    "n": 103,
-   "holdout": 480,
+   "holdout": 487,
    "older_version_rows": 0,
    "boolin": {
     "brier": 0.2266,
