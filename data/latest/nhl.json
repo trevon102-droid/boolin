@@ -1,25 +1,816 @@
 {
- "pulled_at_et": "2026-12-21T21:48-05:00",
- "date": "2026-12-21",
+ "pulled_at_et": "2026-12-22T15:58-05:00",
+ "date": "2026-12-22",
  "season_start_year": 2026,
  "games": [
   {
-   "id": 2026020585,
-   "start_et": "2:00 PM ET",
+   "id": 2026020590,
+   "start_et": "7:00 PM ET",
    "game_type": "regular",
-   "venue": "Scotiabank Arena",
+   "venue": "Benchmark International Arena",
    "away": {
-    "abbr": "WSH",
+    "abbr": "STL",
+    "back_to_back": true,
+    "standings": {
+     "gp": 38,
+     "pts": 44,
+     "w": 20,
+     "l": 14,
+     "otl": 4,
+     "gf": 130,
+     "ga": 126,
+     "l10": "6-3-1",
+     "streak": "W3",
+     "sample_quality": "ok"
+    },
+    "starting_goalie": {
+     "status": "unconfirmed",
+     "note": "No free API confirms starters. Check Daily Faceoff before betting."
+    },
+    "goalies_this_season": [
+     {
+      "name": "Joel Hofer",
+      "gp": 27,
+      "gs": 27,
+      "sv_pct": 0.918239,
+      "gaa": 2.409589
+     },
+     {
+      "name": "Jordan Binnington",
+      "gp": 12,
+      "gs": 11,
+      "sv_pct": 0.850282,
+      "gaa": 4.871326
+     }
+    ],
+    "goalies_last_season": [
+     {
+      "name": "Joel Hofer",
+      "gp": 46,
+      "gs": 43,
+      "sv_pct": 0.9096,
+      "gaa": 2.606062
+     },
+     {
+      "name": "Jordan Binnington",
+      "gp": 41,
+      "gs": 39,
+      "sv_pct": 0.873267,
+      "gaa": 3.327845
+     }
+    ],
+    "xg_5v5_this_season": {
+     "gp": 38,
+     "xgf_pct": 0.49,
+     "cf_pct": 0.48,
+     "xgf": 82.6,
+     "xga": 85.0,
+     "sample_quality": "ok"
+    },
+    "xg_5v5_last_season": {
+     "gp": 82,
+     "xgf_pct": 0.49,
+     "cf_pct": 0.48,
+     "xgf": 160.2,
+     "xga": 164.7,
+     "sample_quality": "ok"
+    },
+    "gsax_this_season": [
+     {
+      "name": "Joel Hofer",
+      "gp": 27,
+      "gsax": 16.5
+     },
+     {
+      "name": "Jordan Binnington",
+      "gp": 12,
+      "gsax": -15.8
+     }
+    ],
+    "gsax_last_season": [
+     {
+      "name": "Joel Hofer",
+      "gp": 46,
+      "gsax": 11.7
+     },
+     {
+      "name": "Jordan Binnington",
+      "gp": 41,
+      "gsax": -22.4
+     }
+    ]
+   },
+   "home": {
+    "abbr": "TBL",
     "back_to_back": false,
     "standings": {
-     "gp": 34,
-     "pts": 38,
+     "gp": 36,
+     "pts": 44,
+     "w": 20,
+     "l": 12,
+     "otl": 4,
+     "gf": 114,
+     "ga": 109,
+     "l10": "4-4-2",
+     "streak": "L1",
+     "sample_quality": "ok"
+    },
+    "starting_goalie": {
+     "status": "unconfirmed",
+     "note": "No free API confirms starters. Check Daily Faceoff before betting."
+    },
+    "goalies_this_season": [
+     {
+      "name": "Andrei Vasilevskiy",
+      "gp": 25,
+      "gs": 25,
+      "sv_pct": 0.89673,
+      "gaa": 2.457981
+     },
+     {
+      "name": "Dennis Hildeby",
+      "gp": 11,
+      "gs": 10,
+      "sv_pct": 0.882784,
+      "gaa": 2.980441
+     },
+     {
+      "name": "Mads Sogaard",
+      "gp": 1,
+      "gs": 1,
+      "sv_pct": 0.888889,
+      "gaa": 3.103448
+     }
+    ],
+    "goalies_last_season": [
+     {
+      "name": "Andrei Vasilevskiy",
+      "gp": 58,
+      "gs": 58,
+      "sv_pct": 0.91234,
+      "gaa": 2.308533
+     },
+     {
+      "name": "Jonas Johansson",
+      "gp": 25,
+      "gs": 23,
+      "sv_pct": 0.883582,
+      "gaa": 3.287633
+     },
+     {
+      "name": "Brandon Halverson",
+      "gp": 2,
+      "gs": 1,
+      "sv_pct": 0.809524,
+      "gaa": 4.219162
+     }
+    ],
+    "xg_5v5_this_season": {
+     "gp": 36,
+     "xgf_pct": 0.54,
+     "cf_pct": 0.55,
+     "xgf": 80.3,
+     "xga": 68.3,
+     "sample_quality": "ok"
+    },
+    "xg_5v5_last_season": {
+     "gp": 82,
+     "xgf_pct": 0.54,
+     "cf_pct": 0.53,
+     "xgf": 177.0,
+     "xga": 150.8,
+     "sample_quality": "ok"
+    },
+    "gsax_this_season": [
+     {
+      "name": "Andrei Vasilevskiy",
+      "gp": 25,
+      "gsax": 3.7
+     },
+     {
+      "name": "Dennis Hildeby",
+      "gp": 11,
+      "gsax": -1.6
+     },
+     {
+      "name": "Mads Sogaard",
+      "gp": 1,
+      "gsax": -0.7
+     }
+    ],
+    "gsax_last_season": [
+     {
+      "name": "Andrei Vasilevskiy",
+      "gp": 58,
+      "gsax": 24.7
+     },
+     {
+      "name": "Jonas Johansson",
+      "gp": 25,
+      "gsax": -10.4
+     },
+     {
+      "name": "Brandon Halverson",
+      "gp": 2,
+      "gsax": -1.7
+     }
+    ]
+   }
+  },
+  {
+   "id": 2026020591,
+   "start_et": "7:00 PM ET",
+   "game_type": "regular",
+   "venue": "UBS Arena",
+   "away": {
+    "abbr": "BOS",
+    "back_to_back": false,
+    "standings": {
+     "gp": 36,
+     "pts": 39,
      "w": 19,
-     "l": 15,
-     "otl": 0,
+     "l": 16,
+     "otl": 1,
      "gf": 121,
-     "ga": 112,
-     "l10": "7-3-0",
+     "ga": 114,
+     "l10": "3-7-0",
+     "streak": "L3",
+     "sample_quality": "ok"
+    },
+    "starting_goalie": {
+     "status": "unconfirmed",
+     "note": "No free API confirms starters. Check Daily Faceoff before betting."
+    },
+    "goalies_this_season": [
+     {
+      "name": "Jeremy Swayman",
+      "gp": 26,
+      "gs": 26,
+      "sv_pct": 0.885877,
+      "gaa": 3.190005
+     },
+     {
+      "name": "Michael DiPietro",
+      "gp": 12,
+      "gs": 10,
+      "sv_pct": 0.92,
+      "gaa": 2.373285
+     }
+    ],
+    "goalies_last_season": [
+     {
+      "name": "Jeremy Swayman",
+      "gp": 55,
+      "gs": 54,
+      "sv_pct": 0.907702,
+      "gaa": 2.707645
+     },
+     {
+      "name": "Joonas Korpisalo",
+      "gp": 31,
+      "gs": 28,
+      "sv_pct": 0.894242,
+      "gaa": 3.152211
+     },
+     {
+      "name": "Michael DiPietro",
+      "gp": 1,
+      "gs": 0,
+      "sv_pct": 1.0,
+      "gaa": 0.0
+     }
+    ],
+    "xg_5v5_this_season": {
+     "gp": 36,
+     "xgf_pct": 0.5,
+     "cf_pct": 0.49,
+     "xgf": 77.1,
+     "xga": 75.8,
+     "sample_quality": "ok"
+    },
+    "xg_5v5_last_season": {
+     "gp": 82,
+     "xgf_pct": 0.47,
+     "cf_pct": 0.49,
+     "xgf": 159.9,
+     "xga": 178.2,
+     "sample_quality": "ok"
+    },
+    "gsax_this_season": [
+     {
+      "name": "Jeremy Swayman",
+      "gp": 26,
+      "gsax": -1.4
+     },
+     {
+      "name": "Michael DiPietro",
+      "gp": 12,
+      "gsax": 9.8
+     }
+    ],
+    "gsax_last_season": [
+     {
+      "name": "Jeremy Swayman",
+      "gp": 55,
+      "gsax": 28.8
+     },
+     {
+      "name": "Joonas Korpisalo",
+      "gp": 31,
+      "gsax": -1.0
+     },
+     {
+      "name": "Michael DiPietro",
+      "gp": 1,
+      "gsax": 0.1
+     }
+    ]
+   },
+   "home": {
+    "abbr": "NYI",
+    "back_to_back": false,
+    "standings": {
+     "gp": 36,
+     "pts": 41,
+     "w": 17,
+     "l": 12,
+     "otl": 7,
+     "gf": 105,
+     "ga": 104,
+     "l10": "4-4-2",
+     "streak": "W2",
+     "sample_quality": "ok"
+    },
+    "starting_goalie": {
+     "status": "unconfirmed",
+     "note": "No free API confirms starters. Check Daily Faceoff before betting."
+    },
+    "goalies_this_season": [
+     {
+      "name": "Ilya Sorokin",
+      "gp": 26,
+      "gs": 25,
+      "sv_pct": 0.918367,
+      "gaa": 2.41392
+     },
+     {
+      "name": "Semyon Varlamov",
+      "gp": 13,
+      "gs": 11,
+      "sv_pct": 0.895062,
+      "gaa": 2.963537
+     }
+    ],
+    "goalies_last_season": [
+     {
+      "name": "Ilya Sorokin",
+      "gp": 55,
+      "gs": 54,
+      "sv_pct": 0.905882,
+      "gaa": 2.678101
+     },
+     {
+      "name": "David Rittich",
+      "gp": 30,
+      "gs": 28,
+      "sv_pct": 0.894444,
+      "gaa": 2.761377
+     },
+     {
+      "name": "Marcus Hogberg",
+      "gp": 1,
+      "gs": 0,
+      "sv_pct": 0.714286,
+      "gaa": 8.899876
+     }
+    ],
+    "xg_5v5_this_season": {
+     "gp": 36,
+     "xgf_pct": 0.49,
+     "cf_pct": 0.5,
+     "xgf": 76.9,
+     "xga": 81.4,
+     "sample_quality": "ok"
+    },
+    "xg_5v5_last_season": {
+     "gp": 82,
+     "xgf_pct": 0.48,
+     "cf_pct": 0.49,
+     "xgf": 166.7,
+     "xga": 180.8,
+     "sample_quality": "ok"
+    },
+    "gsax_this_season": [
+     {
+      "name": "Ilya Sorokin",
+      "gp": 26,
+      "gsax": 18.1
+     },
+     {
+      "name": "Semyon Varlamov",
+      "gp": 13,
+      "gsax": 7.9
+     }
+    ],
+    "gsax_last_season": [
+     {
+      "name": "Ilya Sorokin",
+      "gp": 55,
+      "gsax": 25.3
+     },
+     {
+      "name": "David Rittich",
+      "gp": 30,
+      "gsax": 4.2
+     },
+     {
+      "name": "Marcus Hogberg",
+      "gp": 1,
+      "gsax": -1.6
+     }
+    ]
+   }
+  },
+  {
+   "id": 2026020592,
+   "start_et": "7:00 PM ET",
+   "game_type": "regular",
+   "venue": "Madison Square Garden",
+   "away": {
+    "abbr": "NJD",
+    "back_to_back": false,
+    "standings": {
+     "gp": 37,
+     "pts": 54,
+     "w": 27,
+     "l": 10,
+     "otl": 0,
+     "gf": 150,
+     "ga": 103,
+     "l10": "8-2-0",
+     "streak": "L1",
+     "sample_quality": "ok"
+    },
+    "starting_goalie": {
+     "status": "unconfirmed",
+     "note": "No free API confirms starters. Check Daily Faceoff before betting."
+    },
+    "goalies_this_season": [
+     {
+      "name": "Connor Hellebuyck",
+      "gp": 20,
+      "gs": 20,
+      "sv_pct": 0.911647,
+      "gaa": 2.284363
+     },
+     {
+      "name": "Jake Allen",
+      "gp": 14,
+      "gs": 13,
+      "sv_pct": 0.88,
+      "gaa": 3.244347
+     },
+     {
+      "name": "Nico Daws",
+      "gp": 4,
+      "gs": 4,
+      "sv_pct": 0.872093,
+      "gaa": 2.776999
+     }
+    ],
+    "goalies_last_season": [
+     {
+      "name": "Jacob Markstrom",
+      "gp": 44,
+      "gs": 43,
+      "sv_pct": 0.883199,
+      "gaa": 3.066018
+     },
+     {
+      "name": "Jake Allen",
+      "gp": 37,
+      "gs": 36,
+      "sv_pct": 0.903977,
+      "gaa": 2.744028
+     },
+     {
+      "name": "Nico Daws",
+      "gp": 3,
+      "gs": 3,
+      "sv_pct": 0.908046,
+      "gaa": 2.619134
+     }
+    ],
+    "xg_5v5_this_season": {
+     "gp": 37,
+     "xgf_pct": 0.54,
+     "cf_pct": 0.54,
+     "xgf": 83.9,
+     "xga": 71.9,
+     "sample_quality": "ok"
+    },
+    "xg_5v5_last_season": {
+     "gp": 82,
+     "xgf_pct": 0.5,
+     "cf_pct": 0.51,
+     "xgf": 169.6,
+     "xga": 172.7,
+     "sample_quality": "ok"
+    },
+    "gsax_this_season": [
+     {
+      "name": "Connor Hellebuyck",
+      "gp": 20,
+      "gsax": 8.3
+     },
+     {
+      "name": "Jake Allen",
+      "gp": 14,
+      "gsax": -8.3
+     }
+    ],
+    "gsax_last_season": [
+     {
+      "name": "Jacob Markstrom",
+      "gp": 44,
+      "gsax": -11.9
+     },
+     {
+      "name": "Jake Allen",
+      "gp": 37,
+      "gsax": 6.3
+     },
+     {
+      "name": "Nico Daws",
+      "gp": 3,
+      "gsax": 0.4
+     }
+    ]
+   },
+   "home": {
+    "abbr": "NYR",
+    "back_to_back": false,
+    "standings": {
+     "gp": 37,
+     "pts": 39,
+     "w": 18,
+     "l": 16,
+     "otl": 3,
+     "gf": 103,
+     "ga": 117,
+     "l10": "4-4-2",
+     "streak": "OT1",
+     "sample_quality": "ok"
+    },
+    "starting_goalie": {
+     "status": "unconfirmed",
+     "note": "No free API confirms starters. Check Daily Faceoff before betting."
+    },
+    "goalies_this_season": [
+     {
+      "name": "Dylan Garand",
+      "gp": 23,
+      "gs": 20,
+      "sv_pct": 0.900885,
+      "gaa": 2.748202
+     },
+     {
+      "name": "Joonas Korpisalo",
+      "gp": 11,
+      "gs": 11,
+      "sv_pct": 0.8875,
+      "gaa": 3.364573
+     },
+     {
+      "name": "Igor Shesterkin",
+      "gp": 5,
+      "gs": 5,
+      "sv_pct": 0.926606,
+      "gaa": 1.793164
+     },
+     {
+      "name": "James Reimer",
+      "gp": 1,
+      "gs": 1,
+      "sv_pct": 0.625,
+      "gaa": 9.0
+     },
+     {
+      "name": "Spencer Martin",
+      "gp": 1,
+      "gs": 0,
+      "sv_pct": 0.833333,
+      "gaa": 5.091938
+     }
+    ],
+    "goalies_last_season": [
+     {
+      "name": "Igor Shesterkin",
+      "gp": 51,
+      "gs": 51,
+      "sv_pct": 0.911579,
+      "gaa": 2.499821
+     },
+     {
+      "name": "Jonathan Quick",
+      "gp": 25,
+      "gs": 24,
+      "sv_pct": 0.891207,
+      "gaa": 3.088858
+     },
+     {
+      "name": "Spencer Martin",
+      "gp": 6,
+      "gs": 4,
+      "sv_pct": 0.863946,
+      "gaa": 4.128677
+     }
+    ],
+    "xg_5v5_this_season": {
+     "gp": 37,
+     "xgf_pct": 0.5,
+     "cf_pct": 0.48,
+     "xgf": 75.2,
+     "xga": 74.2,
+     "sample_quality": "ok"
+    },
+    "xg_5v5_last_season": {
+     "gp": 82,
+     "xgf_pct": 0.48,
+     "cf_pct": 0.49,
+     "xgf": 154.2,
+     "xga": 163.7,
+     "sample_quality": "ok"
+    },
+    "gsax_this_season": [
+     {
+      "name": "Dylan Garand",
+      "gp": 23,
+      "gsax": 3.8
+     },
+     {
+      "name": "Joonas Korpisalo",
+      "gp": 11,
+      "gsax": -2.0
+     },
+     {
+      "name": "Igor Shesterkin",
+      "gp": 5,
+      "gsax": 5.0
+     }
+    ],
+    "gsax_last_season": [
+     {
+      "name": "Igor Shesterkin",
+      "gp": 51,
+      "gsax": 21.2
+     },
+     {
+      "name": "Jonathan Quick",
+      "gp": 25,
+      "gsax": -6.4
+     },
+     {
+      "name": "Spencer Martin",
+      "gp": 6,
+      "gsax": -4.1
+     }
+    ]
+   }
+  },
+  {
+   "id": 2026020593,
+   "start_et": "7:00 PM ET",
+   "game_type": "regular",
+   "venue": "PPG Paints Arena",
+   "away": {
+    "abbr": "BUF",
+    "back_to_back": false,
+    "standings": {
+     "gp": 36,
+     "pts": 41,
+     "w": 18,
+     "l": 13,
+     "otl": 5,
+     "gf": 117,
+     "ga": 118,
+     "l10": "7-2-1",
+     "streak": "W5",
+     "sample_quality": "ok"
+    },
+    "starting_goalie": {
+     "status": "unconfirmed",
+     "note": "No free API confirms starters. Check Daily Faceoff before betting."
+    },
+    "goalies_this_season": [
+     {
+      "name": "Ukko-Pekka Luukkonen",
+      "gp": 21,
+      "gs": 20,
+      "sv_pct": 0.888278,
+      "gaa": 3.078174
+     },
+     {
+      "name": "Colten Ellis",
+      "gp": 13,
+      "gs": 12,
+      "sv_pct": 0.876221,
+      "gaa": 3.212323
+     },
+     {
+      "name": "Alex Lyon",
+      "gp": 5,
+      "gs": 4,
+      "sv_pct": 0.897059,
+      "gaa": 3.099631
+     }
+    ],
+    "goalies_last_season": [
+     {
+      "name": "Alex Lyon",
+      "gp": 36,
+      "gs": 34,
+      "sv_pct": 0.907048,
+      "gaa": 2.771061
+     },
+     {
+      "name": "Ukko-Pekka Luukkonen",
+      "gp": 35,
+      "gs": 34,
+      "sv_pct": 0.909677,
+      "gaa": 2.515082
+     },
+     {
+      "name": "Colten Ellis",
+      "gp": 16,
+      "gs": 14,
+      "sv_pct": 0.903297,
+      "gaa": 2.896854
+     }
+    ],
+    "xg_5v5_this_season": {
+     "gp": 36,
+     "xgf_pct": 0.51,
+     "cf_pct": 0.51,
+     "xgf": 78.2,
+     "xga": 76.4,
+     "sample_quality": "ok"
+    },
+    "xg_5v5_last_season": {
+     "gp": 82,
+     "xgf_pct": 0.5,
+     "cf_pct": 0.49,
+     "xgf": 170.0,
+     "xga": 170.3,
+     "sample_quality": "ok"
+    },
+    "gsax_this_season": [
+     {
+      "name": "Ukko-Pekka Luukkonen",
+      "gp": 21,
+      "gsax": 1.6
+     },
+     {
+      "name": "Colten Ellis",
+      "gp": 13,
+      "gsax": 0.9
+     },
+     {
+      "name": "Alex Lyon",
+      "gp": 5,
+      "gsax": -1.5
+     }
+    ],
+    "gsax_last_season": [
+     {
+      "name": "Alex Lyon",
+      "gp": 36,
+      "gsax": 12.6
+     },
+     {
+      "name": "Ukko-Pekka Luukkonen",
+      "gp": 35,
+      "gsax": 10.5
+     },
+     {
+      "name": "Colten Ellis",
+      "gp": 16,
+      "gsax": 1.9
+     }
+    ]
+   },
+   "home": {
+    "abbr": "PIT",
+    "back_to_back": false,
+    "standings": {
+     "gp": 36,
+     "pts": 33,
+     "w": 15,
+     "l": 18,
+     "otl": 3,
+     "gf": 112,
+     "ga": 123,
+     "l10": "6-3-1",
      "streak": "W1",
      "sample_quality": "ok"
     },
@@ -29,104 +820,300 @@
     },
     "goalies_this_season": [
      {
-      "name": "Logan Thompson",
-      "gp": 27,
-      "gs": 27,
-      "sv_pct": 0.89313,
-      "gaa": 2.758772
+      "name": "Arturs Silovs",
+      "gp": 21,
+      "gs": 21,
+      "sv_pct": 0.880218,
+      "gaa": 3.170113
      },
      {
-      "name": "Charlie Lindgren",
-      "gp": 8,
-      "gs": 6,
-      "sv_pct": 0.848649,
-      "gaa": 3.835179
-     },
-     {
-      "name": "Clay Stevenson",
-      "gp": 1,
-      "gs": 1,
-      "sv_pct": 0.9375,
-      "gaa": 1.0
+      "name": "Sergei Murashov",
+      "gp": 15,
+      "gs": 15,
+      "sv_pct": 0.897092,
+      "gaa": 3.037083
      }
     ],
     "goalies_last_season": [
      {
-      "name": "Logan Thompson",
-      "gp": 58,
-      "gs": 58,
-      "sv_pct": 0.911783,
-      "gaa": 2.438281
+      "name": "Arturs Silovs",
+      "gp": 39,
+      "gs": 38,
+      "sv_pct": 0.888235,
+      "gaa": 3.071376
      },
      {
-      "name": "Charlie Lindgren",
-      "gp": 21,
-      "gs": 20,
-      "sv_pct": 0.878738,
-      "gaa": 3.515155
+      "name": "Stuart Skinner",
+      "gp": 27,
+      "gs": 27,
+      "sv_pct": 0.885222,
+      "gaa": 2.990095
      },
      {
-      "name": "Clay Stevenson",
-      "gp": 4,
-      "gs": 4,
-      "sv_pct": 0.920792,
-      "gaa": 2.002225
+      "name": "Tristan Jarry",
+      "gp": 14,
+      "gs": 13,
+      "sv_pct": 0.909091,
+      "gaa": 2.6642
      }
     ],
     "xg_5v5_this_season": {
-     "gp": 33,
-     "xgf_pct": 0.56,
-     "cf_pct": 0.52,
-     "xgf": 80.9,
-     "xga": 64.1,
+     "gp": 36,
+     "xgf_pct": 0.52,
+     "cf_pct": 0.51,
+     "xgf": 81.2,
+     "xga": 76.0,
      "sample_quality": "ok"
     },
     "xg_5v5_last_season": {
      "gp": 82,
-     "xgf_pct": 0.5,
-     "cf_pct": 0.49,
-     "xgf": 175.0,
-     "xga": 175.1,
+     "xgf_pct": 0.51,
+     "cf_pct": 0.5,
+     "xgf": 181.3,
+     "xga": 174.1,
      "sample_quality": "ok"
     },
     "gsax_this_season": [
      {
-      "name": "Logan Thompson",
-      "gp": 26,
-      "gsax": -1.0
+      "name": "Arturs Silovs",
+      "gp": 21,
+      "gsax": -5.2
      },
      {
-      "name": "Charlie Lindgren",
-      "gp": 8,
-      "gsax": -6.3
-     },
-     {
-      "name": "Clay Stevenson",
-      "gp": 6,
-      "gsax": -1.5
+      "name": "Sergei Murashov",
+      "gp": 15,
+      "gsax": 0.3
      }
     ],
     "gsax_last_season": [
      {
-      "name": "Logan Thompson",
-      "gp": 58,
-      "gsax": 29.3
+      "name": "Stuart Skinner",
+      "gp": 50,
+      "gsax": 8.3
      },
      {
-      "name": "Charlie Lindgren",
-      "gp": 21,
-      "gsax": -5.3
+      "name": "Arturs Silovs",
+      "gp": 39,
+      "gsax": -11.9
      },
      {
-      "name": "Clay Stevenson",
-      "gp": 4,
-      "gsax": 3.2
+      "name": "Sergei Murashov",
+      "gp": 5,
+      "gsax": -3.5
+     }
+    ]
+   }
+  },
+  {
+   "id": 2026020594,
+   "start_et": "7:00 PM ET",
+   "game_type": "regular",
+   "venue": "Nationwide Arena",
+   "away": {
+    "abbr": "MTL",
+    "back_to_back": false,
+    "standings": {
+     "gp": 37,
+     "pts": 43,
+     "w": 18,
+     "l": 12,
+     "otl": 7,
+     "gf": 108,
+     "ga": 111,
+     "l10": "4-3-3",
+     "streak": "W1",
+     "sample_quality": "ok"
+    },
+    "starting_goalie": {
+     "status": "unconfirmed",
+     "note": "No free API confirms starters. Check Daily Faceoff before betting."
+    },
+    "goalies_this_season": [
+     {
+      "name": "Jacob Fowler",
+      "gp": 22,
+      "gs": 22,
+      "sv_pct": 0.908946,
+      "gaa": 2.571848
+     },
+     {
+      "name": "Jakub Dobes",
+      "gp": 15,
+      "gs": 15,
+      "sv_pct": 0.872679,
+      "gaa": 3.239656
+     }
+    ],
+    "goalies_last_season": [
+     {
+      "name": "Jakub Dobes",
+      "gp": 43,
+      "gs": 42,
+      "sv_pct": 0.901432,
+      "gaa": 2.779556
+     },
+     {
+      "name": "Samuel Montembeault",
+      "gp": 25,
+      "gs": 23,
+      "sv_pct": 0.872441,
+      "gaa": 3.426879
+     },
+     {
+      "name": "Jacob Fowler",
+      "gp": 17,
+      "gs": 17,
+      "sv_pct": 0.908482,
+      "gaa": 2.433957
+     }
+    ],
+    "xg_5v5_this_season": {
+     "gp": 37,
+     "xgf_pct": 0.52,
+     "cf_pct": 0.51,
+     "xgf": 77.7,
+     "xga": 72.5,
+     "sample_quality": "ok"
+    },
+    "xg_5v5_last_season": {
+     "gp": 82,
+     "xgf_pct": 0.48,
+     "cf_pct": 0.49,
+     "xgf": 160.6,
+     "xga": 174.7,
+     "sample_quality": "ok"
+    },
+    "gsax_this_season": [
+     {
+      "name": "Jacob Fowler",
+      "gp": 22,
+      "gsax": 11.8
+     },
+     {
+      "name": "Jakub Dobes",
+      "gp": 15,
+      "gsax": -4.7
+     }
+    ],
+    "gsax_last_season": [
+     {
+      "name": "Jakub Dobes",
+      "gp": 43,
+      "gsax": 17.3
+     },
+     {
+      "name": "Samuel Montembeault",
+      "gp": 25,
+      "gsax": -4.9
+     },
+     {
+      "name": "Jacob Fowler",
+      "gp": 17,
+      "gsax": 7.1
      }
     ]
    },
    "home": {
+    "abbr": "CBJ",
+    "back_to_back": true,
+    "standings": {
+     "gp": 35,
+     "pts": 35,
+     "w": 17,
+     "l": 17,
+     "otl": 1,
+     "gf": 97,
+     "ga": 114,
+     "l10": "7-3-0",
+     "streak": "W3",
+     "sample_quality": "ok"
+    },
+    "starting_goalie": {
+     "status": "unconfirmed",
+     "note": "No free API confirms starters. Check Daily Faceoff before betting."
+    },
+    "goalies_this_season": [
+     {
+      "name": "Cam Talbot",
+      "gp": 20,
+      "gs": 18,
+      "sv_pct": 0.895874,
+      "gaa": 2.768829
+     },
+     {
+      "name": "Jet Greaves",
+      "gp": 18,
+      "gs": 17,
+      "sv_pct": 0.888199,
+      "gaa": 3.35995
+     }
+    ],
+    "goalies_last_season": [
+     {
+      "name": "Jet Greaves",
+      "gp": 55,
+      "gs": 53,
+      "sv_pct": 0.907732,
+      "gaa": 2.600653
+     },
+     {
+      "name": "Elvis Merzlikins",
+      "gp": 30,
+      "gs": 29,
+      "sv_pct": 0.883005,
+      "gaa": 3.395653
+     }
+    ],
+    "xg_5v5_this_season": {
+     "gp": 35,
+     "xgf_pct": 0.48,
+     "cf_pct": 0.49,
+     "xgf": 74.1,
+     "xga": 80.9,
+     "sample_quality": "ok"
+    },
+    "xg_5v5_last_season": {
+     "gp": 82,
+     "xgf_pct": 0.52,
+     "cf_pct": 0.51,
+     "xgf": 181.8,
+     "xga": 167.9,
+     "sample_quality": "ok"
+    },
+    "gsax_this_season": [
+     {
+      "name": "Cam Talbot",
+      "gp": 20,
+      "gsax": 4.7
+     },
+     {
+      "name": "Jet Greaves",
+      "gp": 18,
+      "gsax": -2.1
+     }
+    ],
+    "gsax_last_season": [
+     {
+      "name": "Jet Greaves",
+      "gp": 55,
+      "gsax": 16.5
+     },
+     {
+      "name": "Elvis Merzlikins",
+      "gp": 30,
+      "gsax": -7.3
+     }
+    ]
+   }
+  },
+  {
+   "id": 2026020595,
+   "start_et": "7:00 PM ET",
+   "game_type": "regular",
+   "venue": "Little Caesars Arena",
+   "away": {
     "abbr": "TOR",
-    "back_to_back": false,
+    "back_to_back": true,
     "standings": {
      "gp": 38,
      "pts": 30,
@@ -183,11 +1170,11 @@
      }
     ],
     "xg_5v5_this_season": {
-     "gp": 37,
+     "gp": 38,
      "xgf_pct": 0.48,
      "cf_pct": 0.48,
-     "xgf": 68.2,
-     "xga": 74.4,
+     "xgf": 70.7,
+     "xga": 77.5,
      "sample_quality": "ok"
     },
     "xg_5v5_last_season": {
@@ -206,8 +1193,8 @@
      },
      {
       "name": "Sergei Bobrovsky",
-      "gp": 18,
-      "gsax": -5.5
+      "gp": 19,
+      "gsax": -5.3
      }
     ],
     "gsax_last_season": [
@@ -227,24 +1214,239 @@
       "gsax": 10.5
      }
     ]
+   },
+   "home": {
+    "abbr": "DET",
+    "back_to_back": false,
+    "standings": {
+     "gp": 36,
+     "pts": 31,
+     "w": 13,
+     "l": 18,
+     "otl": 5,
+     "gf": 95,
+     "ga": 112,
+     "l10": "3-5-2",
+     "streak": "W1",
+     "sample_quality": "ok"
+    },
+    "starting_goalie": {
+     "status": "unconfirmed",
+     "note": "No free API confirms starters. Check Daily Faceoff before betting."
+    },
+    "goalies_this_season": [
+     {
+      "name": "John Gibson",
+      "gp": 19,
+      "gs": 18,
+      "sv_pct": 0.856098,
+      "gaa": 3.493881
+     },
+     {
+      "name": "Daniil Tarasov",
+      "gp": 16,
+      "gs": 14,
+      "sv_pct": 0.893733,
+      "gaa": 2.739566
+     },
+     {
+      "name": "Michal Postava",
+      "gp": 6,
+      "gs": 4,
+      "sv_pct": 0.948276,
+      "gaa": 1.272085
+     }
+    ],
+    "goalies_last_season": [
+     {
+      "name": "John Gibson",
+      "gp": 57,
+      "gs": 57,
+      "sv_pct": 0.901437,
+      "gaa": 2.715928
+     },
+     {
+      "name": "Cam Talbot",
+      "gp": 34,
+      "gs": 25,
+      "sv_pct": 0.883312,
+      "gaa": 3.188237
+     }
+    ],
+    "xg_5v5_this_season": {
+     "gp": 36,
+     "xgf_pct": 0.49,
+     "cf_pct": 0.51,
+     "xgf": 72.6,
+     "xga": 75.9,
+     "sample_quality": "ok"
+    },
+    "xg_5v5_last_season": {
+     "gp": 82,
+     "xgf_pct": 0.49,
+     "cf_pct": 0.49,
+     "xgf": 161.1,
+     "xga": 169.2,
+     "sample_quality": "ok"
+    },
+    "gsax_this_season": [
+     {
+      "name": "John Gibson",
+      "gp": 19,
+      "gsax": -10.9
+     },
+     {
+      "name": "Daniil Tarasov",
+      "gp": 16,
+      "gsax": 3.1
+     },
+     {
+      "name": "Michal Postava",
+      "gp": 6,
+      "gsax": 7.4
+     }
+    ],
+    "gsax_last_season": [
+     {
+      "name": "John Gibson",
+      "gp": 57,
+      "gsax": 11.7
+     },
+     {
+      "name": "Cam Talbot",
+      "gp": 34,
+      "gsax": -13.1
+     }
+    ]
    }
   },
   {
-   "id": 2026020586,
-   "start_et": "7:00 PM ET",
+   "id": 2026020596,
+   "start_et": "8:00 PM ET",
    "game_type": "regular",
-   "venue": "Amerant Bank Arena",
+   "venue": "Bridgestone Arena",
    "away": {
-    "abbr": "STL",
+    "abbr": "WPG",
     "back_to_back": false,
     "standings": {
-     "gp": 37,
-     "pts": 42,
-     "w": 19,
-     "l": 14,
-     "otl": 4,
-     "gf": 123,
+     "gp": 38,
+     "pts": 41,
+     "w": 18,
+     "l": 15,
+     "otl": 5,
+     "gf": 118,
      "ga": 121,
+     "l10": "4-5-1",
+     "streak": "L1",
+     "sample_quality": "ok"
+    },
+    "starting_goalie": {
+     "status": "unconfirmed",
+     "note": "No free API confirms starters. Check Daily Faceoff before betting."
+    },
+    "goalies_this_season": [
+     {
+      "name": "Stuart Skinner",
+      "gp": 25,
+      "gs": 25,
+      "sv_pct": 0.892805,
+      "gaa": 3.117475
+     },
+     {
+      "name": "Nico Daws",
+      "gp": 12,
+      "gs": 9,
+      "sv_pct": 0.915584,
+      "gaa": 2.529115
+     },
+     {
+      "name": "Clay Stevenson",
+      "gp": 5,
+      "gs": 4,
+      "sv_pct": 0.869919,
+      "gaa": 3.609249
+     }
+    ],
+    "goalies_last_season": [
+     {
+      "name": "Connor Hellebuyck",
+      "gp": 57,
+      "gs": 57,
+      "sv_pct": 0.895281,
+      "gaa": 2.857605
+     },
+     {
+      "name": "Eric Comrie",
+      "gp": 25,
+      "gs": 24,
+      "sv_pct": 0.889908,
+      "gaa": 3.127036
+     },
+     {
+      "name": "Thomas Milic",
+      "gp": 3,
+      "gs": 1,
+      "sv_pct": 0.870968,
+      "gaa": 3.462371
+     }
+    ],
+    "xg_5v5_this_season": {
+     "gp": 38,
+     "xgf_pct": 0.47,
+     "cf_pct": 0.46,
+     "xgf": 77.0,
+     "xga": 86.0,
+     "sample_quality": "ok"
+    },
+    "xg_5v5_last_season": {
+     "gp": 82,
+     "xgf_pct": 0.48,
+     "cf_pct": 0.49,
+     "xgf": 157.3,
+     "xga": 171.7,
+     "sample_quality": "ok"
+    },
+    "gsax_this_season": [
+     {
+      "name": "Stuart Skinner",
+      "gp": 25,
+      "gsax": 2.7
+     },
+     {
+      "name": "Nico Daws",
+      "gp": 16,
+      "gsax": 5.6
+     }
+    ],
+    "gsax_last_season": [
+     {
+      "name": "Connor Hellebuyck",
+      "gp": 57,
+      "gsax": 5.5
+     },
+     {
+      "name": "Eric Comrie",
+      "gp": 25,
+      "gsax": -0.7
+     },
+     {
+      "name": "Thomas Milic",
+      "gp": 3,
+      "gsax": -1.8
+     }
+    ]
+   },
+   "home": {
+    "abbr": "NSH",
+    "back_to_back": false,
+    "standings": {
+     "gp": 36,
+     "pts": 45,
+     "w": 19,
+     "l": 10,
+     "otl": 7,
+     "gf": 118,
+     "ga": 108,
      "l10": "5-4-1",
      "streak": "W2",
      "sample_quality": "ok"
@@ -255,89 +1457,223 @@
     },
     "goalies_this_season": [
      {
-      "name": "Joel Hofer",
+      "name": "Juuse Saros",
       "gp": 27,
-      "gs": 27,
-      "sv_pct": 0.918239,
-      "gaa": 2.409589
+      "gs": 26,
+      "sv_pct": 0.907652,
+      "gaa": 2.623333
      },
      {
-      "name": "Jordan Binnington",
+      "name": "Justus Annunen",
       "gp": 11,
-      "gs": 10,
-      "sv_pct": 0.847619,
-      "gaa": 4.853354
+      "gs": 9,
+      "sv_pct": 0.871486,
+      "gaa": 3.679806
+     },
+     {
+      "name": "Matt Murray",
+      "gp": 1,
+      "gs": 1,
+      "sv_pct": 0.9,
+      "gaa": 1.847575
      }
     ],
     "goalies_last_season": [
      {
-      "name": "Joel Hofer",
-      "gp": 46,
-      "gs": 43,
-      "sv_pct": 0.9096,
-      "gaa": 2.606062
+      "name": "Juuse Saros",
+      "gp": 59,
+      "gs": 59,
+      "sv_pct": 0.893529,
+      "gaa": 3.163829
      },
      {
-      "name": "Jordan Binnington",
-      "gp": 41,
-      "gs": 39,
-      "sv_pct": 0.873267,
-      "gaa": 3.327845
+      "name": "Justus Annunen",
+      "gp": 28,
+      "gs": 23,
+      "sv_pct": 0.907173,
+      "gaa": 2.679047
      }
     ],
     "xg_5v5_this_season": {
-     "gp": 37,
+     "gp": 36,
      "xgf_pct": 0.49,
      "cf_pct": 0.48,
-     "xgf": 80.5,
-     "xga": 83.2,
+     "xgf": 76.0,
+     "xga": 79.1,
      "sample_quality": "ok"
     },
     "xg_5v5_last_season": {
      "gp": 82,
      "xgf_pct": 0.49,
-     "cf_pct": 0.48,
-     "xgf": 160.2,
-     "xga": 164.7,
+     "cf_pct": 0.5,
+     "xgf": 166.6,
+     "xga": 173.2,
      "sample_quality": "ok"
     },
     "gsax_this_season": [
      {
-      "name": "Joel Hofer",
+      "name": "Juuse Saros",
       "gp": 27,
-      "gsax": 16.5
+      "gsax": 5.5
      },
      {
-      "name": "Jordan Binnington",
+      "name": "Justus Annunen",
       "gp": 11,
-      "gsax": -15.0
+      "gsax": -3.1
+     },
+     {
+      "name": "Matt Murray",
+      "gp": 1,
+      "gsax": 0.8
      }
     ],
     "gsax_last_season": [
      {
-      "name": "Joel Hofer",
-      "gp": 46,
-      "gsax": 11.7
+      "name": "Juuse Saros",
+      "gp": 59,
+      "gsax": -9.3
      },
      {
-      "name": "Jordan Binnington",
-      "gp": 41,
-      "gsax": -22.4
+      "name": "Justus Annunen",
+      "gp": 28,
+      "gsax": 8.3
+     }
+    ]
+   }
+  },
+  {
+   "id": 2026020597,
+   "start_et": "8:00 PM ET",
+   "game_type": "regular",
+   "venue": "American Airlines Center",
+   "away": {
+    "abbr": "CGY",
+    "back_to_back": false,
+    "standings": {
+     "gp": 37,
+     "pts": 32,
+     "w": 14,
+     "l": 19,
+     "otl": 4,
+     "gf": 92,
+     "ga": 133,
+     "l10": "3-5-2",
+     "streak": "L1",
+     "sample_quality": "ok"
+    },
+    "starting_goalie": {
+     "status": "unconfirmed",
+     "note": "No free API confirms starters. Check Daily Faceoff before betting."
+    },
+    "goalies_this_season": [
+     {
+      "name": "Dustin Wolf",
+      "gp": 22,
+      "gs": 19,
+      "sv_pct": 0.881579,
+      "gaa": 3.416325
+     },
+     {
+      "name": "Devin Cooley",
+      "gp": 17,
+      "gs": 17,
+      "sv_pct": 0.893843,
+      "gaa": 3.369083
+     },
+     {
+      "name": "Arsenii Sergeev",
+      "gp": 1,
+      "gs": 1,
+      "sv_pct": 0.852941,
+      "gaa": 5.0
+     }
+    ],
+    "goalies_last_season": [
+     {
+      "name": "Dustin Wolf",
+      "gp": 57,
+      "gs": 55,
+      "sv_pct": 0.89923,
+      "gaa": 3.010256
+     },
+     {
+      "name": "Devin Cooley",
+      "gp": 31,
+      "gs": 26,
+      "sv_pct": 0.909091,
+      "gaa": 2.689173
+     },
+     {
+      "name": "Arsenii Sergeev",
+      "gp": 1,
+      "gs": 1,
+      "sv_pct": 0.964286,
+      "gaa": 1.0
+     }
+    ],
+    "xg_5v5_this_season": {
+     "gp": 37,
+     "xgf_pct": 0.46,
+     "cf_pct": 0.49,
+     "xgf": 75.3,
+     "xga": 89.4,
+     "sample_quality": "ok"
+    },
+    "xg_5v5_last_season": {
+     "gp": 82,
+     "xgf_pct": 0.47,
+     "cf_pct": 0.49,
+     "xgf": 158.5,
+     "xga": 178.9,
+     "sample_quality": "ok"
+    },
+    "gsax_this_season": [
+     {
+      "name": "Dustin Wolf",
+      "gp": 22,
+      "gsax": -3.2
+     },
+     {
+      "name": "Devin Cooley",
+      "gp": 17,
+      "gsax": 0.5
+     },
+     {
+      "name": "Arsenii Sergeev",
+      "gp": 1,
+      "gsax": -0.9
+     }
+    ],
+    "gsax_last_season": [
+     {
+      "name": "Dustin Wolf",
+      "gp": 57,
+      "gsax": -1.8
+     },
+     {
+      "name": "Devin Cooley",
+      "gp": 31,
+      "gsax": 17.3
+     },
+     {
+      "name": "Arsenii Sergeev",
+      "gp": 1,
+      "gsax": 2.6
      }
     ]
    },
    "home": {
-    "abbr": "FLA",
+    "abbr": "DAL",
     "back_to_back": false,
     "standings": {
-     "gp": 36,
-     "pts": 47,
+     "gp": 35,
+     "pts": 44,
      "w": 21,
-     "l": 10,
-     "otl": 5,
-     "gf": 119,
-     "ga": 102,
-     "l10": "6-2-2",
+     "l": 12,
+     "otl": 2,
+     "gf": 108,
+     "ga": 95,
+     "l10": "6-4-0",
      "streak": "W1",
      "sample_quality": "ok"
     },
@@ -347,321 +1683,211 @@
     },
     "goalies_this_season": [
      {
-      "name": "Jacob Markstrom",
-      "gp": 22,
-      "gs": 22,
-      "sv_pct": 0.90636,
-      "gaa": 2.46604
+      "name": "Jake Oettinger",
+      "gp": 27,
+      "gs": 26,
+      "sv_pct": 0.907317,
+      "gaa": 2.166225
      },
      {
-      "name": "Akira Schmid",
-      "gp": 14,
-      "gs": 13,
-      "sv_pct": 0.885057,
-      "gaa": 2.915157
-     },
-     {
-      "name": "Cooper Black",
-      "gp": 1,
-      "gs": 1,
-      "sv_pct": 0.857143,
-      "gaa": 3.153285
+      "name": "Casey DeSmith",
+      "gp": 10,
+      "gs": 9,
+      "sv_pct": 0.872727,
+      "gaa": 3.161361
      }
     ],
     "goalies_last_season": [
      {
-      "name": "Sergei Bobrovsky",
-      "gp": 52,
-      "gs": 51,
-      "sv_pct": 0.8768,
-      "gaa": 3.070124
+      "name": "Jake Oettinger",
+      "gp": 54,
+      "gs": 54,
+      "sv_pct": 0.899417,
+      "gaa": 2.592212
      },
      {
-      "name": "Daniil Tarasov",
-      "gp": 33,
-      "gs": 31,
-      "sv_pct": 0.895135,
-      "gaa": 3.054049
+      "name": "Casey DeSmith",
+      "gp": 30,
+      "gs": 28,
+      "sv_pct": 0.906579,
+      "gaa": 2.42735
      }
     ],
     "xg_5v5_this_season": {
-     "gp": 36,
-     "xgf_pct": 0.5,
-     "cf_pct": 0.52,
-     "xgf": 67.2,
-     "xga": 68.2,
-     "sample_quality": "ok"
-    },
-    "xg_5v5_last_season": {
-     "gp": 82,
-     "xgf_pct": 0.49,
-     "cf_pct": 0.52,
-     "xgf": 163.1,
-     "xga": 168.0,
-     "sample_quality": "ok"
-    },
-    "gsax_this_season": [
-     {
-      "name": "Jacob Markstrom",
-      "gp": 22,
-      "gsax": 10.1
-     },
-     {
-      "name": "Akira Schmid",
-      "gp": 14,
-      "gsax": 1.3
-     },
-     {
-      "name": "Cooper Black",
-      "gp": 1,
-      "gsax": -1.0
-     }
-    ],
-    "gsax_last_season": [
-     {
-      "name": "Sergei Bobrovsky",
-      "gp": 52,
-      "gsax": -12.2
-     },
-     {
-      "name": "Daniil Tarasov",
-      "gp": 33,
-      "gsax": -1.8
-     }
-    ]
-   }
-  },
-  {
-   "id": 2026020587,
-   "start_et": "7:00 PM ET",
-   "game_type": "regular",
-   "venue": "Xfinity Mobile Arena",
-   "away": {
-    "abbr": "CBJ",
-    "back_to_back": false,
-    "standings": {
      "gp": 35,
-     "pts": 35,
-     "w": 17,
-     "l": 17,
-     "otl": 1,
-     "gf": 97,
-     "ga": 114,
-     "l10": "7-3-0",
-     "streak": "W3",
-     "sample_quality": "ok"
-    },
-    "starting_goalie": {
-     "status": "unconfirmed",
-     "note": "No free API confirms starters. Check Daily Faceoff before betting."
-    },
-    "goalies_this_season": [
-     {
-      "name": "Cam Talbot",
-      "gp": 19,
-      "gs": 17,
-      "sv_pct": 0.897751,
-      "gaa": 2.76171
-     },
-     {
-      "name": "Jet Greaves",
-      "gp": 18,
-      "gs": 17,
-      "sv_pct": 0.888199,
-      "gaa": 3.35995
-     }
-    ],
-    "goalies_last_season": [
-     {
-      "name": "Jet Greaves",
-      "gp": 55,
-      "gs": 53,
-      "sv_pct": 0.907732,
-      "gaa": 2.600653
-     },
-     {
-      "name": "Elvis Merzlikins",
-      "gp": 30,
-      "gs": 29,
-      "sv_pct": 0.883005,
-      "gaa": 3.395653
-     }
-    ],
-    "xg_5v5_this_season": {
-     "gp": 34,
-     "xgf_pct": 0.48,
-     "cf_pct": 0.49,
-     "xgf": 72.1,
-     "xga": 79.2,
-     "sample_quality": "ok"
-    },
-    "xg_5v5_last_season": {
-     "gp": 82,
-     "xgf_pct": 0.52,
-     "cf_pct": 0.51,
-     "xgf": 181.8,
-     "xga": 167.9,
-     "sample_quality": "ok"
-    },
-    "gsax_this_season": [
-     {
-      "name": "Cam Talbot",
-      "gp": 19,
-      "gsax": 5.3
-     },
-     {
-      "name": "Jet Greaves",
-      "gp": 18,
-      "gsax": -2.1
-     }
-    ],
-    "gsax_last_season": [
-     {
-      "name": "Jet Greaves",
-      "gp": 55,
-      "gsax": 16.5
-     },
-     {
-      "name": "Elvis Merzlikins",
-      "gp": 30,
-      "gsax": -7.3
-     }
-    ]
-   },
-   "home": {
-    "abbr": "PHI",
-    "back_to_back": true,
-    "standings": {
-     "gp": 39,
-     "pts": 37,
-     "w": 15,
-     "l": 17,
-     "otl": 7,
-     "gf": 108,
-     "ga": 123,
-     "l10": "5-4-1",
-     "streak": "OT1",
-     "sample_quality": "ok"
-    },
-    "starting_goalie": {
-     "status": "unconfirmed",
-     "note": "No free API confirms starters. Check Daily Faceoff before betting."
-    },
-    "goalies_this_season": [
-     {
-      "name": "Joseph Woll",
-      "gp": 22,
-      "gs": 22,
-      "sv_pct": 0.896272,
-      "gaa": 2.919819
-     },
-     {
-      "name": "Dan Vladar",
-      "gp": 15,
-      "gs": 15,
-      "sv_pct": 0.879795,
-      "gaa": 3.191018
-     },
-     {
-      "name": "Aleksei Kolosov",
-      "gp": 1,
-      "gs": 1,
-      "sv_pct": 0.958333,
-      "gaa": 1.0
-     }
-    ],
-    "goalies_last_season": [
-     {
-      "name": "Dan Vladar",
-      "gp": 52,
-      "gs": 51,
-      "sv_pct": 0.90569,
-      "gaa": 2.423865
-     },
-     {
-      "name": "Samuel Ersson",
-      "gp": 33,
-      "gs": 29,
-      "sv_pct": 0.869624,
-      "gaa": 3.117996
-     },
-     {
-      "name": "Aleksei Kolosov",
-      "gp": 4,
-      "gs": 2,
-      "sv_pct": 0.829787,
-      "gaa": 3.999445
-     }
-    ],
-    "xg_5v5_this_season": {
-     "gp": 38,
-     "xgf_pct": 0.47,
-     "cf_pct": 0.47,
-     "xgf": 72.5,
-     "xga": 81.3,
+     "xgf_pct": 0.51,
+     "cf_pct": 0.52,
+     "xgf": 67.9,
+     "xga": 65.4,
      "sample_quality": "ok"
     },
     "xg_5v5_last_season": {
      "gp": 82,
      "xgf_pct": 0.51,
-     "cf_pct": 0.48,
-     "xgf": 153.8,
-     "xga": 150.0,
+     "cf_pct": 0.47,
+     "xgf": 159.0,
+     "xga": 154.1,
      "sample_quality": "ok"
     },
     "gsax_this_season": [
      {
-      "name": "Joseph Woll",
-      "gp": 22,
-      "gsax": 0.5
+      "name": "Jake Oettinger",
+      "gp": 27,
+      "gsax": 14.5
      },
      {
-      "name": "Dan Vladar",
-      "gp": 15,
-      "gsax": -3.9
-     },
-     {
-      "name": "Aleksei Kolosov",
-      "gp": 1,
-      "gsax": 1.5
+      "name": "Casey DeSmith",
+      "gp": 10,
+      "gsax": -6.2
      }
     ],
     "gsax_last_season": [
      {
-      "name": "Dan Vladar",
-      "gp": 52,
-      "gsax": 13.8
+      "name": "Jake Oettinger",
+      "gp": 54,
+      "gsax": 5.7
      },
      {
-      "name": "Samuel Ersson",
-      "gp": 33,
-      "gsax": -16.5
-     },
-     {
-      "name": "Aleksei Kolosov",
-      "gp": 4,
-      "gsax": -4.0
+      "name": "Casey DeSmith",
+      "gp": 30,
+      "gsax": 10.5
      }
     ]
    }
   },
   {
-   "id": 2026020588,
-   "start_et": "9:00 PM ET",
+   "id": 2026020598,
+   "start_et": "8:00 PM ET",
    "game_type": "regular",
-   "venue": "Rogers Arena",
+   "venue": "Grand Casino Arena",
    "away": {
-    "abbr": "UTA",
+    "abbr": "LAK",
+    "back_to_back": false,
+    "standings": {
+     "gp": 34,
+     "pts": 31,
+     "w": 14,
+     "l": 17,
+     "otl": 3,
+     "gf": 101,
+     "ga": 114,
+     "l10": "4-5-1",
+     "streak": "L1",
+     "sample_quality": "ok"
+    },
+    "starting_goalie": {
+     "status": "unconfirmed",
+     "note": "No free API confirms starters. Check Daily Faceoff before betting."
+    },
+    "goalies_this_season": [
+     {
+      "name": "Darcy Kuemper",
+      "gp": 21,
+      "gs": 21,
+      "sv_pct": 0.8879,
+      "gaa": 3.167907
+     },
+     {
+      "name": "Anton Forsberg",
+      "gp": 14,
+      "gs": 12,
+      "sv_pct": 0.903134,
+      "gaa": 2.668248
+     },
+     {
+      "name": "Carter George",
+      "gp": 1,
+      "gs": 1,
+      "sv_pct": 0.896552,
+      "gaa": 3.06383
+     }
+    ],
+    "goalies_last_season": [
+     {
+      "name": "Darcy Kuemper",
+      "gp": 50,
+      "gs": 50,
+      "sv_pct": 0.89141,
+      "gaa": 2.78403
+     },
+     {
+      "name": "Anton Forsberg",
+      "gp": 36,
+      "gs": 31,
+      "sv_pct": 0.909664,
+      "gaa": 2.568771
+     },
+     {
+      "name": "Pheonix Copley",
+      "gp": 1,
+      "gs": 1,
+      "sv_pct": 0.892857,
+      "gaa": 3.073421
+     }
+    ],
+    "xg_5v5_this_season": {
+     "gp": 34,
+     "xgf_pct": 0.51,
+     "cf_pct": 0.5,
+     "xgf": 67.4,
+     "xga": 65.7,
+     "sample_quality": "ok"
+    },
+    "xg_5v5_last_season": {
+     "gp": 82,
+     "xgf_pct": 0.52,
+     "cf_pct": 0.52,
+     "xgf": 167.0,
+     "xga": 151.9,
+     "sample_quality": "ok"
+    },
+    "gsax_this_season": [
+     {
+      "name": "Darcy Kuemper",
+      "gp": 21,
+      "gsax": -8.3
+     },
+     {
+      "name": "Anton Forsberg",
+      "gp": 14,
+      "gsax": -2.6
+     },
+     {
+      "name": "Carter George",
+      "gp": 1,
+      "gsax": 1.1
+     }
+    ],
+    "gsax_last_season": [
+     {
+      "name": "Darcy Kuemper",
+      "gp": 50,
+      "gsax": -5.8
+     },
+     {
+      "name": "Anton Forsberg",
+      "gp": 36,
+      "gsax": 9.4
+     },
+     {
+      "name": "Pheonix Copley",
+      "gp": 1,
+      "gsax": -0.8
+     }
+    ]
+   },
+   "home": {
+    "abbr": "MIN",
     "back_to_back": false,
     "standings": {
      "gp": 38,
-     "pts": 45,
-     "w": 20,
-     "l": 13,
-     "otl": 5,
-     "gf": 123,
-     "ga": 125,
-     "l10": "6-2-2",
+     "pts": 55,
+     "w": 24,
+     "l": 7,
+     "otl": 7,
+     "gf": 132,
+     "ga": 98,
+     "l10": "6-3-1",
      "streak": "OT1",
      "sample_quality": "ok"
     },
@@ -671,316 +1897,108 @@
     },
     "goalies_this_season": [
      {
-      "name": "Karel Vejmelka",
-      "gp": 26,
-      "gs": 25,
-      "sv_pct": 0.88854,
-      "gaa": 2.823683
+      "name": "Jesper Wallstedt",
+      "gp": 31,
+      "gs": 30,
+      "sv_pct": 0.907336,
+      "gaa": 2.327106
      },
      {
-      "name": "Sebastian Cossa",
-      "gp": 14,
-      "gs": 13,
-      "sv_pct": 0.869822,
-      "gaa": 3.458289
+      "name": "Filip Gustavsson",
+      "gp": 5,
+      "gs": 5,
+      "sv_pct": 0.875,
+      "gaa": 2.789436
+     },
+     {
+      "name": "Calvin Pickard",
+      "gp": 3,
+      "gs": 3,
+      "sv_pct": 0.855263,
+      "gaa": 3.60131
      }
     ],
     "goalies_last_season": [
      {
-      "name": "Karel Vejmelka",
-      "gp": 64,
-      "gs": 63,
-      "sv_pct": 0.896679,
-      "gaa": 2.745921
+      "name": "Filip Gustavsson",
+      "gp": 50,
+      "gs": 49,
+      "sv_pct": 0.904139,
+      "gaa": 2.688755
      },
      {
-      "name": "Vitek Vanecek",
-      "gp": 22,
-      "gs": 19,
-      "sv_pct": 0.883399,
-      "gaa": 2.934715
+      "name": "Jesper Wallstedt",
+      "gp": 35,
+      "gs": 33,
+      "sv_pct": 0.915686,
+      "gaa": 2.614379
      }
     ],
     "xg_5v5_this_season": {
      "gp": 38,
-     "xgf_pct": 0.55,
+     "xgf_pct": 0.54,
      "cf_pct": 0.52,
-     "xgf": 85.2,
-     "xga": 70.3,
+     "xgf": 80.5,
+     "xga": 67.3,
      "sample_quality": "ok"
     },
     "xg_5v5_last_season": {
      "gp": 82,
      "xgf_pct": 0.52,
-     "cf_pct": 0.53,
-     "xgf": 176.7,
-     "xga": 160.3,
+     "cf_pct": 0.48,
+     "xgf": 174.7,
+     "xga": 164.6,
      "sample_quality": "ok"
     },
     "gsax_this_season": [
      {
-      "name": "Karel Vejmelka",
-      "gp": 26,
-      "gsax": -2.4
+      "name": "Jesper Wallstedt",
+      "gp": 31,
+      "gsax": 10.5
      },
      {
-      "name": "Sebastian Cossa",
-      "gp": 14,
-      "gsax": -10.3
+      "name": "Filip Gustavsson",
+      "gp": 5,
+      "gsax": -3.3
+     },
+     {
+      "name": "Calvin Pickard",
+      "gp": 3,
+      "gsax": -2.2
      }
     ],
     "gsax_last_season": [
      {
-      "name": "Karel Vejmelka",
-      "gp": 64,
-      "gsax": 6.9
+      "name": "Filip Gustavsson",
+      "gp": 50,
+      "gsax": 1.4
      },
      {
-      "name": "Vitek Vanecek",
-      "gp": 22,
-      "gsax": -2.0
-     }
-    ]
-   },
-   "home": {
-    "abbr": "VAN",
-    "back_to_back": false,
-    "standings": {
-     "gp": 38,
-     "pts": 16,
-     "w": 7,
-     "l": 29,
-     "otl": 2,
-     "gf": 97,
-     "ga": 164,
-     "l10": "1-8-1",
-     "streak": "L3",
-     "sample_quality": "ok"
-    },
-    "starting_goalie": {
-     "status": "unconfirmed",
-     "note": "No free API confirms starters. Check Daily Faceoff before betting."
-    },
-    "goalies_this_season": [
-     {
-      "name": "Leevi Meriläinen",
-      "gp": 26,
-      "gs": 24,
-      "sv_pct": 0.877095,
-      "gaa": 3.690114
-     },
-     {
-      "name": "Kevin Lankinen",
-      "gp": 15,
-      "gs": 12,
-      "sv_pct": 0.837143,
-      "gaa": 4.631868
-     },
-     {
-      "name": "Nikita Tolopilo",
-      "gp": 2,
-      "gs": 2,
-      "sv_pct": 0.875,
-      "gaa": 4.949588
-     }
-    ],
-    "goalies_last_season": [
-     {
-      "name": "Kevin Lankinen",
-      "gp": 47,
-      "gs": 43,
-      "sv_pct": 0.875486,
-      "gaa": 3.703204
-     },
-     {
-      "name": "Thatcher Demko",
-      "gp": 20,
-      "gs": 20,
-      "sv_pct": 0.896887,
-      "gaa": 2.903573
-     },
-     {
-      "name": "Nikita Tolopilo",
-      "gp": 21,
-      "gs": 18,
-      "sv_pct": 0.881443,
-      "gaa": 3.613564
-     }
-    ],
-    "xg_5v5_this_season": {
-     "gp": 38,
-     "xgf_pct": 0.41,
-     "cf_pct": 0.46,
-     "xgf": 62.7,
-     "xga": 92.0,
-     "sample_quality": "ok"
-    },
-    "xg_5v5_last_season": {
-     "gp": 82,
-     "xgf_pct": 0.44,
-     "cf_pct": 0.46,
-     "xgf": 151.7,
-     "xga": 191.8,
-     "sample_quality": "ok"
-    },
-    "gsax_this_season": [
-     {
-      "name": "Leevi Merilinen",
-      "gp": 26,
-      "gsax": -9.3
-     },
-     {
-      "name": "Kevin Lankinen",
-      "gp": 15,
-      "gsax": -15.4
-     },
-     {
-      "name": "Nikita Tolopilo",
-      "gp": 2,
-      "gsax": 0.9
-     }
-    ],
-    "gsax_last_season": [
-     {
-      "name": "Kevin Lankinen",
-      "gp": 47,
-      "gsax": -19.3
-     },
-     {
-      "name": "Nikita Tolopilo",
-      "gp": 21,
-      "gsax": -7.5
-     },
-     {
-      "name": "Thatcher Demko",
-      "gp": 20,
-      "gsax": 2.0
+      "name": "Jesper Wallstedt",
+      "gp": 35,
+      "gsax": 6.2
      }
     ]
    }
   },
   {
-   "id": 2026020589,
-   "start_et": "10:00 PM ET",
+   "id": 2026020600,
+   "start_et": "9:30 PM ET",
    "game_type": "regular",
-   "venue": "T-Mobile Arena",
+   "venue": "Honda Center",
    "away": {
-    "abbr": "CAR",
-    "back_to_back": false,
-    "standings": {
-     "gp": 35,
-     "pts": 57,
-     "w": 27,
-     "l": 5,
-     "otl": 3,
-     "gf": 142,
-     "ga": 73,
-     "l10": "8-2-0",
-     "streak": "W1",
-     "sample_quality": "ok"
-    },
-    "starting_goalie": {
-     "status": "unconfirmed",
-     "note": "No free API confirms starters. Check Daily Faceoff before betting."
-    },
-    "goalies_this_season": [
-     {
-      "name": "Pyotr Kochetkov",
-      "gp": 21,
-      "gs": 21,
-      "sv_pct": 0.913043,
-      "gaa": 1.805678
-     },
-     {
-      "name": "Brandon Bussi",
-      "gp": 14,
-      "gs": 14,
-      "sv_pct": 0.909341,
-      "gaa": 2.338122
-     }
-    ],
-    "goalies_last_season": [
-     {
-      "name": "Brandon Bussi",
-      "gp": 39,
-      "gs": 39,
-      "sv_pct": 0.894737,
-      "gaa": 2.465249
-     },
-     {
-      "name": "Frederik Andersen",
-      "gp": 35,
-      "gs": 35,
-      "sv_pct": 0.873969,
-      "gaa": 3.054428
-     },
-     {
-      "name": "Pyotr Kochetkov",
-      "gp": 9,
-      "gs": 8,
-      "sv_pct": 0.899471,
-      "gaa": 2.325819
-     }
-    ],
-    "xg_5v5_this_season": {
-     "gp": 35,
-     "xgf_pct": 0.6,
-     "cf_pct": 0.59,
-     "xgf": 93.9,
-     "xga": 62.9,
-     "sample_quality": "ok"
-    },
-    "xg_5v5_last_season": {
-     "gp": 82,
-     "xgf_pct": 0.56,
-     "cf_pct": 0.6,
-     "xgf": 202.3,
-     "xga": 157.0,
-     "sample_quality": "ok"
-    },
-    "gsax_this_season": [
-     {
-      "name": "Pyotr Kochetkov",
-      "gp": 21,
-      "gsax": 11.7
-     },
-     {
-      "name": "Brandon Bussi",
-      "gp": 14,
-      "gsax": 5.1
-     }
-    ],
-    "gsax_last_season": [
-     {
-      "name": "Brandon Bussi",
-      "gp": 39,
-      "gsax": 2.8
-     },
-     {
-      "name": "Frederik Andersen",
-      "gp": 35,
-      "gsax": -3.3
-     },
-     {
-      "name": "Pyotr Kochetkov",
-      "gp": 9,
-      "gsax": -0.0
-     }
-    ]
-   },
-   "home": {
     "abbr": "VGK",
-    "back_to_back": false,
+    "back_to_back": true,
     "standings": {
-     "gp": 36,
-     "pts": 47,
-     "w": 19,
+     "gp": 37,
+     "pts": 49,
+     "w": 20,
      "l": 8,
      "otl": 9,
-     "gf": 124,
-     "ga": 110,
-     "l10": "4-2-4",
-     "streak": "OT3",
+     "gf": 128,
+     "ga": 111,
+     "l10": "5-1-4",
+     "streak": "W1",
      "sample_quality": "ok"
     },
     "starting_goalie": {
@@ -997,10 +2015,10 @@
      },
      {
       "name": "Adin Hill",
-      "gp": 18,
-      "gs": 17,
-      "sv_pct": 0.89842,
-      "gaa": 2.587694
+      "gp": 19,
+      "gs": 18,
+      "sv_pct": 0.903766,
+      "gaa": 2.501359
      }
     ],
     "goalies_last_season": [
@@ -1027,11 +2045,11 @@
      }
     ],
     "xg_5v5_this_season": {
-     "gp": 36,
+     "gp": 37,
      "xgf_pct": 0.52,
      "cf_pct": 0.51,
-     "xgf": 75.2,
-     "xga": 68.1,
+     "xgf": 77.7,
+     "xga": 70.4,
      "sample_quality": "ok"
     },
     "xg_5v5_last_season": {
@@ -1050,8 +2068,8 @@
      },
      {
       "name": "Adin Hill",
-      "gp": 18,
-      "gsax": 4.2
+      "gp": 19,
+      "gsax": 6.3
      }
     ],
     "gsax_last_season": [
@@ -1069,6 +2087,348 @@
       "name": "Carter Hart",
       "gp": 18,
       "gsax": -4.2
+     }
+    ]
+   },
+   "home": {
+    "abbr": "ANA",
+    "back_to_back": false,
+    "standings": {
+     "gp": 38,
+     "pts": 37,
+     "w": 17,
+     "l": 18,
+     "otl": 3,
+     "gf": 137,
+     "ga": 140,
+     "l10": "5-3-2",
+     "streak": "L2",
+     "sample_quality": "ok"
+    },
+    "starting_goalie": {
+     "status": "unconfirmed",
+     "note": "No free API confirms starters. Check Daily Faceoff before betting."
+    },
+    "goalies_this_season": [
+     {
+      "name": "Lukas Dostal",
+      "gp": 19,
+      "gs": 18,
+      "sv_pct": 0.848416,
+      "gaa": 4.001062
+     },
+     {
+      "name": "Ville Husso",
+      "gp": 15,
+      "gs": 12,
+      "sv_pct": 0.868339,
+      "gaa": 3.244148
+     },
+     {
+      "name": "Laurent Brossoit",
+      "gp": 8,
+      "gs": 8,
+      "sv_pct": 0.87,
+      "gaa": 3.284441
+     }
+    ],
+    "goalies_last_season": [
+     {
+      "name": "Lukas Dostal",
+      "gp": 56,
+      "gs": 55,
+      "sv_pct": 0.888301,
+      "gaa": 3.102878
+     },
+     {
+      "name": "Ville Husso",
+      "gp": 20,
+      "gs": 19,
+      "sv_pct": 0.883895,
+      "gaa": 3.247112
+     },
+     {
+      "name": "Petr Mrazek",
+      "gp": 10,
+      "gs": 8,
+      "sv_pct": 0.8583,
+      "gaa": 4.070688
+     }
+    ],
+    "xg_5v5_this_season": {
+     "gp": 38,
+     "xgf_pct": 0.46,
+     "cf_pct": 0.52,
+     "xgf": 74.0,
+     "xga": 85.4,
+     "sample_quality": "ok"
+    },
+    "xg_5v5_last_season": {
+     "gp": 82,
+     "xgf_pct": 0.52,
+     "cf_pct": 0.52,
+     "xgf": 187.1,
+     "xga": 173.1,
+     "sample_quality": "ok"
+    },
+    "gsax_this_season": [
+     {
+      "name": "Lukas Dostal",
+      "gp": 19,
+      "gsax": -12.9
+     },
+     {
+      "name": "Ville Husso",
+      "gp": 15,
+      "gsax": -5.1
+     },
+     {
+      "name": "Laurent Brossoit",
+      "gp": 8,
+      "gsax": -1.4
+     }
+    ],
+    "gsax_last_season": [
+     {
+      "name": "Lukas Dostal",
+      "gp": 56,
+      "gsax": -2.9
+     },
+     {
+      "name": "Ville Husso",
+      "gp": 20,
+      "gsax": -3.1
+     },
+     {
+      "name": "Petr Mrazek",
+      "gp": 10,
+      "gsax": -8.0
+     }
+    ]
+   }
+  },
+  {
+   "id": 2026020599,
+   "start_et": "9:40 PM ET",
+   "game_type": "regular",
+   "venue": "Climate Pledge Arena",
+   "away": {
+    "abbr": "SJS",
+    "back_to_back": false,
+    "standings": {
+     "gp": 39,
+     "pts": 39,
+     "w": 18,
+     "l": 18,
+     "otl": 3,
+     "gf": 112,
+     "ga": 146,
+     "l10": "6-3-1",
+     "streak": "W4",
+     "sample_quality": "ok"
+    },
+    "starting_goalie": {
+     "status": "unconfirmed",
+     "note": "No free API confirms starters. Check Daily Faceoff before betting."
+    },
+    "goalies_this_season": [
+     {
+      "name": "Yaroslav Askarov",
+      "gp": 27,
+      "gs": 26,
+      "sv_pct": 0.886767,
+      "gaa": 3.350978
+     },
+     {
+      "name": "Alex Nedeljkovic",
+      "gp": 15,
+      "gs": 13,
+      "sv_pct": 0.883295,
+      "gaa": 3.504619
+     }
+    ],
+    "goalies_last_season": [
+     {
+      "name": "Yaroslav Askarov",
+      "gp": 47,
+      "gs": 47,
+      "sv_pct": 0.883669,
+      "gaa": 3.627984
+     },
+     {
+      "name": "Alex Nedeljkovic",
+      "gp": 40,
+      "gs": 34,
+      "sv_pct": 0.896092,
+      "gaa": 2.870981
+     },
+     {
+      "name": "Laurent Brossoit",
+      "gp": 1,
+      "gs": 1,
+      "sv_pct": 0.782609,
+      "gaa": 6.086221
+     }
+    ],
+    "xg_5v5_this_season": {
+     "gp": 39,
+     "xgf_pct": 0.47,
+     "cf_pct": 0.48,
+     "xgf": 73.8,
+     "xga": 83.3,
+     "sample_quality": "ok"
+    },
+    "xg_5v5_last_season": {
+     "gp": 82,
+     "xgf_pct": 0.48,
+     "cf_pct": 0.47,
+     "xgf": 155.7,
+     "xga": 171.6,
+     "sample_quality": "ok"
+    },
+    "gsax_this_season": [
+     {
+      "name": "Yaroslav Askarov",
+      "gp": 27,
+      "gsax": -2.7
+     },
+     {
+      "name": "Alex Nedeljkovic",
+      "gp": 15,
+      "gsax": -2.0
+     }
+    ],
+    "gsax_last_season": [
+     {
+      "name": "Yaroslav Askarov",
+      "gp": 47,
+      "gsax": -18.9
+     },
+     {
+      "name": "Alex Nedeljkovic",
+      "gp": 40,
+      "gsax": -1.2
+     },
+     {
+      "name": "Laurent Brossoit",
+      "gp": 1,
+      "gsax": -2.4
+     }
+    ]
+   },
+   "home": {
+    "abbr": "SEA",
+    "back_to_back": false,
+    "standings": {
+     "gp": 35,
+     "pts": 37,
+     "w": 15,
+     "l": 13,
+     "otl": 7,
+     "gf": 120,
+     "ga": 128,
+     "l10": "3-2-5",
+     "streak": "OT3",
+     "sample_quality": "ok"
+    },
+    "starting_goalie": {
+     "status": "unconfirmed",
+     "note": "No free API confirms starters. Check Daily Faceoff before betting."
+    },
+    "goalies_this_season": [
+     {
+      "name": "Philipp Grubauer",
+      "gp": 19,
+      "gs": 16,
+      "sv_pct": 0.894841,
+      "gaa": 3.110379
+     },
+     {
+      "name": "Joey Daccord",
+      "gp": 19,
+      "gs": 16,
+      "sv_pct": 0.873932,
+      "gaa": 3.954571
+     },
+     {
+      "name": "Nikke Kokko",
+      "gp": 4,
+      "gs": 3,
+      "sv_pct": 0.886792,
+      "gaa": 3.754563
+     }
+    ],
+    "goalies_last_season": [
+     {
+      "name": "Joey Daccord",
+      "gp": 47,
+      "gs": 46,
+      "sv_pct": 0.897475,
+      "gaa": 3.029834
+     },
+     {
+      "name": "Philipp Grubauer",
+      "gp": 32,
+      "gs": 28,
+      "sv_pct": 0.908776,
+      "gaa": 2.646418
+     },
+     {
+      "name": "Matt Murray",
+      "gp": 5,
+      "gs": 4,
+      "sv_pct": 0.921569,
+      "gaa": 2.213171
+     }
+    ],
+    "xg_5v5_this_season": {
+     "gp": 35,
+     "xgf_pct": 0.44,
+     "cf_pct": 0.42,
+     "xgf": 65.4,
+     "xga": 82.5,
+     "sample_quality": "ok"
+    },
+    "xg_5v5_last_season": {
+     "gp": 82,
+     "xgf_pct": 0.46,
+     "cf_pct": 0.45,
+     "xgf": 147.8,
+     "xga": 173.8,
+     "sample_quality": "ok"
+    },
+    "gsax_this_season": [
+     {
+      "name": "Philipp Grubauer",
+      "gp": 19,
+      "gsax": -0.2
+     },
+     {
+      "name": "Joey Daccord",
+      "gp": 19,
+      "gsax": -7.1
+     },
+     {
+      "name": "Nikke Kokko",
+      "gp": 4,
+      "gsax": -1.5
+     }
+    ],
+    "gsax_last_season": [
+     {
+      "name": "Joey Daccord",
+      "gp": 47,
+      "gsax": -6.2
+     },
+     {
+      "name": "Philipp Grubauer",
+      "gp": 32,
+      "gsax": 5.7
+     },
+     {
+      "name": "Matt Murray",
+      "gp": 5,
+      "gsax": 2.8
      }
     ]
    }
