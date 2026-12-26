@@ -5,7 +5,7 @@
   "NHL": "baseline-0.1",
   "MLB": "baseline-0.1"
  },
- "data_cutoff": "2026-12-24",
+ "data_cutoff": "2026-12-25",
  "calibration_status": {
   "NFL": "baseline-0.2 (NFL fit 2012-2021): coefficients fit on replay seasons < 2022 (research/fit_nfl.py); holdout result in model_scorecard.json",
   "NHL": "baseline-0.1: never fit to outcomes (uncalibrated)",
@@ -14,32 +14,32 @@
  "NFL": {
   "model_version": "baseline-0.2",
   "validation_version": "validation-1.0",
-  "data_cutoff": "2026-12-24",
+  "data_cutoff": "2026-12-25",
   "primary_evidence": "nfl_replay holdout (2022+), closing-line benchmark",
-  "sample_size": 1284,
+  "sample_size": 1286,
   "development_size": 2529,
   "brier": 0.2259,
-  "market_brier": 0.2092,
-  "log_loss": 0.6437,
-  "market_log_loss": 0.607,
-  "accuracy": 0.6106,
-  "calibration_error": 0.0277,
-  "favorite_overconfidence": 0.0148,
-  "market_comparison": "market Brier better (t=5.7)",
-  "spread_mae": 10.084,
-  "market_spread_mae": 9.511,
+  "market_brier": 0.2091,
+  "log_loss": 0.6436,
+  "market_log_loss": 0.6068,
+  "accuracy": 0.6112,
+  "calibration_error": 0.027,
+  "favorite_overconfidence": 0.014,
+  "market_comparison": "market Brier better (t=5.8)",
+  "spread_mae": 10.071,
+  "market_spread_mae": 9.498,
   "confidence_validated": false,
   "calibration_status": "needs_calibration",
   "validation_status": "validated: calibration off",
   "recommendation": "CALIBRATION NEEDED",
   "reasons": [
-   "holdout calibration error 0.0277, favourite overconfidence 0.0148 (needs <= 0.025 / +-0.02 with n >= 300)",
-   "worse than the market in the holdout (market Brier better (t=5.7))"
+   "holdout calibration error 0.027, favourite overconfidence 0.014 (needs <= 0.025 / +-0.02 with n >= 300)",
+   "worse than the market in the holdout (market Brier better (t=5.8))"
   ],
   "lean_allowed": false,
   "live_archive": {
    "n": 58,
-   "holdout": 142,
+   "holdout": 143,
    "older_version_rows": 15,
    "boolin": {
     "brier": 0.2023,
@@ -65,9 +65,9 @@
    }
   },
   "replay_fidelity": {
-   "n_overlap": 158,
-   "identical": 46,
-   "mean_abs_prob_diff": 0.0122,
+   "n_overlap": 159,
+   "identical": 47,
+   "mean_abs_prob_diff": 0.0121,
    "max_abs_prob_diff": 0.0713,
    "note": "Live card vs replay for the same game, same model version. Gaps mean the live pull saw different inputs than the replay (cause not confirmed per game)."
   }
