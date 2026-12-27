@@ -5,7 +5,7 @@
   "NHL": "baseline-0.1",
   "MLB": "baseline-0.1"
  },
- "data_cutoff": "2026-12-25",
+ "data_cutoff": "2026-12-26",
  "calibration_status": {
   "NFL": "baseline-0.2 (NFL fit 2012-2021): coefficients fit on replay seasons < 2022 (research/fit_nfl.py); holdout result in model_scorecard.json",
   "NHL": "baseline-0.1: never fit to outcomes (uncalibrated)",
@@ -193,19 +193,19 @@
      },
      {
       "group": "13+ games",
-      "n": 327,
-      "brier": 0.2159,
-      "log_loss": 0.6218,
-      "favorite_overconfidence": 0.0003,
-      "market_brier_same_games": 0.1967,
-      "boolin_minus_market_brier": 0.01921,
+      "n": 328,
+      "brier": 0.2156,
+      "log_loss": 0.6212,
+      "favorite_overconfidence": -0.0007,
+      "market_brier_same_games": 0.1962,
+      "boolin_minus_market_brier": 0.01937,
       "vs_market": "market Brier better (t=3.4)",
-      "margin_mae": 10.19,
-      "share_extreme": 0.2997,
+      "margin_mae": 10.196,
+      "share_extreme": 0.3018,
       "interpretable": true
      }
     ],
-    "verdict": "No material small-sample penalty relative to the market (1 game +0.0197 vs 13+ games +0.0192)."
+    "verdict": "No material small-sample penalty relative to the market (1 game +0.0197 vs 13+ games +0.0194)."
    },
    "all": {
     "metric": "fewer team games this season (home/away)",
@@ -290,19 +290,19 @@
      },
      {
       "group": "13+ games",
-      "n": 937,
-      "brier": 0.217,
-      "log_loss": 0.624,
-      "favorite_overconfidence": -0.0097,
-      "market_brier_same_games": 0.1995,
-      "boolin_minus_market_brier": 0.0175,
+      "n": 938,
+      "brier": 0.2169,
+      "log_loss": 0.6238,
+      "favorite_overconfidence": -0.01,
+      "market_brier_same_games": 0.1994,
+      "boolin_minus_market_brier": 0.01756,
       "vs_market": "market Brier better (t=5.3)",
-      "margin_mae": 10.397,
-      "share_extreme": 0.3202,
+      "margin_mae": 10.399,
+      "share_extreme": 0.3209,
       "interpretable": true
      }
     ],
-    "verdict": "No material small-sample penalty relative to the market (1 game +0.0249 vs 13+ games +0.0175)."
+    "verdict": "No material small-sample penalty relative to the market (1 game +0.0249 vs 13+ games +0.0176)."
    }
   },
   "live_archive @baseline-0.1": {
@@ -682,14 +682,14 @@
      },
      {
       "group": "13+ games",
-      "n": 19,
-      "brier": 0.2049,
-      "log_loss": 0.6265,
-      "favorite_overconfidence": -0.1571,
+      "n": 20,
+      "brier": 0.2057,
+      "log_loss": 0.6268,
+      "favorite_overconfidence": -0.1727,
       "market_brier_same_games": null,
       "boolin_minus_market_brier": null,
       "vs_market": null,
-      "margin_mae": 6.555,
+      "margin_mae": 6.525,
       "share_extreme": null,
       "interpretable": false
      }
@@ -779,14 +779,14 @@
      },
      {
       "group": "13+ games",
-      "n": 19,
-      "brier": 0.2049,
-      "log_loss": 0.6265,
-      "favorite_overconfidence": -0.1571,
+      "n": 20,
+      "brier": 0.2057,
+      "log_loss": 0.6268,
+      "favorite_overconfidence": -0.1727,
       "market_brier_same_games": null,
       "boolin_minus_market_brier": null,
       "vs_market": null,
-      "margin_mae": 6.555,
+      "margin_mae": 6.525,
       "share_extreme": null,
       "interpretable": false
      }
