@@ -55,80 +55,80 @@
    },
    "holdout": {
     "boolin_total": {
-     "n": 1297,
-     "mae": 10.71,
-     "rmse": 13.534,
-     "mean_error": -0.61,
-     "median_error": -1.5
+     "n": 1298,
+     "mae": 10.705,
+     "rmse": 13.529,
+     "mean_error": -0.606,
+     "median_error": -1.45
     },
     "same_games": {
-     "n": 1297,
+     "n": 1298,
      "boolin": {
-      "n": 1297,
-      "mae": 10.71,
-      "rmse": 13.534,
-      "mean_error": -0.61,
-      "median_error": -1.5
+      "n": 1298,
+      "mae": 10.705,
+      "rmse": 13.529,
+      "mean_error": -0.606,
+      "median_error": -1.45
      },
      "market_line": {
-      "n": 1297,
-      "mae": 10.185,
-      "rmse": 13.036,
-      "mean_error": 0.913,
-      "median_error": 0.5
+      "n": 1298,
+      "mae": 10.18,
+      "rmse": 13.032,
+      "mean_error": 0.91,
+      "median_error": 0.25
      },
      "abs_error_paired": {
-      "n": 1297,
-      "mean_diff": 0.52413,
-      "se": 0.09559,
-      "t": 5.48,
+      "n": 1298,
+      "mean_diff": 0.52481,
+      "se": 0.09552,
+      "t": 5.49,
       "verdict": "market total abs error better (t=5.5)",
       "note": "mean of Boolin minus market per-game total abs error; negative favours Boolin"
      }
     },
     "directional_accuracy_vs_line": {
-     "n": 1166,
-     "rate": 0.4871,
+     "n": 1167,
+     "rate": 0.4876,
      "note": "games where Boolin's total was >= 0.5 off the line, pushes left out"
     },
     "status": "Totals are not validated as an edge; they stay out of the overall model-vs-market label."
    },
    "all": {
     "boolin_total": {
-     "n": 3826,
-     "mae": 10.871,
-     "rmse": 13.711,
-     "mean_error": -0.212,
+     "n": 3827,
+     "mae": 10.869,
+     "rmse": 13.709,
+     "mean_error": -0.211,
      "median_error": -1.0
     },
     "same_games": {
-     "n": 3826,
+     "n": 3827,
      "boolin": {
-      "n": 3826,
-      "mae": 10.871,
-      "rmse": 13.711,
-      "mean_error": -0.212,
+      "n": 3827,
+      "mae": 10.869,
+      "rmse": 13.709,
+      "mean_error": -0.211,
       "median_error": -1.0
      },
      "market_line": {
-      "n": 3826,
-      "mae": 10.504,
-      "rmse": 13.282,
-      "mean_error": 0.48,
+      "n": 3827,
+      "mae": 10.502,
+      "rmse": 13.281,
+      "mean_error": 0.479,
       "median_error": -0.5
      },
      "abs_error_paired": {
-      "n": 3826,
-      "mean_diff": 0.36673,
-      "se": 0.05044,
-      "t": 7.27,
+      "n": 3827,
+      "mean_diff": 0.367,
+      "se": 0.05042,
+      "t": 7.28,
       "verdict": "market total abs error better (t=7.3)",
       "note": "mean of Boolin minus market per-game total abs error; negative favours Boolin"
      }
     },
     "directional_accuracy_vs_line": {
-     "n": 3367,
-     "rate": 0.4912,
+     "n": 3368,
+     "rate": 0.4914,
      "note": "games where Boolin's total was >= 0.5 off the line, pushes left out"
     },
     "status": "Totals are not validated as an edge; they stay out of the overall model-vs-market label."
@@ -259,11 +259,11 @@
    },
    "holdout": {
     "boolin_total": {
-     "n": 148,
-     "mae": 11.043,
-     "rmse": 13.829,
-     "mean_error": -0.104,
-     "median_error": -0.1
+     "n": 156,
+     "mae": 11.145,
+     "rmse": 13.907,
+     "mean_error": -0.64,
+     "median_error": -0.75
     },
     "same_games": {
      "n": 57,
@@ -299,11 +299,11 @@
    },
    "all": {
     "boolin_total": {
-     "n": 149,
-     "mae": 11.135,
-     "rmse": 13.931,
-     "mean_error": 0.062,
-     "median_error": 0.0
+     "n": 157,
+     "mae": 11.231,
+     "rmse": 14.002,
+     "mean_error": -0.478,
+     "median_error": -0.7
     },
     "same_games": {
      "n": 58,
@@ -383,11 +383,11 @@
    },
    "holdout": {
     "boolin_total": {
-     "n": 513,
-     "mae": 1.865,
-     "rmse": 2.329,
-     "mean_error": -0.319,
-     "median_error": -0.33
+     "n": 514,
+     "mae": 1.867,
+     "rmse": 2.33,
+     "mean_error": -0.323,
+     "median_error": -0.335
     },
     "same_games": {
      "n": 68,
@@ -423,11 +423,11 @@
    },
    "all": {
     "boolin_total": {
-     "n": 548,
-     "mae": 1.855,
+     "n": 549,
+     "mae": 1.856,
      "rmse": 2.329,
-     "mean_error": -0.337,
-     "median_error": -0.365
+     "mean_error": -0.341,
+     "median_error": -0.37
     },
     "same_games": {
      "n": 103,
