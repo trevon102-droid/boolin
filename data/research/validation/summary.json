@@ -9,8 +9,8 @@
   "baseline-0.1",
   "baseline-0.2"
  ],
- "built_at": "2026-12-28T22:53-05:00",
- "data_cutoff": "2026-12-27",
+ "built_at": "2026-12-29T16:54-05:00",
+ "data_cutoff": "2026-12-28",
  "filters": {
   "league": null,
   "since": null,
@@ -26,18 +26,18 @@
   "nfl_replay": "development = seasons < 2022; holdout = 2022+"
  },
  "warning": "rows span model versions ['baseline-0.1', 'baseline-0.2']: each table is per league and per source, and rows from an older version sit in their own '<source> @<version>' slice",
- "rows": 4587,
+ "rows": 4588,
  "excluded": 453,
  "by_source": {
   "NFL nfl_replay": {
-   "rows": 3827,
+   "rows": 3828,
    "development": 2529,
-   "holdout": 1298,
+   "holdout": 1299,
    "model_versions": [
     "baseline-0.2"
    ],
    "first": "2012-09-13",
-   "last": "2026-12-27"
+   "last": "2026-12-28"
   },
   "NFL live_archive @baseline-0.1": {
    "rows": 15,
@@ -87,7 +87,7 @@
  },
  "replay": {
   "version": "nfl-replay-1",
-  "built_at_et": "2026-12-28T22:53-05:00",
+  "built_at_et": "2026-12-29T16:54-05:00",
   "status": {
    "2012": "kept",
    "2013": "kept",
@@ -103,7 +103,7 @@
    "2023": "kept",
    "2024": "kept",
    "2025": "kept",
-   "2026": "built 239 games"
+   "2026": "built 240 games"
   },
   "present": true
  },
@@ -116,13 +116,13 @@
  },
  "headline": {
   "NFL": {
-   "sample_size": 1298,
-   "brier": 0.2259,
-   "market_brier": 0.2088,
-   "log_loss": 0.6436,
-   "calibration_error": 0.0255,
+   "sample_size": 1299,
+   "brier": 0.2258,
+   "market_brier": 0.2087,
+   "log_loss": 0.6434,
+   "calibration_error": 0.0252,
    "market_comparison": "market Brier better (t=5.9)",
-   "spread_mae": 10.08,
+   "spread_mae": 10.074,
    "confidence_validated": false,
    "calibration_status": "needs_calibration",
    "validation_status": "validated: calibration off",
