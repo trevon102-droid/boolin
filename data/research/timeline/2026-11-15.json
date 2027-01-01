@@ -5851,6 +5851,16 @@
    "new": "week 17",
    "source": "NFL injury report (nflverse)",
    "cause": "Change detected; cause not confirmed."
+  },
+  {
+   "t": "2027-01-01T16:46-05:00",
+   "game_key": "2026-11-15-NFL-KC-ATL",
+   "type": "injury_report",
+   "field": "KC injury list",
+   "old": "not covered",
+   "new": "6 player(s) listed",
+   "source": "NFL injury report week 17",
+   "cause": "Change detected; cause not confirmed."
   }
  ],
  "2026-11-15-NFL-MIA-IND": [
@@ -12844,6 +12854,58 @@
    "new": "5 player(s) listed",
    "source": "NFL injury report week 17",
    "cause": "Change detected; cause not confirmed."
+  },
+  {
+   "t": "2027-01-01T16:46-05:00",
+   "game_key": "2026-11-15-NFL-PIT-CIN",
+   "type": "model",
+   "field": "Boolin projected spread",
+   "old": "CIN -7.7",
+   "new": "CIN -7.8",
+   "source": "Boolin model",
+   "cause": "Boolin moved from 71.3% to 71.8% (home margin +7.66 \u2192 +7.85). Model components that moved: 1. Offense (EPA/play, regressed) +0.39 (home +0.095 vs away -0.049 EPA/play x 58.15); 2. Defense (EPA/play allowed, regressed) -0.20 (home allows +0.031 vs away allows -0.044 x 32.45). No other tracked field changed in the same pull, so the input change behind it is not identified.",
+   "detail": {
+    "text": "Boolin moved from 71.3% to 71.8% (home margin +7.66 \u2192 +7.85). Model components that moved: 1. Offense (EPA/play, regressed) +0.39 (home +0.095 vs away -0.049 EPA/play x 58.15); 2. Defense (EPA/play allowed, regressed) -0.20 (home allows +0.031 vs away allows -0.044 x 32.45). No other tracked field changed in the same pull, so the input change behind it is not identified.",
+    "components": [
+     {
+      "component": "Offense (EPA/play, regressed)",
+      "margin_change": 0.39,
+      "now": "home +0.095 vs away -0.049 EPA/play x 58.15"
+     },
+     {
+      "component": "Defense (EPA/play allowed, regressed)",
+      "margin_change": -0.2,
+      "now": "home allows +0.031 vs away allows -0.044 x 32.45"
+     }
+    ],
+    "same_pull_updates": []
+   }
+  },
+  {
+   "t": "2027-01-01T16:46-05:00",
+   "game_key": "2026-11-15-NFL-PIT-CIN",
+   "type": "model",
+   "field": "Boolin projected total",
+   "old": 46.0,
+   "new": 46.2,
+   "source": "Boolin model",
+   "cause": "Boolin moved from 71.3% to 71.8% (home margin +7.66 \u2192 +7.85). Model components that moved: 1. Offense (EPA/play, regressed) +0.39 (home +0.095 vs away -0.049 EPA/play x 58.15); 2. Defense (EPA/play allowed, regressed) -0.20 (home allows +0.031 vs away allows -0.044 x 32.45). No other tracked field changed in the same pull, so the input change behind it is not identified.",
+   "detail": {
+    "text": "Boolin moved from 71.3% to 71.8% (home margin +7.66 \u2192 +7.85). Model components that moved: 1. Offense (EPA/play, regressed) +0.39 (home +0.095 vs away -0.049 EPA/play x 58.15); 2. Defense (EPA/play allowed, regressed) -0.20 (home allows +0.031 vs away allows -0.044 x 32.45). No other tracked field changed in the same pull, so the input change behind it is not identified.",
+    "components": [
+     {
+      "component": "Offense (EPA/play, regressed)",
+      "margin_change": 0.39,
+      "now": "home +0.095 vs away -0.049 EPA/play x 58.15"
+     },
+     {
+      "component": "Defense (EPA/play allowed, regressed)",
+      "margin_change": -0.2,
+      "now": "home allows +0.031 vs away allows -0.044 x 32.45"
+     }
+    ],
+    "same_pull_updates": []
+   }
   }
  ],
  "2026-11-15-NFL-JAX-TEN": [
@@ -13909,6 +13971,16 @@
    "old": "week 16",
    "new": "week 17",
    "source": "NFL injury report (nflverse)",
+   "cause": "Change detected; cause not confirmed."
+  },
+  {
+   "t": "2027-01-01T16:46-05:00",
+   "game_key": "2026-11-15-NFL-JAX-TEN",
+   "type": "injury_report",
+   "field": "JAX injury list",
+   "old": "not covered",
+   "new": "7 player(s) listed",
+   "source": "NFL injury report week 17",
    "cause": "Change detected; cause not confirmed."
   }
  ],
