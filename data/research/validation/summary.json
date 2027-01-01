@@ -9,8 +9,8 @@
   "baseline-0.1",
   "baseline-0.2"
  ],
- "built_at": "2026-12-31T16:30-05:00",
- "data_cutoff": "2026-12-29",
+ "built_at": "2026-12-31T20:59-05:00",
+ "data_cutoff": "2026-12-30",
  "filters": {
   "league": null,
   "since": null,
@@ -26,7 +26,7 @@
   "nfl_replay": "development = seasons < 2022; holdout = 2022+"
  },
  "warning": "rows span model versions ['baseline-0.1', 'baseline-0.2']: each table is per league and per source, and rows from an older version sit in their own '<source> @<version>' slice",
- "rows": 4601,
+ "rows": 4605,
  "excluded": 455,
  "by_source": {
   "NFL nfl_replay": {
@@ -60,14 +60,14 @@
    "last": "2026-12-28"
   },
   "NHL live_archive": {
-   "rows": 567,
+   "rows": 571,
    "development": 35,
-   "holdout": 532,
+   "holdout": 536,
    "model_versions": [
     "baseline-0.1"
    ],
    "first": "2026-10-01",
-   "last": "2026-12-29"
+   "last": "2026-12-30"
   },
   "MLB live_archive": {
    "rows": 32,
@@ -87,7 +87,7 @@
  },
  "replay": {
   "version": "nfl-replay-1",
-  "built_at_et": "2026-12-31T16:30-05:00",
+  "built_at_et": "2026-12-31T20:59-05:00",
   "status": {
    "2012": "kept",
    "2013": "kept",
@@ -129,17 +129,17 @@
    "recommendation": "CALIBRATION NEEDED"
   },
   "NHL": {
-   "sample_size": 532,
+   "sample_size": 536,
    "brier": 0.2365,
    "market_brier": 0.2274,
-   "log_loss": 0.665,
-   "calibration_error": 0.0261,
+   "log_loss": 0.6651,
+   "calibration_error": 0.0241,
    "market_comparison": "no detectable difference in Brier (t=0.1)",
-   "spread_mae": 2.068,
+   "spread_mae": 2.065,
    "confidence_validated": false,
-   "calibration_status": "needs_calibration",
-   "validation_status": "validated: calibration off",
-   "recommendation": "PROMISING BUT UNCALIBRATED"
+   "calibration_status": "calibrated in holdout",
+   "validation_status": "validated",
+   "recommendation": "CALIBRATED / RESEARCH READY"
   },
   "MLB": {
    "sample_size": 23,
